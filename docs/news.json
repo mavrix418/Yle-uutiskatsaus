@@ -1,205 +1,235 @@
 {
-  "generated": "2026-11-27T05:52:34.139297+00:00",
+  "generated": "2026-11-30T05:59:06.843583+00:00",
   "stories": [
     {
-      "title": "SAP suunnittelee 10 000 työpaikan vähentämistä tekoälyn vuoksi",
-      "description": "Mediatietojen mukaan kustannussäästötoimenpiteet keskittyvät erityisesti tuotekehitys-, suunnittelu- ja myyntiosastoihin.",
-      "url": "https://yle.fi/a/74-20259285",
+      "title": "Espanjan vaalit: Äärioikeisto voi nousta hallitukseen ensimmäistä kertaa sitten Francon diktatuurin",
+      "description": "Istuva pääministeri Pedro Sánchez on myöntänyt vaalitappionsa. Vaalien äänestysvilkkaus nousi lähes 80 prosenttiin.",
+      "url": "https://yle.fi/a/74-20259625",
       "category": "Pääuutiset",
-      "published": "2026-11-27T05:40:03+00:00",
+      "published": "2026-11-29T19:06:58+00:00",
       "source_type": "full_article",
-      "script": "Saksalainen ohjelmistojätti SAP suunnittelee vähintään 10 000 työpaikan vähentämistä tekoälyyn liittyvän uudelleenjärjestelyn vuoksi. Bloombergin mukaan säästötoimet keskittyvät erityisesti tuotekehitys-, suunnittelu- ja myyntiosastoihin.",
-      "more": "Muutokset koskisivat vähintään yhdeksää prosenttia yhtiön maailmanlaajuisesta henkilöstöstä. Reuters ei pystynyt vahvistamaan tietoja itsenäisesti, eikä yhtiö halunnut kommentoida asiaa."
+      "script": "Espanjan parlamenttivaalit ovat ratkenneet keskustaoikeistolaisen kansanpuolueen PP:n voittoon. Istuva pääministeri Pedro Sánchez on myöntänyt vaalitappionsa. Koska PP tarvitsee tuekseen äärioikeistolaisen Voxin, maahan on nousemassa hallitus, jossa äärioikeisto on mukana ensimmäistä kertaa sitten Francon diktatuurin. Vaalien äänestysvilkkaus nousi lähes 80 prosenttiin.",
+      "more": ""
     },
     {
-      "title": "Olkiluoto 3 palasi tuotantoon, mutta tehoa laskettiin jälleen – syynä vian selvitys",
-      "description": "Olkiluoto 3:n tehoja on alennettu noin 440 megawattiin.",
-      "url": "https://yle.fi/a/74-20259283",
+      "title": "Israel sallii kansainvälisten joukkojen tulon Gazaan Yhdysvaltain painostuksen jälkeen",
+      "description": "Israelin hallituksen sunnuntai-iltana julkaisema ilmoitus sisälsi vain vähän yksityiskohtia. Esimerkiksi joukkojen saapumisen ajankohtaa ei kerrottu.",
+      "url": "https://yle.fi/a/74-20259634",
       "category": "Pääuutiset",
-      "published": "2026-11-27T05:35:35+00:00",
+      "published": "2026-11-30T00:35:47+00:00",
       "source_type": "full_article",
-      "script": "Olkiluoto 3:n tehoa on alennettu noin 60 prosentin tehotasolle vian selvittämiseksi. Tehonrajoituksen arvioidaan päättyvän lauantaiaamuna kello yksi, jonka jälkeen tuotantoa on tarkoitus nostaa suunnitelman mukaisesti.",
-      "more": "Laitos palasi sähköntuotantoon aiemmin torstaina äskettäin havaitun venttiilivian korjauksen jälkeen."
+      "script": "Israel ilmoittaa päästävänsä kansainväliset vakautusjoukot Gazaan ensimmäistä kertaa. Päätöstä edelsi kuukausia kestänyt Yhdysvaltain painostus. Joukkojen tavoitteena on riisua äärijärjestö Hamas aseista, ja Israelin mukaan Gazan jälleenrakennusta ei aloiteta ennen kuin kaista on demilitarisoitu.",
+      "more": ""
     },
     {
-      "title": "Venäläiset rintamakarkurit kertovat netissä, miten Suomeen pääsee metsän läpi",
-      "description": "Yle löysi videoita, jotka näyttävät, miten kaksi miestä pääsi itärajan yli Suomeen turvapaikanhakijoiksi kansalaisjärjestöjen avustamina.",
-      "url": "https://yle.fi/a/74-20258720",
-      "category": "Pääuutiset",
-      "published": "2026-11-27T05:27:26+00:00",
+      "title": "Ruotsin keskusta mukaan oikeistohallitukseen",
+      "description": "Keskustapuolue on erittäin jakautunut.",
+      "url": "https://yle.fi/a/74-20259610",
+      "category": "Ulkomaat",
+      "published": "2026-11-29T16:22:03+00:00",
       "source_type": "full_article",
-      "script": "Venäjän hyökkäyssotaa pakenevat rintamakarkurit ovat alkaneet julkaista netissä videoita, joissa he kertovat maastorajan ylittämisestä Suomeen. Rajavartiolaitoksen mukaan ilmiö heikentää rajaturvallisuutta.",
-      "more": "Tänä vuonna Suomeen on tullut idän maastorajan yli laittomasti 13 ihmistä. Ylen selvityksen mukaan videot liittyvät kesäkuussa Ilomantsissa tehtyihin luvattomiin rajanylityksiin."
+      "script": "Ruotsin keskustapuolueen luottamusneuvosto on päättänyt lähteä mukaan Ulf Kristerssonin muodostamaan oikeistohallitukseen. Päätös syntyi äänin 36–23, ja se tekee hallituksesta riippuvaisen ruotsidemokraattien tuesta. Keskustapuolueen sisällä päätös on herättänyt voimakasta arvostelua ja hajaannusta.",
+      "more": ""
     },
     {
-      "title": "KAS asumisoikeus Oy siirtyy Asuntosäätiön omistukseen",
-      "description": "KAS asumisoikeuden kahdeksan kerrostaloa ja yhteensä 405 asuntoa siirtyy Asuntosäätiön asuntokantaan.",
-      "url": "https://yle.fi/a/74-20259277",
+      "title": "Puolalaisministeri: Jos Venäjä hyökkäisi Baltian maihin, Puolan armeija tulisi heti avuksi",
+      "description": "Puola ei jäisi odottamaan Naton päätöksiä, ministerit sanovat.",
+      "url": "https://yle.fi/a/74-20259609",
+      "category": "Pääuutiset",
+      "published": "2026-11-29T16:17:47+00:00",
+      "source_type": "full_article",
+      "script": "Puola lähettäisi heti joukkoja avuksi, jos Venäjä hyökkäisi Baltian maihin. Hallituksen ministerit vakuuttavat oton lehdelle, että Puola toimisi välittömästi eikä jäisi odottamaan Naton 5. artiklan käyttöönottoa. Kyse olisi ennen kaikkea erikoisjoukoista.",
+      "more": ""
+    },
+    {
+      "title": "Papua-Uuden-Guinean pääministeri Kiinalle: ”Annan teille Taiwanin”",
+      "description": "Papua-Uusi-Guinea sulki Taiwanin kaupallisen edustuston varmistaakseen Kiinan tuen YK:ssa Bougainvillen itsenäistymispyrkimyksiä vastaan.",
+      "url": "https://yle.fi/a/74-20259636",
+      "category": "Ulkomaat",
+      "published": "2026-11-30T02:03:22+00:00",
+      "source_type": "full_article",
+      "script": "Papua-Uuden-Guinean pääministeri James Marape kertoo sulkeneensa Taiwanin edustuston maassaan saadakseen Kiinan tuen YK:ssa Bougainvillen itsenäistymispyrkimyksiä vastaan. Marape totesi sanoneensa suoraan kiinalaisille antavansa Taiwanin vastineeksi maansa turvallisuusvalintojen kunnioittamisesta.",
+      "more": ""
+    },
+    {
+      "title": "Pohjois-Korean johtaja Kim Jong Un vierailee Kiinassa",
+      "description": "",
+      "url": "https://yle.fi/a/74-20259635",
+      "category": "Ulkomaat",
+      "published": "2026-11-30T01:37:42+00:00",
+      "source_type": "full_article",
+      "script": "Pohjois-Korean johtaja Kim Jong Un vierailee pian Kiinassa maan valtionjohdon kutsusta. Asiasta kertoivat molempien maiden valtiolliset tiedotusvälineet, mutta vierailun tarkkaa ajankohtaa ei ole toistaiseksi täsmennetty.",
+      "more": ""
+    },
+    {
+      "title": "Sveitsi on höllentämässä asevientilakia – Ukraina jäisi edelleen ilman",
+      "description": "Jatkossa Sveitsi saa viedä aseita useisiin länsimaihin.",
+      "url": "https://yle.fi/a/74-20259603",
+      "category": "Ulkomaat",
+      "published": "2026-11-29T12:58:50+00:00",
+      "source_type": "full_article",
+      "script": "Sveitsiläiset äänestävät kansanäänestyksessä maan asevientilain höllentämisestä. Alustavien ennusteiden mukaan lakimuutos hyväksytään 54 prosentin enemmistöllä, mikä sallisi aseviennin ennalta määriteltyihin kumppanimaihin. Muutos ei kuitenkaan mahdollista asevientiä Ukrainaan.",
+      "more": ""
+    },
+    {
+      "title": "Yli 6 000 kuollut ebolaan Kongossa",
+      "description": "",
+      "url": "https://yle.fi/a/74-20259633",
+      "category": "Pääuutiset",
+      "published": "2026-11-29T23:07:45+00:00",
+      "source_type": "full_article",
+      "script": "Kongon demokraattisessa tasavallassa yli 6 000 ihmistä on kuollut ebolaan vain runsaan puolen vuoden aikana epidemian alkamisesta. Vahvistettuja tautitapauksia on yli 12 000, ja kyseessä on maan historian tuhoisin ebolaepidemia.",
+      "more": ""
+    },
+    {
+      "title": "Porissa hoputetaan omaisia hautaamaan vainajat nopeammin: Seurakunnat alkamassa periä uutta maksua ruumiin säilytyksestä",
+      "description": "Seurakunnan johto perustelee esitystään sillä, että vainajia pitää kohdella kunnioittavasti ja nämä pitäisi saada haudattua kyllin nopeasti.",
+      "url": "https://yle.fi/a/74-20259479",
       "category": "Kotimaa",
-      "published": "2026-11-27T05:01:02+00:00",
+      "published": "2026-11-30T05:09:00+00:00",
       "source_type": "full_article",
-      "script": "Asuntosäätiön Asumisoikeus on ostanut KAS asumisoikeus Oy:n. Kaupassa Asuntosäätiön asuntokantaan siirtyy kahdeksan kerrostaloa ja yhteensä 405 asuntoa viideltä eri paikkakunnalta.",
-      "more": "Yhtiön mukaan omistajavaihdos ei aiheuta välittömiä muutoksia asukkaille, ja asukkaille tiedotetaan siirtymisestä alkuvuodesta."
+      "script": "Porin seurakuntayhtymä suunnittelee uutta vainajasäilytysmaksua. Tähän asti vainajia on voitu säilyttää kylmätiloissa kolme viikkoa maksutta, mutta jatkossa 50 euron viikkomaksu perittäisiin heti säilytyksen alusta alkaen. Esityksellä halutaan vauhdittaa hautajaisten järjestämistä.",
+      "more": ""
     },
     {
-      "title": "Oulun asuntomessualueesta piti tulla arvoalue, jossa talojen yksityiskohdat on tarkkaan harkittu – sitten maailma muuttui",
-      "description": "Oulun vuoden 2025 asuntomessualueen talot eivät täytä alkuperäisiä kunnianhimoisia tavoitteita. Niitä ei kuulemma nykyään ole mahdollista täyttää.",
-      "url": "https://yle.fi/a/74-20257515",
+      "title": "Houkuttelukieltoja on yhä useammissa työsopimuksissa – sakko voi nousta 100 000 euroon",
+      "description": "Työministeri huolestui työnantajien käyttämästä houkuttelukiellosta. Työntekijäjärjestön mukaan sillä kierretään työsopimusten kilpailukieltoja koskevaa lakia.",
+      "url": "https://yle.fi/a/74-20255079",
       "category": "Pääuutiset",
-      "published": "2026-11-27T04:31:54+00:00",
+      "published": "2026-11-30T03:30:35+00:00",
       "source_type": "full_article",
-      "script": "Oulun vuoden 2025 asuntomessualueen Vaakunakylän talot eivät toteudu alkuperäisten kunnianhimoisten tavoitteiden mukaisesti. Esimerkiksi puurakentamisesta ja useista kaavan vaatimuksista on jouduttu poikkeamaan heikentyneen taloustilanteen vuoksi.",
-      "more": "Rakentaminen alueella on käynnistynyt verkkaisesti, mutta kaupungissa uskotaan alueen vilkastuvan myöhemmin sen hyvän sijainnin ansiosta."
+      "script": "Työministeri Matias Marttinen on käynnistänyt selvityksen työsopimuksiin yleistyneistä houkuttelukielloista. Työntekijäjärjestöjen mukaan kielloilla kierretään laissa säädettyjä kilpailukieltokorvauksia, ja rikkomuksista voidaan periä jopa satojen tuhansien euroja sopimussakkoja.",
+      "more": ""
     },
     {
-      "title": "Tallinkin laivalla syttyi yökerhossa tulipalo",
-      "description": "Yökerho kärsi ainakin savuvahingoista.",
-      "url": "https://yle.fi/a/74-20259276",
+      "title": "Sekä autoilijan että jalankulkijan kannattaa nyt varoa liukasta keliä",
+      "description": "",
+      "url": "https://yle.fi/a/74-20259638",
       "category": "Pääuutiset",
-      "published": "2026-11-27T04:23:45+00:00",
+      "published": "2026-11-30T03:47:04+00:00",
       "source_type": "full_article",
-      "script": "Tallinkin Victoria-aluksella syttyi pieni tulipalo yökerhossa Viron aluevesillä torstain ja perjantain välisenä yönä. Henkilökunta sai palon sammutettua alle kymmenessä minuutissa.",
-      "more": "Palo sai alkunsa lava-alueen valaisimesta, joka sytytti verhon palamaan. Tilasta levisi savua myös muualle laivaan."
+      "script": "Marraskuun viimeinen päivä tuo mukanaan liukkaita kelejä, kun sadealue saapuu lännestä Suomen ylle. Etelässä sateet tulevat vetenä, idässä ja pohjoisessa on luvassa lunta, räntää sekä paikoin jäätäviä sateita.",
+      "more": ""
     },
     {
-      "title": "Kelan tutkimus: Uusien lääkkeiden hinnat yhteiskunnalle lähes kymmenkertaistuneet",
-      "description": "Hintakehitykseen on vaikuttanut muun muassa harvinaislääkkeiden osuuden nousu uusista korvattavista lääkkeistä.",
-      "url": "https://yle.fi/a/74-20259232",
+      "title": "Ensi viikolla lauhtuu: ”Siirrymme marraskuiseen säähän”",
+      "description": "Sateinen viikko vie lumet mennessään osassa maata.",
+      "url": "https://yle.fi/a/74-20259594",
       "category": "Kotimaa",
-      "published": "2026-11-27T04:00:43+00:00",
+      "published": "2026-11-29T16:28:41+00:00",
       "source_type": "full_article",
-      "script": "Kelan tutkimuksen mukaan uusien lääkkeiden sisääntulokustannukset yhteiskunnalle ovat lähes kymmenkertaistuneet kymmenessä vuodessa. Avohoidon uusien lääkkeiden keskimääräiset kustannukset potilasta kohden nousivat noin 1 200 eurosta yli 10 000 euroon.",
-      "more": "Hintakehitykseen on vaikuttanut erityisesti kalliiden harvinaislääkkeiden ja syöpälääkkeiden osuuden kasvu."
+      "script": "Sää lauhtuu ensi viikon alussa, ja talvisesta säästä siirrytään marraskuiseen leutoon säähän. Eteläisen Suomen lumet sulavat viikon aikana, ja sateita on luvassa lähes päivittäin eri puolilla maata.",
+      "more": ""
     },
     {
-      "title": "Yllättävä käänne muhimassa – Petteri Koponen pitää Susijengiä suosikkina isoon MM-karsintapeliin",
-      "description": "Susijengillä on MM-kisahaaveiden kannalta iso ottelu perjantaina Sloveniassa. Petteri Koponen näkee Suomella mahdollisuudet voittoon.",
-      "url": "https://yle.fi/a/74-20259041",
+      "title": "Pörssisähkön käyttäjien kannattaa ensi viikolla seurata sähkön hintaa",
+      "description": "Ennusteiden mukaan sää lämpenee ensi viikolla. Tuulivoimatuotantoa ja tuontisähköä on hyvin saatavilla.",
+      "url": "https://yle.fi/a/74-20259584",
+      "category": "Kotimaa",
+      "published": "2026-11-29T10:54:22+00:00",
+      "source_type": "full_article",
+      "script": "Olkiluodon kolmosreaktorin sähköntuotannon keskeytys ei aiheuta huolta sähkön riittävyydestä alkavalla viikolla. Fingridin ja Energiateollisuuden mukaan leuto sää, runsas tuulivoimatuotanto ja tuontisähkö pitävät huolen sähkön saannista.",
+      "more": ""
+    },
+    {
+      "title": "Kittilään rakennettiin tuliterä miljoonaputka, jota ei juuri voida käyttää",
+      "description": "Lapin poliisipartiot kuljettavat kiinniotettuja putkaan satoja kilometrejä. Joskus myös takaisin kotiin, jos julkista liikennettä ei ole.",
+      "url": "https://yle.fi/a/74-20259078",
+      "category": "Kotimaa",
+      "published": "2026-11-29T18:03:06+00:00",
+      "source_type": "full_article",
+      "script": "Kittilään valmistui yli 10 miljoonaa euroa maksanut uusi poliisiasema, mutta sen putkatila seisoo useimmiten tyhjillään henkilöstöpulan vuoksi. Kiinniotettuja joudutaan kuljettamaan vartioinnin puuttuessa satojen kilometrien päähän Rovaniemelle.",
+      "more": ""
+    },
+    {
+      "title": "Wolt pihistelee palkkioissa, kuskit sanovat – Wolt-miljonääri vastaa: ”Suojelemme heidän ansioitaan”",
+      "description": "Wolt on laskenut kuljetusten minimipalkkiota, ja kuukausiansiot ovat pudonneet rutkasti viime vuosina, lähetit kertovat Ylen MOT:lle.",
+      "url": "https://yle.fi/a/74-20258930",
+      "category": "Pääuutiset",
+      "published": "2026-11-29T16:00:05+00:00",
+      "source_type": "full_article",
+      "script": "Wolt-lähetit kertovat kuukausiansioidensa pudonneen merkittävästi yhtiön leikattua kuljetusten minimipalkkioita. Woltin johdon mukaan yrittäjälähettien keskituntiansiot ovat pysyneet ennallaan, mutta lähetit vaativat parempia korvauksia pitkistä työpäivistään.",
+      "more": ""
+    },
+    {
+      "title": "Valtionyhtiö puskee turbovaihteella kaivosta Sokliin, vaikka lupa puuttuu ja moni vastustaa",
+      "description": "Valtion omistama Sokli oy vie Savukoskella vauhdilla eteenpäin kokeilevaa kaivosta, jolle ei ole vielä saatu ympäristölupia. Kunnan ennakkokanta on kielteinen.",
+      "url": "https://yle.fi/a/74-20258712",
+      "category": "Kotimaa",
+      "published": "2026-11-29T13:03:30+00:00",
+      "source_type": "full_article",
+      "script": "Valtion omistama Sokli Oy valmistelee vauhdilla koekaivostoimintaa Savukoskella, vaikka varsinainen ympäristölupa on vasta haussa ja kunnan ennakkokanta hankkeeseen on kielteinen. Yhtiö haluaa louhia alueelta malmia ja tutkia harvinaisia maametalleja.",
+      "more": ""
+    },
+    {
+      "title": "Yksi Jyväskylän yliopiston koulutusala palaa ensi vuonna pääsykokeissa takaisin kynään ja paperiin",
+      "description": "Joissakin korkeakouluissa on palattu perinteisiin työvälineisiin tekoälyyn liittyvän vilpin ehkäisemiseksi.",
+      "url": "https://yle.fi/a/74-20259126",
+      "category": "Kotimaa",
+      "published": "2026-11-29T09:03:57+00:00",
+      "source_type": "full_article",
+      "script": "Jyväskylän yliopiston turvallisuuden ja strategisen analyysin maisteriohjelma siirtyy ensi kevään valintakokeessa digitaalisista järjestelmistä takaisin paperisiin kokeisiin. Taustalla ovat tekoälyn käyttöön liittyvät vilppiepäilyt ja turvallisuuden varmistaminen.",
+      "more": ""
+    },
+    {
+      "title": "Italia valloitti jälleen Davis Cupin – jo neljäs peräkkäinen mestaruus",
+      "description": "Finaali ratkaistiin nelinpelissä, jossa Lorenzo Musetti ja Andrea Vavassori kukistivat Carlos Alcarazin ja Marcel Granollersin.",
+      "url": "https://yle.fi/a/74-20259641",
       "category": "Urheilu",
-      "published": "2026-11-27T04:00:40+00:00",
+      "published": "2026-11-30T04:53:13+00:00",
       "source_type": "full_article",
-      "script": "Susijengi kohtaa perjantaina vierasottelussa Slovenian MM-jatkokarsinnassa. Slovenian valmistautumista on varjostanut päävalmentajan vaihtuminen juuri ennen ottelua.",
-      "more": "Slovenian pitkäaikainen päävalmentaja joutui jättämään pestinsä seurajoukkueen paineiden vuoksi."
+      "script": "Italia voitti tenniksen Davis Cupin mestaruuden kaatamalla finaalissa Espanjan voitoin 2–1. Ratkaisu syntyi nelinpelissä, ja mestaruus on Italialle jo neljäs peräkkäinen.",
+      "more": ""
     },
     {
-      "title": "Monica Savander-Elivuo laittoi lapsille makaronilaatikkoa ilman lihaa, se on linjassa uusien ruokasuositusten kanssa",
-      "description": "Koko perheelle suositellaan kasvipainotteista ruokavaliota iästä riippumatta. Suosituksissa korostuvat sekä ravitsemuksen terveys- että ympäristövaikutukset.",
-      "url": "https://yle.fi/a/74-20258860",
-      "category": "Pääuutiset",
-      "published": "2026-11-27T04:00:35+00:00",
-      "source_type": "full_article",
-      "script": "Uudet lapsiperheiden ruokasuositukset painottavat aiempaa enemmän kasvisruokavaliota, terveysvaikutuksia ja ympäristöasioita. Punaista lihaa suositellaan syötäväksi enintään kaksi kertaa viikossa.",
-      "more": "Suosituksissa korostetaan myös siirtymävaihetta taaperoiden terveellisestä ruokavaliosta muun perheen ruokatottumuksiin."
-    },
-    {
-      "title": "Viikonloppu alkaa poutaisessa pakkassäässä",
-      "description": "Korkeapaine vaikuttaa alkuun Suomen säähän.",
-      "url": "https://yle.fi/a/74-20259274",
-      "category": "Kotimaa",
-      "published": "2026-11-27T03:38:10+00:00",
-      "source_type": "full_article",
-      "script": "Perjantaipäivä on poutainen ja osin aurinkoinen, mutta sää on pakkasella eteläisintä Suomea myöten. Lämpötila vaihtelee etelän muutamasta pakkasasteesta pohjoisen noin 20 pakkasasteeseen.",
-      "more": "Lauantaina pilvisyys runsastuu ja lounaasta alkaa virrata lauhempaa ilmaa."
-    },
-    {
-      "title": "Black Friday -tarjoustuotteista joka kymmenennen hintaa nostettiin merkittävästi ennen alennusta",
-      "description": "Katso esimerkki, miten hinta nousi juuri ennen alennuskampanjoita.",
-      "url": "https://yle.fi/a/74-20258915",
-      "category": "Pääuutiset",
-      "published": "2026-11-27T03:30:35+00:00",
-      "source_type": "full_article",
-      "script": "Hintaoppaan selvityksen mukaan noin kymmenellä prosentilla Black Friday -tarjoustuotteista hintaa oli nostettu merkittävästi ennen alennuskampanjaa. Hintojen pumppaaminen on vähentynyt vuodentakaisesta, mutta tehty korotus on ollut suurempi.",
-      "more": "Kilpailu- ja kuluttajavirasto muistuttaa, että suuri osa tuotteista on saatavilla samaan hintaan myös alennusmyyntien jälkeen."
-    },
-    {
-      "title": "Venezuela aikoo kumota lain, joka estää opposition edustajien asettumisen virkaan",
-      "description": "Laki hyväksyttiin pian vuoden 2024 kiistanalaisten presidentinvaalien jälkeen, jotka Nicolas Maduro väitetysti voitti.",
-      "url": "https://yle.fi/a/74-20259273",
-      "category": "Ulkomaat",
-      "published": "2026-11-27T03:20:17+00:00",
-      "source_type": "full_article",
-      "script": "Venezuela aikoo kumota lain, joka estää opposition edustajien asettumisen virkaan. Kaksi vuotta sitten hyväksyttyä lakia on kritisoitu poliittisesta vainosta.",
-      "more": "Maan väliaikainen johto on käynyt vuoden aikana siirtymävaiheen neuvotteluja opposition kanssa."
-    },
-    {
-      "title": "Trump ei tiedä, osallistuuko Putin G20-kokoukseen Miamissa",
-      "description": "Yhdysvaltain ulkoministeri Marco Rubio kertoi syyskuussa, että Putin on kutsuttu G20-huipputapaamiseen.",
-      "url": "https://yle.fi/a/74-20259272",
-      "category": "Ulkomaat",
-      "published": "2026-11-27T02:44:23+00:00",
-      "source_type": "full_article",
-      "script": "Yhdysvaltain presidentti Donald Trump kertoo, ettei hän tiedä, osallistuuko Venäjän presidentti Vladimir Putin joulukuussa Miamissa järjestettävään G20-kokoukseen. Trump kuitenkin vahvisti Putinin olevan edelleen tervetullut tapahtumaan.",
-      "more": "Saksan liittokansleri Friedrich Merz on esittänyt myös Ukrainan presidentin kutsumista huippukokoukseen."
-    },
-    {
-      "title": "Analyysi: Neuvottelut eivät kääntäneet kolmen jäärän kantoja – Ukraina-tuki uhkaa taas lässähtää",
-      "description": "EU-maiden johtajat yrittivät kuroa umpeen näkemyseroja, mutta tämä ei onnistunut, kirjoittaa EU-kirjeenvaihtaja Elli Hiilamo.",
-      "url": "https://yle.fi/a/74-20259270",
-      "category": "Pääuutiset",
-      "published": "2026-11-27T01:39:07+00:00",
-      "source_type": "full_article",
-      "script": "EU-maiden johtajien ylimääräinen huippukokous ei tuonut ratkaisua unionin tulevaan rahoituskehykseen tai Ukrainan ensi vuoden lisätukeen. Näkemyserot jäsenmaiden välillä säilyivät ennallaan.",
-      "more": "Erityisesti Slovakia, Unkari ja Tšekki vastustavat Ukrainalle suunniteltua 45 miljardin euron lainapakettia."
-    },
-    {
-      "title": "Presidentti Trump: Nvidian Huang ei ole turvallisuusuhka",
-      "description": "Presidentti Trump sanoo, että markkinat ovat suhtautuneet myönteisesti Jensen Huangin paluuseen Nvidian ruoriin.",
-      "url": "https://yle.fi/a/74-20259269",
-      "category": "Ulkomaat",
-      "published": "2026-11-27T00:56:09+00:00",
-      "source_type": "full_article",
-      "script": "Yhdysvaltain presidentti Donald Trump sanoo saaneensa tiedustelutietoa, jonka mukaan siruyhtiö Nvidian johtoon palannut Jensen Huang ei ole turvallisuusuhka.",
-      "more": "Huang palasi yhtiön toimitusjohtajaksi sen jälkeen, kun hänen eronsa herätti laajaa huomiota osakemarkkinoilla."
-    },
-    {
-      "title": "Luontoliitto kannustaa viettämään Älä osta mitään -päivää",
-      "description": "Luontoliiton mukaan teemapäivään voi osallistua pohtimalla omaa kulutustaan.",
-      "url": "https://yle.fi/a/74-20259268",
-      "category": "Kotimaa",
-      "published": "2026-11-27T00:16:48+00:00",
-      "source_type": "full_article",
-      "script": "Ympäristöjärjestö Luontoliitto kannustaa ihmisiä viettämään perjantaina Älä osta mitään -päivää ja pohtimaan omaa kulutustaan. Kampanjan teemana on pikamuodin haitallisuus.",
-      "more": "Helsingin Narinkkatorilla järjestetään iltaseitsemältä zombimielenosoitus ylikulutusta vastaan."
-    },
-    {
-      "title": "Myrsky katkoi sähköjä ja häiritsi lentoja USA:n itärannikolla",
-      "description": "Yhdysvaltain itärannikolla yli 800 000 asiakasta oli ilman sähköä iltapäivällä paikallista aikaa.",
-      "url": "https://yle.fi/a/74-20259267",
-      "category": "Ulkomaat",
-      "published": "2026-11-26T23:16:46+00:00",
-      "source_type": "full_article",
-      "script": "Voimakas myrsky on häirinnyt kiitospäivän viettoa Yhdysvaltain itärannikolla. Tuulenpuuskat ovat kaataneet puita ja sähkölinjoja, minkä seurauksena yli 800 000 asiakasta on ollut ilman sähköä.",
-      "more": "Myrsky on aiheuttanut myös laajoja lentojen viivästymisiä ja peruutuksia suurilla lentoasemilla."
-    },
-    {
-      "title": "KuPS jäi jalkoihin Portugalissa – Bragan nopeat vastaiskut liikaa",
-      "description": "Bragan nopeat vastaiskut olivat liikaa KuPSille, joka putosi tappiolla Konferenssiliigan jumboksi.",
-      "url": "https://yle.fi/a/74-20259264",
+      "title": "F1-mestaruuden varmistanut Kimi Antonelli ajoi kauden 10. voittonsa Qatarissa",
+      "description": "Formula ykkösten maailmanmestaruuden varmistanut Kimi Antonelli ajoi kauden kymmenennen voittonsa Qatarissa.",
+      "url": "https://yle.fi/a/74-20259619",
       "category": "Urheilu",
-      "published": "2026-11-26T21:50:02+00:00",
+      "published": "2026-11-29T18:02:30+00:00",
       "source_type": "full_article",
-      "script": "KuPS kärsi jalkapallon Konferenssiliigassa ruman 4–0-vierastappion SC Bragalle. Kotijoukkue ratkaisi ottelun tehokkaalla avauspuoliajalla nopeiden vastaiskujen avulla.",
-      "more": "Tappion myötä KuPS putosi Konferenssiliigan sarjataulukon viimeiselle sijalle."
+      "script": "Formula ykkösten maailmanmestaruuden jo aiemmin varmistanut Kimi Antonelli voitti kauden kymmenennen osakilpailun Qatarissa. Red Bullin Max Verstappen ajoi kilpailussa neljänneksi ja varmisti samalla MM-sarjan kakkossijansa.",
+      "more": ""
     },
     {
-      "title": "Eläketurvakeskuksen toimitusjohtaja ottaisi eläkeläiset mukaan sopeutustalkoisiin",
-      "description": "Mikko Kauton mukaan valtion ja kuntien talous hyötyisivät nopeiten ja parhaiten, jos eläkkeitä sopeutettaisiin verotuksen kautta.",
-      "url": "https://yle.fi/a/74-20259265",
-      "category": "Kotimaa",
-      "published": "2026-11-26T20:41:14+00:00",
+      "title": "Arsenal hyötyi VAR-tuomareiden päätöksistä huippuottelussa – ”Järkyttävä ratkaisu”",
+      "description": "Arsenalin ja Manchester Cityn välisessä huippuottelussa päähuomio kiinnittyi kahteen kyseenalaiseen VAR-tuomioon.",
+      "url": "https://yle.fi/a/74-20259623",
+      "category": "Urheilu",
+      "published": "2026-11-29T19:20:48+00:00",
       "source_type": "full_article",
-      "script": "Eläketurvakeskuksen toimitusjohtaja Mikko Kauton mukaan myös eläkeläiset tulisi ottaa mukaan julkisen talouden sopeutustalkoisiin. Kautto katsoo valtion ja kuntien hyötyvän eniten, jos eläkkeitä sopeutettaisiin verotuksen kautta.",
-      "more": "Aiheesta nousseen keskustelun yhteydessä SDP on ilmoittanut sulkevansa pois vaihtoehdon, jossa maksussa olevista eläkkeistä leikattaisiin."
+      "script": "Arsenal ja Manchester City pelasivat Valioliigan kärkiottelussa maalirikkaan 2–2-tasapelin. Ottelun jälkipyykissä puhuttivat tuomaripäätökset, sillä Citylle ei tuomittu ottelun lopussa rangaistuspotkua pallon osuessa Arsenalin pelaajan käteen.",
+      "more": ""
     },
     {
-      "title": "Analyysi: Ruotsin keskustajohtaja petti äänestäjät, jotka eivät halua antaa valtaa laitaoikeistolle",
-      "description": "Ruotsin keskustapuolueen johto vaihtoi joukkuetta ja haluaa Ulf Kristerssonista pääministerin, kirjoittaa Pohjoismaiden-kirjeenvaihtaja Jenny Matikainen.",
-      "url": "https://yle.fi/a/74-20259258",
-      "category": "Pääuutiset",
-      "published": "2026-11-26T20:09:29+00:00",
+      "title": "Lakers katkaisi Iisalon Memphisin voittoputken",
+      "description": "Utah Jazz katkaisi puolestaan tappioputkensa, kun se kaatoi Phoenix Sunsin luvuin 112–105.",
+      "url": "https://yle.fi/a/74-20259640",
+      "category": "Urheilu",
+      "published": "2026-11-30T04:20:31+00:00",
       "source_type": "full_article",
-      "script": "Ruotsin keskustapuolueen puheenjohtaja Elisabeth Thand Ringqvist ilmoitti puolueen haluavan tukea maltillisen kokoomuksen Ulf Kristerssonin valintaa maan pääministeriksi. Päätös merkitsee merkittävää linjamuutosta puolueelle.",
-      "more": "Keskusta on aiemmin luvannut äänestäjilleen, ettei se mene hallitukseen, joka on riippuvainen laitaoikeistosta."
+      "script": "Tuomas Iisalon valmentama Memphis Grizzlies kärsi koripallon NBA-liigassa 95–103-kotitappion Los Angeles Lakersille. Ottelun tehokkain oli Lakersin Luka Doncic 38 pisteellä.",
+      "more": ""
+    },
+    {
+      "title": "NHL-maalivahdeilta synkkiä mielenterveyspaljastuksia – valmentajan mukaan todellisuus on vielä järkyttävämpi",
+      "description": "The Athleticin mukaan NHL:ssä on ”maalivahtien mielenterveyskriisi”. Emil Larmi ja Ylen asiantuntija Karri Rämö tarjoavat myös ratkaisuja.",
+      "url": "https://yle.fi/a/74-20258871",
+      "category": "Urheilu",
+      "published": "2026-11-30T05:00:35+00:00",
+      "source_type": "full_article",
+      "script": "The Athletic -sivuston tuore laaja selvitys nostaa esiin NHL-maalivahtien vakavat mielenterveysongelmat ja kovat paineet. Esimerkiksi entinen maalivahti Jack Campbell kertoi avoimesti kamppailleensa muun muassa itsemurha-ajatusten kanssa.",
+      "more": ""
+    },
+    {
+      "title": "Ruotsin naisten käsittämätön ylivoima jatkuu – pelottavasti kaatunut Heidi Weng ei saanut henkeä alamäessä",
+      "description": "Ruotsin naiset ottivat Rukan maailmancupista kolme kolmoisvoittoa. Suomalaiset jäivät kauas kärjestä sunnuntain 20 kilometrillä.",
+      "url": "https://yle.fi/a/74-20259590",
+      "category": "Urheilu",
+      "published": "2026-11-29T11:52:43+00:00",
+      "source_type": "full_article",
+      "script": "Ruotsin naisten maastohiihtäjät hallitsivat Rukan maailmancupin päätöspäivää ottamalla kolmoisvoiton 20 kilometrin vapaan hiihtotavan yhteislähdössä. Linn Svahn oli kilpailun nopein, ja Ruotsi nappasi viikonlopulta kolmoisvoiton jokaisessa naisten kisassa.",
+      "more": ""
     }
   ]
 }
