@@ -1,195 +1,205 @@
 {
-  "generated": "2026-12-06T14:06:15.554004+00:00",
+  "generated": "2026-12-09T18:36:49.652282+00:00",
   "stories": [
     {
-      "title": "Olkiluoto 3 on palannut sähköverkkoon",
-      "description": "Reaktorissa ilmennyt venttiilivika on saatu korjattua. Tuotanto on palautettu normaaliksi odotettua aikaisemmin.",
-      "url": "https://yle.fi/a/74-20260852",
+      "title": "VaLePalle maukas voitto Challenge cupissa",
+      "description": "VaLePa oli voitokas kotonaan lentopallon Challenge cupissa. Toinen osaottelu pelataan tammikuun alkupuolella.",
+      "url": "https://yle.fi/a/74-20261587",
+      "category": "Urheilu",
+      "published": "2026-12-09T18:31:33+00:00",
+      "source_type": "full_article",
+      "script": "Lentopallon Challenge cupissa VaLePa otti kotonaan selvän 3-0-voiton sveitsiläisjoukkue Chênois Genèvestä. Ottelun avauserä oli tiukka, mutta sen jälkeen kotijoukkue karkasi voittoon. Otteluparin toinen osaottelu pelataan Sveitsissä tammikuun alussa.",
+      "more": "VaLePan parhaana pistemiehenä loisti 12 pistettä viimeistellyt Atro Berg. Sveitsiläisjoukkueen hakkuri Luca Cardona Abreu oli ottelun paras pistemies 16 pisteellään."
+    },
+    {
+      "title": "Muse-agentti tekee ostoksia ja varaa matkoja, mutta sen tietojen käyttö herättää tietoturvahuolia",
+      "description": "Muse-nimisen tekoälyagentin turvallisuudesta ollaan maailmalla huolissaan.",
+      "url": "https://yle.fi/a/74-20261428",
+      "category": "Pääuutiset",
+      "published": "2026-12-09T18:13:46+00:00",
+      "source_type": "full_article",
+      "script": "Metan uusi Muse-tekoälyagentti on tullut käyttöön Suomessa. Agentti auttaa käyttäjää varaamaan matkoja, lähettämään sähköposteja ja tekemään ostoksia. Palvelun tietoturvasta ja yksityisyydestä on kuitenkin herännyt huolta kansainvälisesti, ja esimerkiksi Amazon on kieltänyt sen yhteensopivuuden kauppansa kanssa.",
+      "more": "Meta korostaa huolehtivansa käyttäjien yksityisyydestä eikä anna agentille pääsyä salasanoihin tai maksutapoihin. Brittiyhtiö BBC:n haastattelema asiantuntija kuitenkin huomauttaa, että tekoälymalliin syötettyä dataa on vaikea poistaa."
+    },
+    {
+      "title": "Kouvola menetti datakeskuksen, ensimmäinen kerta kaupungin datakeskusbuumissa",
+      "description": "Datakeskusyhtiö jätti hankkeensa kaupallisista syistä. Kouvola uskoo edelleen olevansa houkutteleva paikka datakeskuksille.",
+      "url": "https://yle.fi/a/74-20261576",
       "category": "Kotimaa",
-      "published": "2026-12-06T09:39:11+00:00",
+      "published": "2026-12-09T18:03:51+00:00",
       "source_type": "full_article",
-      "script": "Satakunnassa Eurajoella Olkiluodon ydinvoimalan kolmosreaktorin sähköntuotanto on palautettu sähköverkkoon. Tuotanto saatiin täyteen tehoonsa kello 12.54. Reaktoria vaivannut venttiilivika saatiin korjattua odotettua aikaisemmin.",
-      "more": "Syksyllä suoritetun vuosihuollon jälkeen tehonnoston yhteydessä havaitut viat olivat keskeyttäneet sähköntuotannon noin viikon ajaksi."
+      "script": "Kouvolassa Voikkaan entiselle tehdasalueelle suunniteltu datakeskushanke on pysähtynyt. Datakeskusyhtiö NovaGen Data vetäytyi hankkeesta liiketaloudellisista syistä. Kaupungin mukaan vastaavaa ei ole tapahtunut aiemmin tilanteessa, jossa hankkeella on jo luvat.",
+      "more": "Kouvolan kaupunki ei pidä tapausta takaiskuksi, ja alueen datakeskusbuumi jatkuu muun muassa Korialla sekä Kuusankoskella, Myllykoskella ja Ummeljoella."
     },
     {
-      "title": "Oulun perjantaisessa kolarissa kuoli 17- ja 18-vuotiaat nuoret, kuljettajaa epäillään useista rikoksista",
-      "description": "Kaksi henkilöauton kyydissä ollutta nuorta miestä kuoli, kun auto osui sillan pilariin Oulussa. Kuljettaja säilyi hengissä. Hänen epäillään olleen päihtynyt.",
-      "url": "https://yle.fi/a/74-20260850",
+      "title": "Pulkat ja lapiot esiin etelässäkin: lunta sataa pian jopa sakeasti",
+      "description": "Ajokeli voi olla paikoitellen jopa erittäin huono.",
+      "url": "https://yle.fi/a/74-20261572",
       "category": "Pääuutiset",
-      "published": "2026-12-06T09:27:45+00:00",
+      "published": "2026-12-09T17:54:55+00:00",
       "source_type": "full_article",
-      "script": "Oulun perjantaisessa kolarissa kuolivat 17- ja 18-vuotiaat nuoret. Onnettomuudessa henkilöauto osui sillan pilariin huomattavan ylinopeuden vuoksi.",
-      "more": "Poliisi epäilee 21-vuotiasta kuljettajaa muun muassa kahdesta törkeästä kuolemantuottamuksesta ja rattijuopumuksesta. Kuljettajan epäillään olleen alkoholin ja huumausaineiden vaikutuksen alaisena."
+      "script": "Talvisää saapuu eteläiseen Suomeen, ja luvassa on paikoin jopa sakeita lumisateita. Meteorologin mukaan lunta voi kertyä loppuviikon aikana jopa 20–30 senttimetriä. Runsaat sateet saattavat heikittää ajokeliä merkittävästi torstaina ja perjantaina.",
+      "more": ""
     },
     {
-      "title": "Poliisilta poikkeuksellisen tiukka linja: kieltää naamiot Suomi herää -mielenosoituksesta",
-      "description": "Helsingin keskustaan on odotettavissa itsenäisyyspäivänä aiempaa enemmän jännitettä. Poliisi pyrkii pitämään ryhmittymät erillään.",
-      "url": "https://yle.fi/a/74-20260870",
+      "title": "Grönlanti odottaa edelleen Yhdysvaltojen tukikohtasuunnitelmaa",
+      "description": "Nato käynnisti operaation helmikuussa lisätäkseen läsnäoloaan ja yhteistyötään arktisella alueella.",
+      "url": "https://yle.fi/a/74-20261584",
+      "category": "Ulkomaat",
+      "published": "2026-12-09T17:53:27+00:00",
+      "source_type": "full_article",
+      "script": "Grönlannin pääministeri Jens-Frederik Nielsen kertoo, että Yhdysvallat ei ole vielä ilmoittanut uusiin tukikohtasuunnitelmiinsa liittyviä aikatauluja. Grönlanti solmi Yhdysvaltojen ja Tanskan kanssa turvallisuuspopimuksen syyskuussa ja pyrkii saamaan alueelleen Naton Arctic Sentry -operaation.",
+      "more": "Sopimus sallii Yhdysvaltojen perustaa Grönlantiin kaksi uutta tukikohtaa nykyisen lisäksi."
+    },
+    {
+      "title": "Kalevalaiset naiset ostivat metsää Mikkelistä ja nimesivät alueen Louheksi – suojelu kiinnostaa yhä enemmän",
+      "description": "Kalevalaisten naisten liitto osti metsää Mikkelistä, koska alueella on rautakautinen Tuukkalan kalmisto ja paljon vanhoja paikannimiä.",
+      "url": "https://yle.fi/a/74-20261238",
+      "category": "Kotimaa",
+      "published": "2026-12-09T17:48:03+00:00",
+      "source_type": "full_article",
+      "script": "Kalevalaisten naisten liitto on kerännyt varoja metsien suojeluun ja ostanut metsäalueen Mikkelistä Hiidenvuoren suojelualueen kupeesta. Uusi suojelueue nimettiin Louhen metsäksi myyttisen Pohjolan emännän mukaan.",
+      "more": "Keräys tuotti 63 000 euroa, minkä lisäksi Luonnonperintösäätiö rahoitti loput kauppahinnasta. Kansalaisten ja yhteisöjen halu metsien suojeluun on kasvanut."
+    },
+    {
+      "title": "Nyrkkeilyn vuosisadan brittikohtaamisessa sanasota: Fury ja Joshua herjasivat – ”Minä olen sinun vuokranantajasi”",
+      "description": "Ottelussa on kyse avoinna olevasta WBA:n raskaansarjan mestaruusvyöstä, ja voittajasta tulee kolminkertainen maailmanmestari.",
+      "url": "https://yle.fi/a/74-20261578",
+      "category": "Urheilu",
+      "published": "2026-12-09T17:47:08+00:00",
+      "source_type": "full_article",
+      "script": "Nyrkkeilyn raskaansarjan ottelun alla Tyson Fury ja Anthony Joshua ottivat rajusti yhteen sanallisesti keskiviikon lehdistötilaisuudessa. Cardiffissa lauantain vastaisena yönä käytävässä ottelussa on kyse avoinna olevasta WBA:n raskaansarjan mestaruusvyöstä.",
+      "more": ""
+    },
+    {
+      "title": "Axios: FBI:n johtaja Patel kävi sunnuntaina Moskovassa",
+      "description": "",
+      "url": "https://yle.fi/a/74-20261583",
+      "category": "Ulkomaat",
+      "published": "2026-12-09T17:45:20+00:00",
+      "source_type": "full_article",
+      "script": "Yhdysvaltain liittovaltion poliisin FBI:n johtaja Kash Patel matkusti sunnuntaina Moskovaan ja tapasi Venäjän viranomaisia, uutismedia Axios kertoo. Kyseessä on ensimmäinen kerta, kun FBI:n johtaja vierailee Moskovassa sitten vuoden 2013.",
+      "more": ""
+    },
+    {
+      "title": "Britanniassa ja Tanskassa varoitettiin Microsoftin tietoturva-aukosta",
+      "description": "Viranomaisten mukaan haavoittuvuutta käytetään jo hyväksi hyökkäyksissä.",
+      "url": "https://yle.fi/a/74-20261581",
+      "category": "Ulkomaat",
+      "published": "2026-12-09T17:31:06+00:00",
+      "source_type": "full_article",
+      "script": "Britannian kyberturvallisuusviranomainen kehottaa organisaatioita suojaamaan järjestelmänsä Microsoftin .NET Framework -ohjelmiston kriittiseltä tietoturva-aukolta. Haavoittuvuutta käytetään jo hyväksi hyökkäyksissä, ja se mahdollistaa haitallisen koodin suorittamisen ilman kirjautumista. Myös Tanskassa potilassovellukseen pääsyä keskeytettiin päivityksen ajaksi.",
+      "more": ""
+    },
+    {
+      "title": "Demokraattitähti Alexandria Ocasio-Cortez ei lähde presidenttiehdokkaaksi – Hyvä strategia, sanoo professori",
+      "description": "Republikaanit ovat nimittäneet 37-vuotiasta Ocazio-Cortezia ”taaperoksi ratin takana”.",
+      "url": "https://yle.fi/a/74-20261486",
       "category": "Pääuutiset",
-      "published": "2026-12-06T12:21:17+00:00",
+      "published": "2026-12-09T17:14:07+00:00",
       "source_type": "full_article",
-      "script": "Helsingissä vietetään itsenäisyyspäivää useiden mielenosoitusten merkeissä. Poliisi on kieltänyt naamiot Suomi herää -mielenosoituksesta ja puuttunut tilanteeseen.",
-      "more": "Poliisi pyrkii pitämään vastakkaiset mielenosoitusryhmät erillään toisistaan. Helsingissä marssivat muun muassa datakeskuksia vastustavat tahot sekä äärioikeistolaiset ryhmät."
+      "script": "New Yorkin kongressiedustaja Alexandria Ocasio-Cortez on ilmoittanut pyrkivänsä senaattoriksi vuoden 2028 vaaleissa. Vaikka häntä on pidetty yhtenä demokraattien mahdollisista tulevista presidenttiehdokkaista, asiantuntijoiden mukaan senaattorin paikka kasvattaa hänen näkyvyyttään ja kokemustaan liittovaltiotason politiikasta.",
+      "more": ""
     },
     {
-      "title": "Pakistanin kaivoshyökkäyksessä käytettiin autopommia",
-      "description": "Kaivosta ylläpitävä kanadalaisyhtiö kertoi keskeyttäneensä työt kaivoksella.",
-      "url": "https://yle.fi/a/74-20260841",
-      "category": "Ulkomaat",
-      "published": "2026-12-06T08:15:22+00:00",
+      "title": "Outo tauti tappoi kalat Luumäellä – vasta ensi kesänä selviää, mitä järveen jäi joukkokuoleman jälkeen",
+      "description": "Urpalonjärvessä kuoli yllättäen suuri määrä kaloja tänä syksynä. Kalat tappoi todennäköisesti tarttumalevä.",
+      "url": "https://yle.fi/a/74-20261348",
+      "category": "Kotimaa",
+      "published": "2026-12-09T17:05:30+00:00",
       "source_type": "full_article",
-      "script": "Pakistanin suurimmalla kuparikaivoksella Balochistanissa on tapahtunut tuhoisa hyökkäys, jossa käytettiin räjähteillä lastattua autoa. Iskussa on kuollut kahdeksan ihmistä.",
-      "more": "Separatistinen Balochistanin vapautusrintama ilmoitti tehneensä iskun. Kaivosta ylläpitävä kanadalaisyhtiö on keskeyttänyt työt alueella."
+      "script": "Luumäen Urpalonjärven kalaston elpyminen syksyn joukkokuoleman jälkeen vie arvioiden mukaan vuosia. Kalojen tappajaksi on varmistumassa chrysochromulina-sukuun kuuluva tarttumalevä, joka tukkii kalojen kidukset.",
+      "more": ""
     },
     {
-      "title": "Ainakin 72 ihmistä kuoli aseryhmien hyökkäyksissä Nigeriassa",
-      "description": "",
-      "url": "https://yle.fi/a/74-20260868",
-      "category": "Ulkomaat",
-      "published": "2026-12-06T12:00:12+00:00",
-      "source_type": "full_article",
-      "script": "Keski-Nigeriassa tapahtuneissa aseellisissa hyökkäyksissä on kuollut ainakin 72 ihmistä. Väkivalta kesti kolme päivää ja kohdistui paikallisiin yhteisöihin Plateaun osavaltiossa.",
-      "more": "Hyökkääjien henkilöllisyyttä ei ole vahvistettu, eikä mikään ryhmä ole toistaiseksi ottanut vastuuta väkivallasta."
-    },
-    {
-      "title": "Kiihtyvä väkivalta vaikeuttaa ebolaepidemian hillitsemistä Kongossa, sanoo WHO:n pääjohtaja",
-      "description": "",
-      "url": "https://yle.fi/a/74-20260859",
-      "category": "Ulkomaat",
-      "published": "2026-12-06T10:43:45+00:00",
-      "source_type": "full_article",
-      "script": "Maailman terveysjärjestö WHO:n pääjohtaja Tedros Adhanom Ghebreyesus varoittaa kiihtyvän väkivallan vaikeuttavan ebolaepidemian hillitsemistä Kongon demokraattisessa tasavallassa.",
-      "more": "Konfliktin ja terveydenhuollon työntekijöihin kohdistettujen iskujen pelätään johtavan siihen, että epidemia riistäytyy käsistä."
-    },
-    {
-      "title": "Yli kymmenen vuotta sitten kadonneen malesialaiskoneen etsinnät jatkuvat jälleen",
-      "description": "Kone katosi vuonna 2014 matkalla Kuala Lumpurista Pekingiin.",
-      "url": "https://yle.fi/a/74-20260846",
-      "category": "Ulkomaat",
-      "published": "2026-12-06T09:13:39+00:00",
-      "source_type": "full_article",
-      "script": "Yli kymmenen vuotta sitten kadonneen malesialaiskoneen MH370:n etsinnät jatkuvat jälleen. Etsinnöistä vastaa merentutkimusyhtiö Ocean Infinity.",
-      "more": "Kone katosi vuonna 2014 matkalla Kuala Lumpurista Pekingiin mukanaan 239 ihmistä. Yhtiö saa palkkion vain, jos hylky löytyy."
-    },
-    {
-      "title": "Joulukuun lämpöennätykset paukkuvat Shanghaissa, Pekingissä satoi lunta",
-      "description": "",
-      "url": "https://yle.fi/a/74-20260845",
-      "category": "Ulkomaat",
-      "published": "2026-12-06T09:06:30+00:00",
-      "source_type": "full_article",
-      "script": "Kiinassa Shanghaissa on rikottu joulukuun lämpöennätys lämpötilan noustessa 26,6 asteeseen. Samaan aikaan maan pääkaupungissa Pekingissä on satanut ensilumi.",
-      "more": "Myös Hongkongissa mitattiin kuluvalla viikolla uusi joulukuun lämpöennätys, kun lämpötila kohosi lähes 29 asteeseen."
-    },
-    {
-      "title": "Älylasien varjopuolet näkyvät jo Suomessa – poliisi tutkii ainakin seitsemää epäiltyä rikosta",
-      "description": "Poliisi tutkii tällä hetkellä ainakin seitsemää älylasien käyttöön liittyvää epäiltyä rikosta Suomessa.",
-      "url": "https://yle.fi/a/74-20259147",
+      "title": "Eisenkot sopi hallitusyhteistyöstä ääriortodoksijuutalaisten kanssa",
+      "description": "Knessetin on määrä äänestää torstaina Eisenkotin hallituksen hyväksymisestä.",
+      "url": "https://yle.fi/a/74-20261577",
       "category": "Pääuutiset",
-      "published": "2026-12-06T09:02:04+00:00",
+      "published": "2026-12-09T16:52:46+00:00",
       "source_type": "full_article",
-      "script": "Suomessa poliisilla on tutkinnana ainakin seitsemän tapausta, joissa älylasien käyttäjää epäillään rikoksesta. Rikosnimikkeinä on muun muassa kunnianloukkauksia.",
-      "more": "Tapaukset liittyvät luvattomaan kuvaamiseen ja videoiden jakamiseen sosiaalisessa mediassa ilman asianmukaista lupaa."
+      "script": "Israelissa ääriortodoksijuutalaisten puolue on sopinut hallitusyhteistyöstä Gadi Eisenkotin kanssa. Sopimuksen myötä Eisenkot varmisti riittävän äänimäärän hallituksensa tueksi, ja Knessetin on määrä äänestää hallituksen hyväksymisestä torstaina.",
+      "more": ""
     },
     {
-      "title": "Fort Hoodin joukkoampuja on teloitettu Yhdysvalloissa",
-      "description": "",
-      "url": "https://yle.fi/a/74-20260812",
+      "title": "Suomi kohtaa salibandyn MM-kisojen puolivälierissä yllätysjoukkue Slovenian",
+      "description": "Salibandyn MM-kisojen puolivälierät pelataan torstaina ja perjantaina.",
+      "url": "https://yle.fi/a/74-20261575",
+      "category": "Urheilu",
+      "published": "2026-12-09T16:40:56+00:00",
+      "source_type": "full_article",
+      "script": "Salibandyn miesten MM-kisojen neljännesvälierissä Slovenia yllätti Saksan rangaistuslaukausten jälkeen ja eteni puolivälieriin Suomea vastaan. Suomen ja Slovenian välinen ottelu pelataan torstaina.",
+      "more": ""
+    },
+    {
+      "title": "Suomalaisen suunnittelijan koru Hollywood-elokuvassa: ”Epäusko oli ensimmäinen reaktio”",
+      "description": "Korutaiteilija on Tytti Lindström on joutunut vaikenemaan, sillä salassapitosopimus on estänynyt julkisen kertomisen asiasta.",
+      "url": "https://yle.fi/a/74-20261527",
+      "category": "Pääuutiset",
+      "published": "2026-12-09T16:40:37+00:00",
+      "source_type": "full_article",
+      "script": "Suomalainen korutaiteilija Tytti Lindström on saanut suunnittelemansa korun Hollywood-elokuvaan. Local Void III -koru nähdään Oscar-palkitun Susanne Bierin ohjaamassa Practical Magic: Lumotut sisaret -elokuvassa, jossa sitä kantaa näyttelijä Stockard Channing.",
+      "more": ""
+    },
+    {
+      "title": "Soleiini-proteiini voi tulla kauppoihin jo ensi vuonna – vain vahvistus EU:lta odotuttaa",
+      "description": "Solar Foods ja SOK ovat sopineet soleiini-proteiinituotteisiin liittyvästä alustavasta kaupallisesta yhteistyöstä.",
+      "url": "https://yle.fi/a/74-20261406",
+      "category": "Kotimaa",
+      "published": "2026-12-09T16:27:43+00:00",
+      "source_type": "full_article",
+      "script": "Biotekniikkayhtiö Solar Foods ja SOK suunnittelevat tuovansa ilmasta ja sähköstä valmistetun soleiini-proteiinin suomalaisten kauppojen hyllyille. Aiesopimuksen toteutuminen edellyttää vielä Euroopan komission lopullista hyväksyntää uuselintarvikkeeksi.",
+      "more": ""
+    },
+    {
+      "title": "Dianan kostomekko myytiin 5,8 miljoonalla dollarilla – arvio ylittyi moninkertaisesti",
+      "description": "Prinsessa Dianan kuuluisan kostomekon hinnaksi arvioitiin etukäteen yli 300 000 dollaria.",
+      "url": "https://yle.fi/a/74-20261574",
+      "category": "Pääuutiset",
+      "published": "2026-12-09T16:27:25+00:00",
+      "source_type": "full_article",
+      "script": "Prinsessa Dianan kuuluisa musta niin sanottu kostomekka myytiin New Yorkissa huutokaupalla 5,8 miljoonalla dollarilla eli noin 5,3 miljoonalla eurolla. Hinta ylitti huutokauppatalo Sotheby'sin ennakkoarvion moninkertaisesti.",
+      "more": ""
+    },
+    {
+      "title": "Move-mittaukset eivät vaikuta liikunnan arvosanaan, ja se saattaa näkyä tuloksissa",
+      "description": "Liikkuvuutta ja kuntoa mittaavat Move-mittaukset tehdään 5. ja 8. luokkalaisille vuosittain. Mittaukset eivät saa vaikuttaa oppilaan arvosanaan.",
+      "url": "https://yle.fi/a/74-20261219",
+      "category": "Kotimaa",
+      "published": "2026-12-09T16:17:49+00:00",
+      "source_type": "full_article",
+      "script": "Koululaisten fyysistä kuntoa mittaavat Move-mittaukset herättävät keskustelua, sillä ne eivät vaikuta oppilaiden arvosanoihin. Opetushallituksen mukaan arviointi ei voi kohdistua henkilökohtaisiin ominaisuuksiin, ja asiantuntijat peräänkuuluttavatkin testeihin lisää motivaatiota.",
+      "more": ""
+    },
+    {
+      "title": "Venäjä vaatii pääsyä tyttöjen MM-jääkiekkokisoihin – tai kisojen perumista",
+      "description": "Venäjä haluaa osallistua tyttöjen MM-jääkiekkoon, mutta jos se ei pääse mukaan, maa vaatii turnauksen perumista.",
+      "url": "https://yle.fi/a/74-20261567",
+      "category": "Urheilu",
+      "published": "2026-12-09T16:12:04+00:00",
+      "source_type": "full_article",
+      "script": "Venäjän jääkiekkoliitto on vaatinut Kansainväliseltä jääkiekkoliitolta IIHF:ltä, että Venäjä sallitaan mukaan tammikuussa Tšekissä pelattaviin tyttöjen alle 18-vuotiaiden MM-kisoihin. Mikäli osallistuminen estetään, Venäjä vaatii turnauksen perumista tai siirtämistä.",
+      "more": ""
+    },
+    {
+      "title": "EU haluaa saada kovemmat ”kauppa-aseet” käyttöönsä – taustalla erityisesti huoli Kiinasta",
+      "description": "Euroopan komissio esittää uusia keinoja kauppapoliittisten uhkien torjuntaan.",
+      "url": "https://yle.fi/a/74-20261484",
       "category": "Ulkomaat",
-      "published": "2026-12-05T19:27:19+00:00",
+      "published": "2026-12-09T15:55:14+00:00",
       "source_type": "full_article",
-      "script": "Yhdysvaltain armeija on teloittanut Fort Hoodin sotilastukikohdassa vuonna 2009 tehdystä joukkomurhasta tuomitun Nidal Hasanin.",
-      "more": "Teloitus suoritettiin ampumalla. Kyseessä on ensimmäinen Yhdysvaltain asevoimien toteuttama teloitustuomio sitten vuoden 1961."
+      "script": "Euroopan komissio esittää uusia keinoja EU:n kauppapoliittisten uhkien torjuntaan ja toimitusketjujen turvaamiseen. Esityksen taustalla on erityisesti huoli Kiinasta sekä pyrkimys suojella eurooppalaisia yrityksiä epäreilulta kilpailulta.",
+      "more": ""
     },
     {
-      "title": "Demokraattijohtaja Schumer ei pyri uudelle kaudelle seuraavissa vaaleissa",
-      "description": "",
-      "url": "https://yle.fi/a/74-20260860",
+      "title": "Ruotsi vapautti toukokuussa haltuun otetun säiliöaluksen",
+      "description": "Aluksen uskottiin kuuluvan Venäjän varjolaivastoon.",
+      "url": "https://yle.fi/a/74-20261571",
       "category": "Ulkomaat",
-      "published": "2026-12-06T10:55:41+00:00",
+      "published": "2026-12-09T15:54:18+00:00",
       "source_type": "full_article",
-      "script": "Yhdysvaltain senaatin demokraattijohtaja Chuck Schumer ilmoittaa, ettei hän pyri uudelle kaudelle vuoden 2028 vaaleissa.",
-      "more": "76-vuotias Schumer kertoo haluavansa antaa tilaa seuraajalle ja jakaa kokemustaan kollegoilleen ennen väistymistään."
-    },
-    {
-      "title": "Israelin Eisenkotin pitää ilmoittaa iltaan mennessä hallituksen muodostamisesta",
-      "description": "Eisenkot tavoittelee laajaa hallitusta.",
-      "url": "https://yle.fi/a/74-20260829",
-      "category": "Ulkomaat",
-      "published": "2026-12-06T05:25:51+00:00",
-      "source_type": "full_article",
-      "script": "Israelin entisen asevoimien komentajan Gadi Eisenkotin pitää ilmoittaa sunnuntai-iltaan mennessä hallituksen muodostamisesta tai pyytää lisäaikaa.",
-      "more": "Eisenkot tavoittelee laajaa hallitusta tai vaihtoehtoisesti vähemmistöhallitusta, joka syrjäyttäisi pääministeri Benjamin Netanjahun."
-    },
-    {
-      "title": "Ruotsissa poliisi tutkii vaaralliseksi epäiltyä esinettä",
-      "description": "Poliisi on aloittanut esitutkinnan tuhotyön yrityksestä sekä törkeästä räjähtäviä aineita koskevan lain rikkomisesta.",
-      "url": "https://yle.fi/a/74-20260836",
-      "category": "Ulkomaat",
-      "published": "2026-12-06T07:38:06+00:00",
-      "source_type": "full_article",
-      "script": "Ruotsin poliisi tutkii Märstasta löytynyttä vaaralliseksi epäiltyä esinettä. Alue on eristetty, ja esitutkinta on aloitettu tuhotyön yrityksestä sekä räjähdeainerikoksesta.",
-      "more": "Poliisin rikosteknikot ovat paikalla tutkintaorganisaation kanssa, eikä yleisölle arvioida aiheutuvan välitöntä vaaraa."
-    },
-    {
-      "title": "Dopingista kärynnyt hiihtotähti palasi räväkästi huipulle – härnäsi heti ruotsalaisia ja norjalaisia",
-      "description": "Puolentoista vuoden dopingpannasta vapautunut Saksan Victoria Carl onnistui haastamaan heti kovia ruotsalaisia. Johanna Matintalon mukaan Carl on tuomionsa kärsinyt.",
-      "url": "https://yle.fi/a/74-20260869",
-      "category": "Urheilu",
-      "published": "2026-12-06T13:40:45+00:00",
-      "source_type": "full_article",
-      "script": "Dopingpannasta vapautunut saksalaismaastohiihtäjä Victoria Carl teki vahvan paluun maailmancuviin Trondheimissa sijoittuen distanssimatkoilla kärkikahinoihin.",
-      "more": "Carl antoi aiemmin positiivisen dopingnäytteen yskänlääkkeestä, mutta on nyt kärsinyt rangaistuksensa ja palannut kilpaladuille."
-    },
-    {
-      "title": "Suomelle rutiinipelillä 5–0-voitto Norjasta – seuraa MM-salibandyottelua suorana",
-      "description": "MM-avausottelunsa voittanut Suomi kohtaa sunnuntaina Norjan kello 14 alkavassa ottelussa. Yle seuraa ottelua tässä artikkelissa.",
-      "url": "https://yle.fi/a/74-20260866",
-      "category": "Urheilu",
-      "published": "2026-12-06T11:30:22+00:00",
-      "source_type": "full_article",
-      "script": "Suomi otti rutiinivoiton Norjasta miesten salibandyn MM-kisoissa Tampereella maalein 5–0.",
-      "more": "Maalivahti Oskari Fälden piti ottelussa nollan, ja voiton myötä Suomi jatkaa vahvaa kulkuaan kotiturnauksessaan."
-    },
-    {
-      "title": "Ronny Brännkärr rikkoi Jani Sievisen Suomen ennätyksen",
-      "description": "Ronny Brännkärrin saldo lyhyen radan MM-kisoista oli kolme Suomen ennätystä.",
-      "url": "https://yle.fi/a/74-20260830",
-      "category": "Urheilu",
-      "published": "2026-12-06T06:13:07+00:00",
-      "source_type": "full_article",
-      "script": "Uimari Ronny Brännkärr ui lyhyen radan MM-kisoissa Pekingissä uuden 200 metrin selkäuinnin Suomen ennätyksen.",
-      "more": "Brännkärr alitti Jani Sievisen 30 vuotta vanhan ennätyksen ajalla 1.52,09 ja rikkoi kisoissa yhteensä kolme SE-tulosta."
-    },
-    {
-      "title": "Emil Larmi onnistui maalinteossa Ruotsissa – viimeksi vastaavaa tapahtunut 18 vuotta sitten",
-      "description": "Emil Larmi kertoi aeimmin ärsyyntyneensä siitä, ettei saanut mahdollisuutta maalintekoon. Lauantaina maali viimein syntyi.",
-      "url": "https://yle.fi/a/74-20260834",
-      "category": "Urheilu",
-      "published": "2026-12-06T07:16:25+00:00",
-      "source_type": "full_article",
-      "script": "Maalivahti Emil Larmi teki maalin Ruotsin SHL-liigan ottelussa, kun Färjestad voitti HV71:n maalein 5–2.",
-      "more": "Larmi laukoi kiekon vastustajan tyhjään maaliin ottelun lopussa. Vastaavaa ei ole nähty Ruotsin pääsarjassa 18 vuoteen."
-    },
-    {
-      "title": "Artturi Lehkonen teki maalillaan suomalaishistoriaa – Sebastian Aho jatkoi pistetehtailuaan",
-      "description": "Artturi Lehkonen osui Coloradon voitossa ja nousi Teemu Selänteen, Patrik Laineen ja Mikko Rantasen rinnalle.",
-      "url": "https://yle.fi/a/74-20260828",
-      "category": "Urheilu",
-      "published": "2026-12-06T05:07:03+00:00",
-      "source_type": "full_article",
-      "script": "Artturi Lehkonen teki suomalaishistoriaa NHL-kiekkoilussa nousemalla kauden 20. maalillaan harvinaiseen tilastoon Colorado Avalanchen voittaessa.",
-      "more": "Lehkosesta tuli neljäs suomalaispelaaja 30 viime vuoden aikana, joka on tehnyt 20 maalia kauden 30 ensimmäisessä ottelussa."
-    },
-    {
-      "title": "Helmarit suorasanaisina MM-unelman tuhoutumisesta – asiantuntijalta yksi kysymys, joka määrittää päävalmentajan jatkon",
-      "description": "Lauantai-illan ottelun jälkeen Ylen studiossa puitiin Italian kovaa oppituntia Helmareille sekä päävalmentaja Marko Salorannan jatkoa.",
-      "url": "https://yle.fi/a/74-20260822",
-      "category": "Urheilu",
-      "published": "2026-12-06T06:01:47+00:00",
-      "source_type": "full_article",
-      "script": "Suomen naisten jalkapallomaajoukkueen Helmareiden MM-unelma kaatui Tarantossa, kun Italia voitti jatkokarsintaottelun 2–0.",
-      "more": "Ottelupari päättyi Italialle yhteismaalein 3–0, minkä myötä Suomen tie ensi kesän MM-kisoihin katkesi."
+      "script": "Ruotsin rannikkovartiosto on vapaututtanut Itämerellä seitsemän kuukautta sitten haltuun otetun Jin Hui -säiliöaluksen. Alusta epäiltiin väärien asiakirjojen käytöstä ja kytköksistä Venäjän varjolaivastoon, mutta se purjehtii nyt Kamerunin lipun alla.",
+      "more": ""
     }
   ]
 }
