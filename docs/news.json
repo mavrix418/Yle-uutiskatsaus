@@ -1,235 +1,395 @@
 {
-  "generated": "2026-12-23T11:56:53.002076+00:00",
+  "generated": "2026-12-24T12:01:50.541529+00:00",
   "stories": [
     {
-      "title": "Ilmavoimat ampui alas todennäköisen droonin Pihtiputaan lähellä",
-      "description": "Ilmavoimat havaitsi Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen ja torjui sen tänään keskiviikkona.",
-      "url": "https://yle.fi/a/74-20263881",
+      "title": "Metan älylasit kiellettiin Hollannissa",
+      "description": "Teknologiajättiä uhkaa pahimmillaan 10 miljoonan euron sakko. Yhtiö aikoo valittaa oikeuden ratkaisusta.",
+      "url": "https://yle.fi/a/74-20263969",
+      "category": "Ulkomaat",
+      "published": "2026-12-24T11:48:29+00:00",
+      "source_type": "full_article",
+      "script": "Hollantilainen tuomioistuin on asettanut Meta-yhtiön kameralliset älylasit väliaikaiseen myyntikieltoon. Oikeuden mukaan laitteet vaarantavat yksityisyyttä, sillä niiden tallennuksesta kertova valo on riittämätön eikä Meta turvaa sivullisten yksityisyyttä tarpeeksi. Yhtiötä uhkaa enimmillään 10 miljoonan euron uhkasakko, ja Meta on ilmoittanut valittavansa päätöksestä.",
+      "more": "Päätös kieltää Metaa käsittelemästä Hollannissa asuvien ihmisten tallenteita esimerkiksi tekoälymallien kouluttamiseen. Uhkasakko voi alkaa 18. tammikuuta alkaen 100 000 eurosta päivässä."
+    },
+    {
+      "title": "Asiantuntija: ”Suomen ei pidä olla etulinjassa” – pelote Venäjän Itämeren liikenteelle syntyy Pohjanmerellä",
+      "description": "Jukka Savolaisen mukaan mahdollinen Legoland-tiedusteluyhteistyö vahvistaa myös Suomen puolustusta, koska Pohjanmeren valtiot syventävät yhteistyötään.",
+      "url": "https://yle.fi/a/74-20263724",
       "category": "Pääuutiset",
-      "published": "2026-12-23T11:00:56+00:00",
+      "published": "2026-12-24T11:23:43+00:00",
       "source_type": "full_article",
-      "script": "Ilmavoimat ampui keskiviikkona alas Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen lähellä Pihtipudasta. Kohdetta seurattiin pitkään rajata asti, ja se torjuttiin alueella, josta ei aiheutunut vaaraa väestölle. Viranomaiset eristävät aluetta parhaillaan.",
-      "more": "Torjunta tehtiin Havukkamäen alueella noin 20 kilometriä Pihtiputaasta koilliseen kello 11.55."
+      "script": "Pohjanmeren rantavaltioiden tiedusteluphteistyö vahvistaa myös Suomen turvallisuutta, arvioi Hybridiosaamiskeskuksen verkostojohtaja Jukka Savolainen. Alun perin kriittisen infrastruktuurin suojaamiseen luotu yhteistyö on laajentunut tukemaan Ukrainaa. Savolaisen mukaan mahdollinen Venäjän meriliikenteen pysäyttäminen konfliktitilanteessa olisi tehokkainta toteuttaa Pohjanmerellä Naton yhteisoperaationa.",
+      "more": "Savolainen muistuttaa, että Suomen ei tule olla etulinjassa, ja Venäjän kauppamerenkulun katkaiseminen olisi kansainvälisen oikeuden mukainen sotatoimi."
     },
     {
-      "title": "Google keskeytti metsätyöt jälleen Haminassa – LVV selvittää, onko rikottu lakia",
-      "description": "Googlen Suomen yhtiö on keskeyttänyt metsätyöt Haminassa Summassa sijaitsevalla tontillaan. Lupa- ja valvontavirasto selvittää, onko yhtiö rikkonut lakia.",
-      "url": "https://yle.fi/a/74-20263878",
-      "category": "Kotimaa",
-      "published": "2026-12-23T11:44:19+00:00",
+      "title": "Turussa julistettiin joulurauha",
+      "description": "Turun kaupungin protokollapäällikkö Mika Akkanen on julistanut joulurauhan alkaen vuodesta 2013.",
+      "url": "https://yle.fi/a/74-20261295",
+      "category": "Pääuutiset",
+      "published": "2026-12-24T09:28:34+00:00",
       "source_type": "full_article",
-      "script": "Googlen Suomen yhtiö on keskeyttänyt metsätyöt Haminassa sijaitsevalla tontillaan sen jälkeen, kun Suomen luonnonsuojeluliiton Kymenlaakson piiri epäili töiden rikkovan luonnonsuojelulakia ja uhkaavan liito-oravia. Lupa- ja valvontavirasto selvittää asiaa, ja yhtiöllä on tammikuun alulle asti aikaa tehdä selvitys alueen töistä.",
-      "more": "Tuike Finland omistaa Haminassa noin 200 hehtaaria maata ja laajentaa palvelinkeskustaan."
+      "script": "Turussa on julistettu perinteinen joulurauha Brinkkalan talon parvekkeelta. Seremoniamestarina toimi kaupungin protokollapäällikkö Mika Akkanen, joka on lukenut julistuksen vuodesta 2013 lähtien. Tilaisuudessa kuultiin Laivaston soittokuntaa ja kuoroja, ja tapahtumaan odotettiin yli 15 000:ta katsojaa.",
+      "more": "Joulurauhan julistus on luettu Turussa lähes katkeamattomana perinteenä jo 700 vuoden ajan. Ensimmäisen kerran perinne kuultiin radiossa vuonna 1935."
     },
     {
-      "title": "Poliisi on päässyt kuulemaan yliajon uhriksi Turussa joutunutta tullin työntekijää – yliajajaa esitetään vangittavaksi",
-      "description": "Yliajaja on 67-vuotias Puolan kansalainen. Poliisi esittää esittää miestä vangittavaksi epäiltynä murhan yrityksestä.",
-      "url": "https://yle.fi/a/74-20263884",
-      "category": "Kotimaa",
-      "published": "2026-12-23T11:11:55+00:00",
+      "title": "Näin tapahtumat etenivät minuutti minuutilta: ilma-alus ylitti itärajan ja ilmavoimat ampui sen alas",
+      "description": "Ilmavoimat ampui keskiviikona alas Venäjältä saapuneen ilma-aluksen. Ilma-aluksen jäänteitä löytyi tostaina aamuyöllä Pohjois-Pohjanmaan Pyhäjärveltä.",
+      "url": "https://yle.fi/a/74-20263961",
+      "category": "Pääuutiset",
+      "published": "2026-12-24T09:12:49+00:00",
       "source_type": "full_article",
-      "script": "Poliisi on päässyt kuulemaan Turun satamassa maanantaina tullimiehen päälle ajanutta 67-vuotiasta ulkomaalaismiestä sekä tilanteessa vakavasti loukkaantunutta tullin työntekijää. Poliisi esittää miestä vangittavaksi murhan yrityksestä. Miehellä on ainakin Puolan kansalaisuus, eikä teolle ole löytynyt selkeää syytä.",
-      "more": "Tullin ajoneuvotarkastukseen ohjattu mies pakeni tarkastushallista."
+      "script": "Ilmavoimat ampui keskiviikkona alas Venäjältä Suomen ilmatilaan saapuneen miehittämättömän ilma-aluksen, joka oli joko drooni tai ohjus. Hävittäjät seurasivat kohdetta, ja tulenavauskäskyn jälkeen toinen kone ampui sen alas harvaan asutulle metsätalousalueelle Pyhäjärvelle.",
+      "more": "Alma-aluksen jäänteet löytyivät torstaina aamuyöllä Pyhäjärven Havukkamäestä. Tapauksesta ei aiheutunut henkilövahinkoja, ja poliisi on eristänyt alueen."
     },
     {
-      "title": "Kaksi ihmistä loukkaantui ammuskelussa Kouvolassa, poliisi on ottanut yhden kiinni",
-      "description": "Kaakkois-Suomen poliisin mukaan tapauksesta ei ollut vaaraa ulkopuolisille.",
-      "url": "https://yle.fi/a/74-20263818",
-      "category": "Kotimaa",
-      "published": "2026-12-23T07:12:52+00:00",
+      "title": "Zelenskyi ehdottaa tulitaukojen laajentamista",
+      "description": "Joukko eurooppalaisia maita pitää ehdotusta tervetulleena.",
+      "url": "https://yle.fi/a/74-20263962",
+      "category": "Ulkomaat",
+      "published": "2026-12-24T08:23:27+00:00",
       "source_type": "full_article",
-      "script": "Kaksi ihmistä on loukkaantunut väkivaltaisessa välikohtauksessa Kouvolan Viitakummussa. Poliisi sai tehtävälle hälytyksen keskiviikkoaamuna ja on ottanut yhden henkilön kiinni teosta epäiltynä. Tilanteesta ei ollut vaaraa sivullisille.",
-      "more": "Alueella alkoi aamupäivällä poliisin tekninen tutkinta."
+      "script": "Ukrainan presidentti Volodymyr Zelenskyi ehdottaa Ukrainan ja Venäjän välisen tulitauon laajentamista kattamaan myös sovittujen lyhyiden tulitaukojen väliset ajat. Viisi eurooppalaista maata ja EU-johto pitävät ehdotusta tervetulleena ja näkevät tilanteessa mahdollisuuden pysyvään rauhaan.",
+      "more": "Ukraina ja Venäjä aloittivat keskiviikkona kaksipäiväisen tulitauon, minkä lisäksi Yhdysvallat ja Venäjä ovat sopineet muista 48 tunnin tulitauoista uutenavuotena ja ortodoksisena jouluna."
     },
     {
-      "title": "Äiti ja veli näkivät, kun nuori mies puukotettiin hengiltä päättäjäisiltana – tekijälle yli yhdeksän vuoden tuomio taposta",
-      "description": "Pieksämäellä koulun päättäjäisjuhlien keskellä tapahtuneella rikoksella oli lukuisia silminnäkijöitä.",
-      "url": "https://yle.fi/a/74-20263593",
-      "category": "Kotimaa",
-      "published": "2026-12-23T10:50:41+00:00",
+      "title": "Pohjois-Norjasta kaksi vuotta sitten lähtenyt seikkailijakaksikko pääsi perille Afrikan eteläkärkeen",
+      "description": "Seikkailijat kulkivat yli 23 000 kilometriä kahden vuoden aikana. Matkaan lähdettiin hiihtäen ja perille saavuttiin pyöräillen.",
+      "url": "https://yle.fi/a/74-20263587",
+      "category": "Pääuutiset",
+      "published": "2026-12-24T07:26:15+00:00",
       "source_type": "full_article",
-      "script": "Etelä-Savon käräjäoikeus on tuomcinut parikymppisen miesvangin yli yhdeksän vuoden vankeusrangaistukseen Pieksämäellä toukokuussa tapahtuneesta taposta. Tekijä puukotti 20-vuotiasta miestä koulun päättäjäisjuhlien keskellä Hiekanpään rannassa. Uhri kuoli vammoihinsa paikan päällä.",
-      "more": ""
+      "script": "Kaksi suomalaista seikkailijaa, Laura Rautavuori ja Peyman Almar, ovat saavuttaneet Afrikan eteläkärjen liki kahden vuoden urakan jälkeen. Kaksikko aloitti matkansa Pohjois-Norjasta Nordkapista, ja matkan varrella taitettiin yli 23 000 kilometriä eri kulkuvälineillä.",
+      "more": "Matka alkoi hiihtäen ja juosten Suomen halki, jatkui uimalla Suomenlahden yli Viroon, pyöräillen Euroopan halki sekä purjehtien ja pyöräillen Afrikassa."
     },
     {
-      "title": "SM-liigan Jyrki Seppä: Neuvottelut käyntiin ”kapinaseurojen” kanssa joulun jälkeen",
-      "description": "SM-liigan hallituksen puheenjohtaja Jyrki Seppä kertoo, että tulevissa neuvotteluissa pyritään löytämään kaikkia seuroja tyydyttävä ratkaisu.",
-      "url": "https://yle.fi/a/74-20263849",
+      "title": "PWHL:n suomalaispelaajat saavat Ylen asiantuntijalta kehuja – ”Näyttää erittäin hyvältä”",
+      "description": "Esiin nousee etenkin ensikertalaisena sarjassa pelaava Elisa Holopainen, joka on tehnyt neljässä pelissä neljä maalia.",
+      "url": "https://yle.fi/a/74-20263883",
       "category": "Urheilu",
-      "published": "2026-12-23T11:45:40+00:00",
+      "published": "2026-12-24T07:03:34+00:00",
       "source_type": "full_article",
-      "script": "SM-liigan seurojen väliset neuvottelut kuuden seuran kapina-aikeista on tarkoitus käynnistää joulun jälkeen. SM-liigan hallituksen puheenjohtaja Jyrki Seppä kertoo, että tarkoituksena on kartoittaa osapuolten tavoitteita ja hakea ratkaisua. Muut 11 liigaseuraa ilmoittivat aiemmin yksimielisesti, etteivät ne aio osallistua uuteen sarjaan.",
-      "more": ""
+      "script": "Pohjois-Amerikan naisten jääkiekkoliiga PWHL:ssä pelaavat suomalaispelaajat ovat saaneet kehuja Ylen asiantuntijalta Minttu Tuomiselta. Erityisesti New York Sirensin Elisa Holopainen on aloittanut kautensa vahvasti iskemällä neljässä ottelussa neljä maalia.",
+      "more": "Liigassa pelaa tällä kaudella yhteensä yhdeksän suomalaista. Myös konkarihyökkääjä Susanna Tapani ja puolustaja Ronja Savolainen kantavat isoja rooleja joukkueissaan."
     },
     {
-      "title": "Suomalainen ohjelmistoyritys Basware tietomurron kohteena",
+      "title": "Ronja Savolainen iski tehot 1+1 PWHL:ssä – Ottawan karmea sulaminen kääntyi voitoksi",
+      "description": "Ronja Savolainen teki maalin ja syötti toisen, kun Ottawa kaatoi Detroitin 4–3 jääkiekon PWHL:ssä.",
+      "url": "https://yle.fi/a/74-20263958",
+      "category": "Urheilu",
+      "published": "2026-12-24T05:57:01+00:00",
+      "source_type": "full_article",
+      "script": "Puolustaja Ronja Savolainen oli vahvassa vireessä jääkiekkoliiga PWHL:ssä ja johdatti Ottawa Chargen 4–3-voittoon Detroit Clutchista. Savolainen iski ottelussa maalin ja tarjoili yhden maalisyötön.",
+      "more": "Ottawa johti ottelua jo 3–1, mutta Detroit tuli lopussa tasoihin ennen kuin Ottawa ratkaisi voiton jatkoajalla ylivoimalla."
+    },
+    {
+      "title": "Poliisi: Pyhäjärvellä alas ammuttu kohde on löytynyt",
+      "description": "Kohde on samalla alueella mistä poliisi on sitä eilisestä alkaen etsinyt, poliisi kertoo.",
+      "url": "https://yle.fi/a/74-20263956",
+      "category": "Kotimaa",
+      "published": "2026-12-24T05:39:44+00:00",
+      "source_type": "full_article",
+      "script": "Oulun poliisi kertoo, että Pyhäjärvellä keskiviikkona alas ammuttu kohde on löytynyt maastosta. Poliisi on eristänyt alueen yhdessä Puolustusvoimien kanssa.",
+      "more": "Kohde löytyi samalta alueelta Pyhäjärven Havukkamäestä, josta sitä on etsitty torstaihin saakka."
+    },
+    {
+      "title": "Venäjä tuhoaa määrätietoisesti Dnipron siltoja uusilla risteilyohjuksillaan",
+      "description": "Sillat ovat tärkeä pullonkaula Ukrainan asevoimien huollolle.",
+      "url": "https://yle.fi/a/74-20263882",
+      "category": "Pääuutiset",
+      "published": "2026-12-24T05:34:01+00:00",
+      "source_type": "full_article",
+      "script": "Tutkimuslaitos ISW:n mukaan Venäjä pyrkii tuhoamaan määrätietoisesti Dniprojoen ylittäviä maantie- ja rautatiesiltoja uusilla risteilyohjuksilla ja drooneilla. Sillat ovat elintärkeitä Ukrainan rintamahuollolle.",
+      "more": "Venäjä käyttää iskuissa halpoja Filin- ja Dan-T-ohjuksia sekä uutta Pelargonia-droonia, jotka vaurioituttavat siltoja ja kuormittavat Ukrainan ilmapuolustusta."
+    },
+    {
+      "title": "Lauri Markkanen heitti kauden parastaan Utahin voitossa – Memphis hurjasteli Toronton nurin",
+      "description": "Markkanen pussitti 30 pistettä, kun Jazz kaatoi New York Knicksin lukemin 127–114.",
+      "url": "https://yle.fi/a/74-20263955",
+      "category": "Urheilu",
+      "published": "2026-12-24T04:37:14+00:00",
+      "source_type": "full_article",
+      "script": "Lauri Markkanen pelasi kauden parhaan ottelunsa koripallon NBA:ssa ja heitti 30 pistettä, kun Utah Jazz kaatoi New York Knicksin lukemin 127–114. Voitto päätti Utahin viiden ottelun tappioputken.",
+      "more": "Markkanen upotti pelitilanneheittonsa 60 prosentin tarkkuudella ja keräsi tilastoihinsa myös viisi levypalloa. Samana aamuna Tuomas Iisalon valmentama Memphis Grizzlies voitti Toronto Raptorsin maalein 141–104."
+    },
+    {
+      "title": "Jouluaattoa vietetään lauhassa säässä",
+      "description": "Lähes koko maassa lämpötila on -4 ja +3 asteen välillä.",
+      "url": "https://yle.fi/a/74-20263954",
+      "category": "Tuoreimmat",
+      "published": "2026-12-24T03:56:01+00:00",
+      "source_type": "full_article",
+      "script": "Jouluaattoa vietetään lähes koko maassa lauhassa säässä. Lämpötila on enimmäkseen miinus neljän ja plus kolmen asteen välillä, ja maan etelä- ja keskiosissa esiintyy sumua.",
+      "more": "Länsiosassa maata tulee vesi- ja räntäkuuroja, kun taas idässä liikkuu lumisadealue, joka väistyy päivän mittaan itään."
+    },
+    {
+      "title": "Raahessa epäilty ryöstö – nainen yritti purra kauppiasta",
+      "description": "Poliisi otti naisen kiinni lyhyen jäljityksen jälkeen. Tilanteesta kirjattiin rikosilmoitus epäillystä ryöstöstä.",
+      "url": "https://yle.fi/a/74-20263953",
+      "category": "Kotimaa",
+      "published": "2026-12-24T03:29:07+00:00",
+      "source_type": "full_article",
+      "script": "Raahessa tapahtui keskiviikkona epäilty ryöstö, kun myymälävarkaaksi epäilty nainen yritti purra kauppiasta. Kauppias oli tavoittanut repun kanssa paenneen naisen ulkoa.",
+      "more": "Nainen pääsi poistumaan paikalta ilman reppuaan, mutta poliisi otti hänet kiinni lyhyen jäljityksen jälkeen."
+    },
+    {
+      "title": "Ainakin kolme kuoli Texasissa varastorakennuksen romahdettua kesken rakennustöiden",
+      "description": "Romahduksen syy ei ole toistaiseksi tiedossa.",
+      "url": "https://yle.fi/a/74-20263952",
+      "category": "Ulkomaat",
+      "published": "2026-12-24T03:13:26+00:00",
+      "source_type": "full_article",
+      "script": "Yhdysvalloissa Texasissa ainakin kolme ihmistä on kuollut ja kolme loukkaantunut rakenteilla olleen varastorakennuksen romahdettua. Onnettomuus tapahtui Laredon kaupungin lähellä Meksikon rajalla.",
+      "more": "Onnettomuuden syy ei ole toistaiseksi tiedossa. Yksi loukkaantuneista kuljetettiin helikopterilla sairaalaan."
+    },
+    {
+      "title": "YK: Sadattuhannet tarvitsevat pikaista apua jengilevottomuuksien piinaamassa Haitissa",
+      "description": "Taistelut ryöpsähtivät joulukuun alussa sen jälkeen, kun Haitin poliisi, turvallisuusjoukot ja El Salvadorin lähettämät sotilaat ottivat yhteen jengien kanssa.",
+      "url": "https://yle.fi/a/74-20263951",
+      "category": "Ulkomaat",
+      "published": "2026-12-24T02:12:11+00:00",
+      "source_type": "full_article",
+      "script": "YK varoittaa, että noin 340 000 ihmistä Haitissa tarvitsee pikaista apua jengilevottomuuksien ja turvallisuusoperaatioiden vuoksi. Liki 40 000 ihmistä on paennut Carrefourin kaupungissa syttyneitä taisteluita.",
+      "more": "Tilanne kärjistyi joulukuun alussa, kun Haitin viranomaiset ja El Salvadorin lähettämät sotilaat aloittivat operaation rikollisjengejä vastaan."
+    },
+    {
+      "title": "Lehti: Suomi esti joulukuussa kaapelirikon Itämerellä",
       "description": "",
-      "url": "https://yle.fi/a/74-20263866",
+      "url": "https://yle.fi/a/74-20263950",
       "category": "Pääuutiset",
-      "published": "2026-12-23T10:26:21+00:00",
+      "published": "2026-12-24T00:16:06+00:00",
       "source_type": "full_article",
-      "script": "Suomalainen ohjelmistoyritys Basware on joutunut tietomurron kohteena. Asiasta ovat kertoneet yrityksen asiakkaat, joiden mukaan laskutus- ja käyttäjätilitietoja saattaa olla vuotanut. Basware ei toistaiseksi ole itse tiedottanut asiasta julkisuuteen.",
-      "more": ""
+      "script": "Suomen viranomaiset estivät aiemmin joulukuussa uuden kaapelirikon syntymisen Itämerellä merenkävijältä saadun vihjeen ansiosta, kertoo Foreign Policy -lehti.",
+      "more": "Tapaukseen liittyi epäilty Venäjän varjolaivaston alus, joka on sittemmin poistunut Suomenlahdelta ja Itämereltä."
     },
     {
-      "title": "Tekoälyn uhkaaman bitcoinin tulevaisuus on vaakalaudalla – kysyimme asiantuntijoilta, miltä kryptovaluutan jatko näyttää",
-      "description": "Bitcoinin hinnasta katosi joulukuun alussa yli neljännes, eikä kurssi ole sittemmin toipunut merkittävästi.",
-      "url": "https://yle.fi/a/74-20263632",
-      "category": "Pääuutiset",
-      "published": "2026-12-23T10:00:14+00:00",
+      "title": "Superkuu on tänään lähimpänä Maata liki vuosikymmeneen",
+      "description": "Superkuuksi kutsutaan tilannetta, jossa Kuu on radallaan lähimmässä pisteessä Maata täydenkuun aikaan.",
+      "url": "https://yle.fi/a/74-20263949",
+      "category": "Ulkomaat",
+      "published": "2026-12-23T23:19:52+00:00",
       "source_type": "full_article",
-      "script": "Bitcoinin ja muiden kryptovaluuttojen tulevaisuus on herättänyt huolta tekoälyn kehityksen vuoksi. Uudet salausmenetelmiä uhkaavat löydökset voivat vaarantaa virtuaalivaluuttojen verkkosuojauksen, minkä vuoksi asiantuntijoiden mukaan teknologiaa ja salausta on mahdollisesti muutettava.",
-      "more": ""
+      "script": "Maailmalla päästään todistamaan poikkeuksellisen näyttävää taivaan ilmiötä, kun vuoden suurin superkuu nousee taivaalle. Kuu on radallaan lähimpänä Maata sitten tammikuun 2018.",
+      "more": "Superkuuksi kutsutaan tilannetta, jossa Kuu on radallaan lähimmässä pisteessä Maata täydenkuun aikaan, jolloin se näyttää tavallista suuremmalta ja kirkkaammalta."
     },
     {
-      "title": "Tommy Karf painaa vain 57 kiloa – oikeusavustaja: ”Jokainen voi itse päätellä, missä kunnossa hän on”",
-      "description": "Tommy ja Karoliina Karfilta evättiin keskinäinen yhteydenpito, vaikka tuomioistuin ei rajoitusta määrännyt. Tommy Karfin nälkälakko jatkuu.",
-      "url": "https://yle.fi/a/74-20263694",
-      "category": "Pääuutiset",
-      "published": "2026-12-23T09:50:39+00:00",
-      "source_type": "full_article",
-      "script": "Norjassa vankilassa oleva Tommy Karf on edelleen nälkälakossa, ja hänen painonsa on laskenut merkittävästi. Lakko alkoi sen jälkeen, kun pariskunnalta evättiin keskinäinen yhteydenpito vangitsemisen ensimmäisellä viikolla. Myöhemmin käräjäoikeus määräsi heille virallisen yhteydenpitokiellon Suomeen luovuttamisen yhteydessä.",
-      "more": ""
-    },
-    {
-      "title": "Suomutunturin vatsatautiepidemian aiheuttaja paljastui",
-      "description": "Lapin hyvinvointialueen mukaan norovirusta voi esiintyä ryppäinä etenkin talvikuukausina.",
-      "url": "https://yle.fi/a/74-20263846",
-      "category": "Pääuutiset",
-      "published": "2026-12-23T09:06:42+00:00",
-      "source_type": "full_article",
-      "script": "Kemijärvellä Suomutunturin hiihtokeskuksessa satunnaisia matkailijoita vaivannut vatsatautiepidemia on varmistunut noroviruksen aiheuttamaksi. Tautiin on sairastunut joulukuun aikana arviolta sata turistia, joista enemmistö on lapsia. Tilanne on nyt laantumassa.",
-      "more": ""
-    },
-    {
-      "title": "Jyväskylässä asuva uruguaylainen Joaquín Mones teki hiihtohistoriaa – saavutti paikan Falunin MM-hiihtoihin",
-      "description": "Jyväskylässä asuvasta Monesista tulee maansa ensimmäinen arvokisahiihtäjä.",
-      "url": "https://yle.fi/a/74-20263711",
+      "title": "Olli Jokisen Bielille varhainen joululahja – sarjakärki nurin Zürichissä",
+      "description": "Olli Jokisen valmentama Biel päätti kahdeksan ottelun pituisen tappiokierteensä jääkiekon Sveitsin pääsarjassa keskiviikkona.",
+      "url": "https://yle.fi/a/74-20263947",
       "category": "Urheilu",
-      "published": "2026-12-23T08:59:29+00:00",
+      "published": "2026-12-23T21:42:10+00:00",
       "source_type": "full_article",
-      "script": "Jyväskylässä asuva Joaquín Mones on tehnyt hiihtohistoriaa saavuttamalla paikan Falunin MM-hiihtoihin. Entinen kilpasoutaja aloitti hiihtoharrastuksensa vasta viime talvena, ja hänestä tulee maansa ensimmäinen arvokisahiihtäjä.",
-      "more": ""
+      "script": "Olli Jokisen valmentama Biel katkaisi kahdeksan ottelun tappiokierteensä Sveitsin jääkiekkoliigassa kaatamalla sarjakärki ZSC Lionsin vieraskentällä maalein 4–3. Voittomaalin iski jatkoajalla alivoimalla Toni Rajala.",
+      "more": "Biel jatkaa voitosta huolimatta sarjan hännänhuippuna. Ottelussa loisti myös Bielin maalivahti Sandro Zurkirchen 37 torjunnallaan."
     },
     {
-      "title": "Vantaan sellimurhan virkarikossyytteistä tuomio: turvallisuudesta vastanneelle apulaisjohtajalle sakkoja",
-      "description": "Seitsemää vankilan henkilökunnan edustajaa syytettiin laiminlyönneistä. Syytteessä oli myös vankilan aiempi johtaja, jonka syyte hylättiin.",
-      "url": "https://yle.fi/a/74-20259902",
+      "title": "Kiina ja Yhdysvallat jatkavat kauppasopua puolella vuodella",
+      "description": "Sopimuksen myötä tuontitullien taso jäädytetään heinäkuuhun 2027 saakka.",
+      "url": "https://yle.fi/a/74-20263948",
+      "category": "Ulkomaat",
+      "published": "2026-12-23T21:32:46+00:00",
+      "source_type": "full_article",
+      "script": "Yhdysvallat ja Kiina jatkavat kahdenvälistä kauppasopuaan puolella vuodella. Sopimuksen myötä tuontitullien taso jäädytetään heinäkuuhun 2027 saakka.",
+      "more": "Yhdysvaltain valtiovarainministeriön mukaan sopimuksen jatkamisella pyritään välttämään tarpeettomat häiriöt taloudelle."
+    },
+    {
+      "title": "Cristiano Ronaldon maali vei hänet lähemmäs historiallista 1 000 maalin rajaa",
+      "description": "41-vuotias jalkapallotähti iski jälleen maalin, kun Al-Nassr kukisti Al-Ahlin lukemin 3-1 Saudi-Arabian Super Cupin finaalissa.",
+      "url": "https://yle.fi/a/74-20263946",
+      "category": "Urheilu",
+      "published": "2026-12-23T21:03:17+00:00",
+      "source_type": "full_article",
+      "script": "Cristiano Ronaldo on enää kahdeksan maalin päässä tuhannen maalin rajapykälästä, kun hän iski rangaistuspotkusta voittomaalin Al-Nassrin kukistaessa Al-Ahlin Saudi-Arabian Super Cupin finaalissa maalein 3–1.",
+      "more": "41-vuotiaan Ronaldon maalimäärästä on pientä epäselvyyttä tilastointitapojen vuoksi, mutta maali oli joka tapauksessa hänen uransa 992. virallinen osumansa."
+    },
+    {
+      "title": "Catherine Pollard nousee YK:n väliaikaiseksi pääsihteeriksi",
+      "description": "Catherine Pollardista tulee ensimmäinen nainen, joka nousee YK:n johtoon, vaikkakin väliaikaisesti.",
+      "url": "https://yle.fi/a/74-20263945",
       "category": "Pääuutiset",
-      "published": "2026-12-23T08:43:39+00:00",
+      "published": "2026-12-23T20:37:07+00:00",
       "source_type": "full_article",
-      "script": "Itä-Uudenmaan käräjäoikeus on antanut tuomiot Vantaan vankilan vuoden 2022 sellimurhaan liittyvissä virkarikossyytteissä. Vankilan turvallisuudesta vastannut apulaisjohtaja tuomittiin tuottamuksellisesta virkavelvollisuuden rikkomisesta 40 päiväsakkoon, ja kolme vartijaa sai niin ikään sakkoja. Vankilan aiemman johtajan syyte hylättiin.",
-      "more": ""
+      "script": "YK:n jäsenmaat ovat valinneet järjestön väliaikaiseksi pääsihteeriksi Catherine Pollardin. Guyanalainen Pollard toimii tehtävässä tammikuun alusta helmikuun loppuun.",
+      "more": "Pollardista tulee ensimmäinen nainen YK:n johdossa. Turvallisuusneuvosto ei ole vielä päässyt yhteisymmärrykseen väistyvän pääsihteeri António Guterresin pysyvästä seuraajasta."
     },
     {
-      "title": "Lupa heltisi Metsähallitukselta: Säpin saaren viimeiset muflonit voidaan yrittää pelastaa suoja-aitauksella",
-      "description": "Pelastustoimille ei ole paljoa aikaa, sillä töiden eteneminen on sään armoilla.",
-      "url": "https://yle.fi/a/74-20263825",
+      "title": "Venäläisurheilijoiden osallistuminen jakaa urheilumaailmaa – Pariisissa kompromissi, muualla mahdollisesti eri ratkaisu",
+      "description": "Venäläiset judokat kilpailevat helmikuussa 2027 neutraalilla lipulla Pariisin Grand Slamissa, kertoo ranskalainen RMC Sport.",
+      "url": "https://yle.fi/a/74-20263944",
+      "category": "Urheilu",
+      "published": "2026-12-23T20:33:58+00:00",
+      "source_type": "full_article",
+      "script": "Kansainvälinen judoliitto IJF on päättänyt sallia venäläisten ja valkovenäläisten judokoiden kilpailemisen neutraaleilla statuksilla helmikuussa pidettävässä Pariisin Grand Slam -turnauksessa.",
+      "more": "Päätöksellä pyritään välttämään turnauksen peruuntuminen ja taloudelliset menetykset, sillä venäläisurheilijoiden osallistuminen jakaa edelleen urheilumaailmaa EU-pakotteiden taustalla."
+    },
+    {
+      "title": "Hallbergille kauden toinen ulosajo pujottelussa - myös Pohjolainen ja Sirviö keskeyttivät",
+      "description": "Alppihiihdon miesten maailmancupin pujottelukilpailusta Italian Madonna di Campigliossa tuli suomalaisittain lässähdys.",
+      "url": "https://yle.fi/a/74-20263943",
+      "category": "Urheilu",
+      "published": "2026-12-23T19:10:44+00:00",
+      "source_type": "full_article",
+      "script": "Suomalaisten alppihiihtäjien urakka miesten maailmancupin pujottelukilpailussa Italian Madonna di Campigliossa päättyi pettymykseen, kun Eduard Hallberg, Jesper Pohjolainen ja Salomo Sirviö ajoivat ulos radalta jo avauskierroksella.",
+      "more": "Kilpailun voitti Ranskan Paco Rassat ennen Brasilian Lucas Pinheiro Braathenia."
+    },
+    {
+      "title": "THL: Influenssaepidemian huippu kenties käsillä – muista nämä ohjeet, jos sairastat jouluna",
+      "description": "Joka toinen pääkaupunkiseudulla testattu päivystyspotilas sairastaa nyt influenssaa. Suurin osa tartunnoista paranee levolla.",
+      "url": "https://yle.fi/a/74-20263730",
       "category": "Kotimaa",
-      "published": "2026-12-23T08:37:57+00:00",
+      "published": "2026-12-23T18:28:44+00:00",
       "source_type": "full_article",
-      "script": "Metsähallitus on antanut luvan väliaikaisen suoja-aitauksen rakentamiseksi Säpin saarelle, jotta saaren viimeiset muflonit saataisiin suojattua ilvekseltä. Kamerahavaintojen mukaan elossa saattaa olla enää kolme villilammasta, ja työt on määrä toteuttaa talvisään sallimissa rajoissa.",
-      "more": ""
+      "script": "Terveyden ja hyvinvoinnin laitoksen mukaan kausi-influenssa on levinnyt laajasti Suomessa, ja epidemian huippu saattaa olla käsillä. Pääkaupunkiseudun sairaalapäivystyksissä influenssatartuntoja todetaan nyt noin joka toisella hengitystieinfektiotestatulla potilaalla.",
+      "more": "Valtaosa influenssatartunnoista paranee kotihoidossa levolla ja nesteytyksellä. Lääkärit muistuttavat hakeutumaan hoitoon vain voimakkaiden oireiden tai pitkittyneen kuumeen vuoksi."
     },
     {
-      "title": "Mies myi työnantajansa kuparia yli 250 000 eurolla ja väitti, että rahat menevät työntekijöiden virkistäytymiseen",
-      "description": "Pohjois-Karjalan käräjäoikeus tuomitsi kuparia myyneen miehen 1,5 vuoden ehdolliseen vankeuteen. Kaksi ostajaa vapautui syytteistä.",
-      "url": "https://yle.fi/a/74-20263783",
-      "category": "Pääuutiset",
-      "published": "2026-12-23T08:32:17+00:00",
-      "source_type": "full_article",
-      "script": "Pohjois-Karjalan käräjäoikeus on tuominnut 35-vuotiaan miehen 1,5 vuoden ehdolliseen vankeuteen törkeästä kavalluksesta ja väärennyksestä. Asentaja myi työnantajansa kuparia kymmenien tonnien edestä yli 250 000 eurolla ja väitti rahojen menevän työntekijöiden virkistykseen. Kaksi kuparia ostanutta yritystä vapautettiin syytteistä.",
-      "more": ""
-    },
-    {
-      "title": "Asuntojen hintojen alamäki jatkuu – vuodessa 2,8 prosentin lasku",
+      "title": "Perun maanvyöryn kuolonuhrien määrä nousi 54:ään",
       "description": "",
-      "url": "https://yle.fi/a/74-20263808",
-      "category": "Kotimaa",
-      "published": "2026-12-23T06:18:46+00:00",
-      "source_type": "full_article",
-      "script": "Asuntojen hintojen lasku jatkui marraskuussa. Tilastokeskuksen mukaan koko maan vanhojen osakeasuntojen hinnat laskivat vuositasolla 2,8 prosenttia, ja suurten kaupunkien ulkopuolella laskua oli 5,4 prosenttia.",
-      "more": ""
-    },
-    {
-      "title": "Nuorison työttömyys on korkeimmillaan tällä vuosituhannella",
-      "description": "Nuorten työttömyysasteen trendiluku oli marraskuussa 26,5 prosenttia.",
-      "url": "https://yle.fi/a/74-20263658",
-      "category": "Talous",
-      "published": "2026-12-22T16:46:38+00:00",
-      "source_type": "full_article",
-      "script": "Nuorten työttömyys on noussut poikkeuksellisen korkealle. Tilastokeskuksen mukaan 15–24-vuotiaiden työttömien osuus työvoimasta oli marraskuussa 25,7 prosenttia, ja trendiluku oli korkeimmillaan koko vuosituhannella.",
-      "more": ""
-    },
-    {
-      "title": "Analyysi: Trump tarvitsee ulospääsyn Iranin sodasta, Israel amerikkalaisten suosion",
-      "description": "Gadi Eisenkot haluaa puolelleen sekä Trumpin että Israeliin kielteisesti suhtautuvat amerikkalaiset, kirjoittaa Yhdysvaltain-kirjeenvaihtaja Rosa Kettumäki.",
-      "url": "https://yle.fi/a/74-20263798",
+      "url": "https://yle.fi/a/74-20263941",
       "category": "Ulkomaat",
-      "published": "2026-12-23T07:28:43+00:00",
+      "published": "2026-12-23T18:28:03+00:00",
       "source_type": "full_article",
-      "script": "Yhdysvaltain presidentti Donald Trump tapasi Floridassa Israelin uuden pääministerin Gadi Eisenkotin. Kaksikko keskusteli alueen tilanteesta, ja Trump kertoi, ettei välittömiä suunnitelmia uusiin sotatoimiin Irania vastaan ole.",
-      "more": ""
+      "script": "Kaakkois-Perussa sattuneessa muta- ja kivivyöryssä kuolleiden määrä on noussut 54:ään. Viranomaisten mukaan onnettomuuden aiheuttivat El Niño -sääilmiöön liittyvät rankkasateet.",
+      "more": "Punon alueellisen hätätilannekeskuksen mukaan kateissa on edelleen noin 60 ihmistä."
     },
     {
-      "title": "NYT: Nvidian siruja löytyi Iranin drooneista, joilla iskettiin yhdysvaltalaisjoukkoja vastaan",
-      "description": "Siruja on New York Timesin mukaan salakuljetettu erityisesti Kiinaan, josta ne voivat edelleen jatkaa matkaansa esimerkiksi Iraniin.",
-      "url": "https://yle.fi/a/74-20263816",
+      "title": "Yhdysvaltain liittovaltion tuomari esti Trumpin hallinnon karkotussuunnitelmat",
+      "description": "Tuomari esti keskiviikkona väliaikaisesti yli 4 400 somalialaistaustaisen ihmisen välittömän karkottamisen.",
+      "url": "https://yle.fi/a/74-20263940",
       "category": "Ulkomaat",
-      "published": "2026-12-23T07:11:11+00:00",
+      "published": "2026-12-23T18:14:27+00:00",
       "source_type": "full_article",
-      "script": "New York Timesin mukaan Yhdysvaltojen joukkoja vastaan tehdyissä iskuissa käytetyistä iranilaisdrooneista on löytynyt yhdysvaltalaisen Nvidian siruja. Tapaus nostaa esiin laajan sirujen salakuljetusverkoston, sillä sirujen myynti Iraniin on ollut kiellettyä jo vuodesta 1995.",
-      "more": ""
+      "script": "Yhdysvaltain liittovaltion tuomari on estttänyt väliaikaisesti Trumpin hallinnon karkotussuunnitelmat, jotka olisivat koskeneet yli 4 400 somalialaistaustaista pakolaista.",
+      "more": "Tuomari Myong Joun kielsi karkotusten panemisen täytäntöön tammikuun 8. päivään asti, kun ulkoministeri Marco Rubion linjauksesta oli nostettu kanne."
     },
     {
-      "title": "Poliisi saanut vahvistuksen rasistiselle motiiville Oulun pyöräpuukotuksissa",
-      "description": "Poliisi on kuullut epäiltyä vangitsemisen jälkeen useita kertoja.",
-      "url": "https://yle.fi/a/74-20263815",
-      "category": "Kotimaa",
-      "published": "2026-12-23T06:57:06+00:00",
-      "source_type": "full_article",
-      "script": "Poliisi on vahvistanut saaneensa lisävahvistusta sille, että Oulun pyöräpuukotuksilla oli rasistinen motiivi. Epäilty on ollut kuulusteluissa yhteistyöhaluinen, ja esitutkinnan arvioidaan valmistuvan maaliskuun 2027 loppuun mennessä.",
-      "more": ""
-    },
-    {
-      "title": "Hallitus edistää poikkeuksellista liikennehanketta Nurmeksessa – uusi junapysäkki eräälle hiljaisimmista rataosuuksista",
-      "description": "Nurmeksen Bomban vanha junaseisake lakkautettiin vuonna 1990, koska sille ei ollut käyttöä. Nyt rakennetaan kokonaan uusi.",
-      "url": "https://yle.fi/a/74-20262303",
-      "category": "Kotimaa",
-      "published": "2026-12-23T06:33:09+00:00",
-      "source_type": "full_article",
-      "script": "Hallitus on myöntänyt Nurmekselle 700 000 euroa uuden junaseisakkeen rakentamiseksi Bomban matkailualueelle. Hanke on harvinainen, sillä se toteutetaan yhdelle Suomen hiljaisimmista rataosuuksista matkailun tukemiseksi.",
-      "more": ""
-    },
-    {
-      "title": "Professori: Yhdysvaltain tuore sirulaki uhkaa Euroopan teknologista itsemääräämisoikeutta",
-      "description": "EU-maita uhkaavat rajoitukset, jos ne eivät noudata Yhdysvaltain linjaa. Euroopan neuvotteluasema on professori Vili Lehdonvirran mukaan tukala.",
-      "url": "https://yle.fi/a/74-20263589",
-      "category": "Ulkomaat",
-      "published": "2026-12-22T16:30:21+00:00",
-      "source_type": "full_article",
-      "script": "Aalto-yliopiston professori Vili Lehdonvirta arvioi Yhdysvaltain uuden sirulain uhkaavan Euroopan teknologista itsemääräämisoikeutta. Laki tiukentaa tekoälysirujen vientiä Kiinaan ja voi asettaa myös eurooppalaisille yrityksille tiukkoja rajoituksia.",
-      "more": ""
-    },
-    {
-      "title": "Diego Maradonan lääkärille kymmenen vuotta vankeutta – myös viidelle muulle jalkapalloikonin hoitajalle tuomio",
-      "description": "Argentiinassa jaettiin tuomioita Diego Maradonan hoidosta ennen jalkapallolegendan kuolemaa.",
-      "url": "https://yle.fi/a/74-20263775",
+      "title": "SM-liigakapinasta tuli härski, parahtaa Ismo Lehkonen – nyt isoilla päätöksillä on valtava kiire",
+      "description": "Yle Urheilun asiantuntija Ismo Lehkonen linjaa näkemyksensä SM-liigassa joulun alla koetusta kuohunnasta.",
+      "url": "https://yle.fi/a/74-20263938",
       "category": "Urheilu",
-      "published": "2026-12-22T16:45:45+00:00",
+      "published": "2026-12-23T18:05:33+00:00",
       "source_type": "full_article",
-      "script": "Argentiinalainen oikeusistuin on tuominnut kuusi ihmistä vankeusrangaistuksiin jalkapallolegenda Diego Maradonan hoidosta ennen tämän kuolemaa. Maradonan lääkäri sai kymmenen vuoden vankeustuomion laiminlyönneistä.",
-      "more": ""
+      "script": "Jääkiekon SM-liigaa kuohuttanut kuuden seuran kapinaliike on herättänyt voimakkaita reaktioita. Yle Urheilun asiantuntija Ismo Lehkonen peräänkuuluttaa osapuolten välistä sopua ja nopeita päätöksiä suomalaisen kiekon tulevaisuudesta.",
+      "more": "Kapinajoukkueiden ilmoitus uuden sarjan perustamisesta johti muiden seurojen ja faniryhmien vastarintaan, mutta osapuolet ovat sopineet istuvansa neuvottelupöytään joulun jälkeen."
     },
     {
-      "title": "Japani julisti ”kyberhätätilan”, tietomurrot vain jatkuvat – asiantuntija: ”Suomalaisiakaan ei enää suojaa vaikea kieli”",
-      "description": "Tekoäly poistaa kielimuurin kyberrikollisilta. Japanin tietomurtoaalto varoittaa myös Suomea.",
-      "url": "https://yle.fi/a/74-20263550",
-      "category": "Talous",
-      "published": "2026-12-22T12:07:31+00:00",
+      "title": "Koevastaukset katosivat ja valkolakki jäi saamatta – Sydney Vidakovic joutui uusimaan kokeet, ja nyt hän on ylioppilas",
+      "description": "Rovaniemen IB-lukiolaisten keväällä kadonneita koevastauksia palautui Isosta-Britanniasta vielä marraskuussa – koskemattomina.",
+      "url": "https://yle.fi/a/74-20263506",
+      "category": "Kotimaa",
+      "published": "2026-12-23T17:58:55+00:00",
       "source_type": "full_article",
-      "script": "Japanin kokema laaja tietomurtoaalto ja julistettu kyberhätätila varoittavat myös Suomea. Asiantuntijoiden mukaan tekoäly poistaa kyberrikollisilta aiemmin suojanneen kielimuurin.",
-      "more": ""
+      "script": "Rovaniemeläinen Sydney Vidakovic on vihdoin valmistunut ylioppilaaksi sen jälkeen, kun hänen kevään IB-tutkintonsa koevastaukset katsoivat postissa Isoon-Britanniaan matkalla.",
+      "more": "Vidakovic uusi syksyllä kadonneen saksan kielen kokeensa ja sai ansaitsemansa tutkintotodistuksen. Kadonneet koevastaukset ovat palautuneet lukiolle avaamattomina vasta jälkikäteen."
+    },
+    {
+      "title": "Mustallamerellä isketään jo Naton aluevesillä – professori: ”Venäjän strategia toimii”",
+      "description": "Mustallamerellä isketään nyt kauppalaivoihin suoraan Nato-maiden edustalla. Professori Veli-Pekka Tynkkysen mukaan Venäjä hyödyntää Euroopan hajanaisuutta.",
+      "url": "https://yle.fi/a/74-20263838",
+      "category": "Pääuutiset",
+      "published": "2026-12-23T17:30:11+00:00",
+      "source_type": "full_article",
+      "script": "Venäjän iskut kauppalaivoihin Mustallamerellä ovat laajentuneet Nato-maiden Romanian ja Bulgarian aluevesille. Professori Veli-Pekka Tynkkynen arvioi Venäjän hyödyntävän Euroopan hajanaisuutta ja pelkoa eskalaatiosta.",
+      "more": "YK:n mukaan Mustallamerellä on kuollut tänä vuonna jo ainakin 53 merimiestä. Nato on ilmoittanut lisäävänsä alueen valvontaa ja torjuntakalustoa."
+    },
+    {
+      "title": "CAS piti kiellon voimassa – venäläiset ampumahiihtäjät eivät pääse kansainvälisiin kilpailuihin",
+      "description": "Kansainvälinen ampumahiihtoliitto erotti Venäjän ampumahiihtoliiton maaliskuussa 2022, pian sen jälkeen kun Venäjä aloitti hyökkäyksen Ukrainaan.",
+      "url": "https://yle.fi/a/74-20263935",
+      "category": "Urheilu",
+      "published": "2026-12-23T17:04:37+00:00",
+      "source_type": "full_article",
+      "script": "Urheilun välitystuomioistuin CAS on hylännyt Venäjän ampumahiihtoliiton valituksen maan urheilijoiden poissulkemisesta kansainvälisistä kilpailuista.",
+      "more": "CAS katsoi, ettei sillä ole toimivaltaa asiassa, koska kyseessä oli yritys kumota Kansainvälisen ampumahiihtoliiton jo vuonna 2022 tehty lopullinen päätös."
+    },
+    {
+      "title": "AFP: Bangladeshin entinen pääministeri palaamassa maanpaosta",
+      "description": "Vallasta syrjäytetty Hasina on asunut maanpaossa New Delhissä.",
+      "url": "https://yle.fi/a/74-20263936",
+      "category": "Ulkomaat",
+      "published": "2026-12-23T16:50:02+00:00",
+      "source_type": "full_article",
+      "script": "Bangladeshin vallasta syrjäytetty entinen pääministeri Sheikh Hasina palaa kotimaahansa lauantai-nä maanpaosta New Delhistä. Asiasta kertoo uutistoimisto AFP.",
+      "more": "Hasina on tuomittu kotimaassaan poissaolevana kuolemaan vuoden 2024 kansannousun väkivaltaisen tukahduttamisen vuoksi."
+    },
+    {
+      "title": "Pienituloinen Kirsi Muhonen saa punalapputuotteiden sijaan joulupöytään lohta ja perunaa, koska uskalsi pyytää apua",
+      "description": "Pelastusarmeija on ruuhkautunut ihmisten avunpyynnöistä. Kirsi Muhonen sai apua, kun hän pyysi sitä hyvissä ajoin.",
+      "url": "https://yle.fi/a/74-20263613",
+      "category": "Pääuutiset",
+      "published": "2026-12-23T16:30:10+00:00",
+      "source_type": "full_article",
+      "script": "Suomessa pienituloiset kotitaloudet kantavat huolta joulun ruokakuluista, ja avustusjärjestöt kuten Pelastusarmeija raportoivat ennennäkemättömästä avunpyyntöjen ruuhkasta.",
+      "more": "Tilastokeskuksen mukaan hieman yli 15 prosenttia suomalaisista oli pienituloisia vuonna 2025, mikä on korkein luku sitten vuoden 1995."
+    },
+    {
+      "title": "Tämän tiedämme nyt Pyhäjärvellä alas ammutusta droonista tai ohjuksesta",
+      "description": "Ilmavoimien hävittäjä ampui alas droonin tai ohjuksen Pyhäjärvellä Pohjois-Pohjanmaalla keskiviikkona hieman ennen puoltapäivää.",
+      "url": "https://yle.fi/a/74-20263933",
+      "category": "Kotimaa",
+      "published": "2026-12-23T16:25:56+00:00",
+      "source_type": "full_article",
+      "script": "Suomen ilmavoimien keskiviikkona alas ampumaa kohdetta on tutkittu ja etsitty Pyhäjärven Havukkamäen maastossa. Viranomaiset selvittävät parhaillaan kohteen tyyppiä ja alkuperää.",
+      "more": "Puolustusvoimat vahvisti kohteen saapuneen itärajan yli kaakosta, ja tapauksen esitutkintaa johtaa Rajavartiolaitos yhdessä poliisin kanssa."
+    },
+    {
+      "title": "Tietomurto ravintolavarausjärjestelmä Table onlineen",
+      "description": "Järjestelmästä vietyjä tietoja on käytetty Whatsapp-huijauksissa, joissa asiakkailta vaaditaan ennakkomaksua pöytävarauksen säilyttämiseksi.",
+      "url": "https://yle.fi/a/74-20263934",
+      "category": "Pääuutiset",
+      "published": "2026-12-23T16:20:03+00:00",
+      "source_type": "full_article",
+      "script": "Ravintolavarauspalvelu Table online on joutunut tietomurron kohteeksi. Murto tehtiin vanhaan järjestelmään, ja vuotaneita tietoja on käytetty hyväksi WhatsApp-huijauksissa.",
+      "more": "Tietomurto koskee arviolta 1,3–1,6 miljoonaa henkilöä, joiden nimiä, puhelinnumeroita ja sähköposteja on päässyt vääriin käsiin. Palvelu ei tallenna maksukorttitietoja."
+    },
+    {
+      "title": "SM-liigakapinassa saavutettiin joulurauha – Timo Ahopelto ja Jyrki Seppä kertoivat neuvotteluista",
+      "description": "SM-liigan verkkosivuille ilmestyi tiedote, jossa vahvistettiin neuvottelujen aloittaminen joulun jälkeen.",
+      "url": "https://yle.fi/a/74-20263906",
+      "category": "Urheilu",
+      "published": "2026-12-23T16:07:15+00:00",
+      "source_type": "full_article",
+      "script": "SM-liiga ja uutta sarjahanketta ajanut kuuden seuran ryhmä ovat sopineet aloittavansa neuvottelut tilanteen ratkaisemiseksi joulun jälkeen. Osapuolet rauhoittavat tilanteen julkisuudessa siksi aikaa.",
+      "more": "Aiemmin keskiviikkona 11 muuta liigaseuraa ja Mestis-seurat ilmoittivat yksiselitteisesti, etteivät ne ole lähdemässä uuteen kapinallisten suunnittelemaan kiekkosarjaan."
+    },
+    {
+      "title": "Kiekko-Vantaa menetti suurimman omistajansa, ja heti perään iski toinen pommi – puheenjohtaja kertoo, mitä nyt",
+      "description": "Kiekko-Vantaa ei ehtinyt surra juuri lainkaan seuran oman suurmiehen Antti Niemen kuolemaa, kun heti perään tuli uutinen sarjakriisistä.",
+      "url": "https://yle.fi/a/74-20263429",
+      "category": "Kotimaa",
+      "published": "2026-12-23T16:03:13+00:00",
+      "source_type": "full_article",
+      "script": "Kiekko-Vantaan taustalla on suru ja epätietoisuus, kun seuran suurinvestoija ja omistaja Antti Niemi menehtyi yllättäen juuri ennen laajempaa sarjakriisiä.",
+      "more": "Seuran puheenjohtaja Anssi Aura vakuuttaa, että Kiekko-Vantaa jatkaa toimintaansa ja tähtää tulevaisuuteen uudistuvassa sarjajärjestelmässä vastoinkäymisistä huolimatta."
+    },
+    {
+      "title": "Lahdessa asunnon ja auton ikkunasta ammuskelleen miehen tuomio lieveni hovissa",
+      "description": "Mies oli osallisena kahdessa ampumavälikohtauksessa Lahden Mukkulassa ja Nastolassa kesällä 2024.",
+      "url": "https://yle.fi/a/74-20263913",
+      "category": "Kotimaa",
+      "published": "2026-12-23T15:58:29+00:00",
+      "source_type": "full_article",
+      "script": "Itä-Suomen hovioikeus on lieventänyt Lahden Mukkulassa ja Nastolassa kesällä 2024 ampumavälikohtauksissa olleen miehen tuomiota neljään kuukauteen vankeutta.",
+      "more": "Alun perin käräjäoikeus oli tuominnut miehen kuuden kuukauden vankeuteen kahdesta ampuma-aserikoksesta ja varomattomasta käsittelystä."
+    },
+    {
+      "title": "Turkuun saapuneella Tuija Lepistöllä on jouluviikolle vain 50 euroa – vähävaraisten juhlassa 900 vierasta",
+      "description": "Operaatio Ruokakassin joulujuhla tarjosi jouluruokaa ja -ohjelmaa sekä ruokakassin ennakkoon ilmoittautuneille.",
+      "url": "https://yle.fi/a/74-20263867",
+      "category": "Kotimaa",
+      "published": "2026-12-23T15:55:33+00:00",
+      "source_type": "full_article",
+      "script": "Turun Logomossa järjestetyssä Operaatio Ruokakassin joulujuhlassa tarjottiin ruokaa ja tukea sadoille vähävaraisille ja vaikeasta taloudellisesta tilanteesta kärsiville ihmisille.",
+      "more": "Järjestäjien mukaan avun tarve lapsiperheiden ja pienituloisten keskuudessa on kasvanut entisestään kuluneen vuoden aikana."
+    },
+    {
+      "title": "Valioliigan kallein pelaaja lomalla Suomessa – Lappi-kuvilla pian miljoona tykkäystä",
+      "description": "Jalkapallotähtien lomailut Lapissa ovat jälleen herättäneet huomiota sosiaalisessa mediassa.",
+      "url": "https://yle.fi/a/74-20263922",
+      "category": "Urheilu",
+      "published": "2026-12-23T14:37:38+00:00",
+      "source_type": "full_article",
+      "script": "Englannin Valioliigan kallein pelaajahankinta Enzo Fernandez on lomalla perheineen Rovaniemellä. Argentiinalaistähden Lapissa otetut sosiaalisen median kuvat ovat keränneet miljoonia ihailijoita.",
+      "more": "Lappi on noussut suosituksi matkakohteeksi maailman huippujalkapalloilijoiden keskuudessa joulun pyhinä."
     }
   ]
 }
