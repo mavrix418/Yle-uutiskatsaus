@@ -1,395 +1,655 @@
 {
-  "generated": "2026-12-27T11:31:29.913794+00:00",
+  "generated": "2026-12-31T12:49:42.216739+00:00",
   "stories": [
     {
-      "title": "Pyhäjärven eristysalue on purettu, ohjuksen hylystä löytyi elektroniikkaa",
-      "description": "Pyhäjärvellä ammuttiin keskiviikkona alas venäläinen risteilyohjus H-101.",
-      "url": "https://yle.fi/a/74-20264093",
+      "title": "Yle näyttää Wienin uudenvuodenkonsertin, vaikka Ukrainan ja Baltian yleisradioyhtiöt boikotoivat",
+      "description": "Ukrainan ja Baltian yleisradioyhtiöt osoittavat boikotillaan solidaarisuutta Ukrainalle.",
+      "url": "https://yle.fi/a/74-20264612",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T12:32:44+00:00",
+      "source_type": "full_article",
+      "script": "Yle aikoo näyttää Wienin uudenvuodenkonsertin alkuperäisen suunnitelman mukaisesti. Ukrainan ja Baltian maiden yleisradioyhtiöt sen sijaan boikotoivat lähetystä kapellimestarivalinnan vuoksi. Konserttia johtaa ensimmäistä kertaa venäläiskapellimestari Tugan Sohijev, mikä herättää arvostelua Ukrainan tukemisesta poikkeavalla tavalla. Yle perustelee päätöstään aiemmalla itsenäisellä linjauksellaan, jonka mukaan ohjelmistopäätökset tehdään tapauskohtaisesti ilman ulkopuolisten maiden sanelua. Wienin filharmonikot on puolustanut valintaa ja korostanut musiikin yhdistävää voimaa.",
+      "more": "Sohijev jätti työnsä Bolšoi-teatterissa Ukrainan sodan sytyttyä vuonna 2022, mutta hän ei ole suoraan tuominnut Venäjän hyökkäystä."
+    },
+    {
+      "title": "Useita poliisipartioita paikan päällä Vantaan Havukoskella – epäily vakavasta väkivaltarikoksesta",
+      "description": "Itä-Uudenmaan poliisi on kiireinen Vantaalla. Poliisi epäilee, että Havukoskella on tapahtunut vakava väkivaltarikos.",
+      "url": "https://yle.fi/a/74-20264666",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T12:15:40+00:00",
+      "source_type": "full_article",
+      "script": "Poliisi tutkii vakavaa väkivaltarikosta Vantaan Havukoskella. Itä-Uudenmaan poliisin mukaan kohteessa on useita poliisipartioita. Tapahtuneesta tiedotetaan lisää myöhemmin, eikä poliisi tässä vaiheessa avaa tarkemmin tapahtumien kulkua, rikoksen tekovälinettä tai mahdollisten uhrien vointia.",
+      "more": ""
+    },
+    {
+      "title": "Häkkänen ehdotuksesta siirtää vastuuta vaaratiedottamisesta Ilmavoimille: ”Akuutissa tilanteessa on kädet täynnä töitä”",
+      "description": "Puolustusministeri Antti Häkkäsen mukaan puolustusvoimien pääsy Fi-Alert-järjestelmään vaatisi uutta työnjakoa sisäministeriön ja puolustusvoimien välillä.",
+      "url": "https://yle.fi/a/74-20264590",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T12:13:48+00:00",
+      "source_type": "full_article",
+      "script": "Puolustusministeri Antti Häkkänen suhtautuu varauksellisesti eduskunnan puolustusvaliokunnan puheenjohtajan Heikki Autton ehdotukseen siitä, että Puolustusvoimat saisi pääsyn Fi-Alert-vaaratiedotejärjestelmään. Autton mukaan järjestelmää voitaisiin hyödyntää esimerkiksi varoitettaessa poikkeuksellisista hävittäjälennoista. Häkkäsen mukaan Ilmavoimien resurssit on kriisitilanteissa sidottu maanpuolustukseen, eikä vaaratiedottamisen vastuunjakoa tulisi muuttaa kevein perustein.",
+      "more": ""
+    },
+    {
+      "title": "Suomen puolustus laajenee avaruuteen asti – Ilmavoimien väistyvä komentaja kertoo, mitä se tarkoittaa",
+      "description": "Ilmavoimien komentaja Timo Herranen siirtyy Puolustusvoimien sotatalouspäälliköksi. Hän sanoo, että puolustuksen yksi tulevaisuuden painopisteistä on avaruus.",
+      "url": "https://yle.fi/a/74-20263128",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T12:07:15+00:00",
+      "source_type": "full_article",
+      "script": "Ilmavoimien väistyvä komentaja, kenraalimajuri Timo Herranen korostaa avaruuden merkitystä osana Suomen tulevaa puolustusta. Jyväskylän Tikkakoskella aloittaa vuodenvaihteessa toimintansa uusi avaruusoperaatiokeskus, joka operoi Suomen omia tutkasatelliitteja ja ylläpitää avaruustilannekuvaa. Uusiin tehtäviin sotatalouspäälliköksi siirtyvä Herranen pitää avaruustekniikan hallintaa välttämättömänä nykyaikaisella taistelukentällä.",
+      "more": ""
+    },
+    {
+      "title": "Pohjanmaan Uudessakaarlepyyssä vakava liikenneonnettomuus – valtatie poikki useita tunteja",
+      "description": "Pelastuslaitoksen mukaan Uudessakaarlepyyssä iltapäivällä sattuneessa liikenneonnettomuudessa on sattunut henkilövahinkoja.",
+      "url": "https://yle.fi/a/74-20264663",
       "category": "Kotimaa",
-      "published": "2026-12-27T10:58:15+00:00",
+      "published": "2026-12-31T11:58:55+00:00",
       "source_type": "full_article",
-      "script": "Pyhäjärvellä keskiviikkona alas ammutun venäläisen risteilyohjuksen hylystä on saatu talteen elektroniikkaa. Tutkinnan yleisjohtajan mukaan ohjuksen reitistä ja kohteesta pyritään saamaan vastauksia ennen kuin elektroniikkaa tutkitaan tarkemmin. Alueen eristys on purettu sunnuntaina.",
-      "more": "Ohjuksen hylylle on suunnitteilla oma erillinen tutkintansa."
+      "script": "Pohjanmaan Uudessakaarlepyyssä on sattunut vakava liikenneonnettomuus. Onnettomuus tapahtui valtatie kahdeksan ja Eteläisen Munsalantien risteyksen läheisyydessä. Pelastuslaitoksen mukaan turmassa on aiheutunut henkilövahinkoja, ja valtatie on suljettuna useita tunteja. Poliisi on järjestänyt alueelle kiertotiet.",
+      "more": ""
     },
     {
-      "title": "Asiantuntija täpinöissään Nuorten Leijonien MM-avauksesta: ”Näytti paremmalta kuin osasin edes ajatella”",
-      "description": "Yle Urheilun asiantuntija Niko Hovinen sanoo makean Ruotsi-voiton olevan paras mahdollinen alku Nuorille Leijonille MM-kisoissa.",
-      "url": "https://yle.fi/a/74-20264081",
+      "title": "Alkoholivarkaat murtautuivat kuopiolaiseen lähiöravintolaan kahdesti – jäivät jouluyön murron jälkeen kiinni metsästä",
+      "description": "Lähiöravintolaan murtautuneet veivät mukanaan alkoholia. He jäivät toisen murron jälkeen kiinni.",
+      "url": "https://yle.fi/a/74-20264640",
+      "category": "Kotimaa",
+      "published": "2026-12-31T11:51:10+00:00",
+      "source_type": "full_article",
+      "script": "Kuopion Jynkässä sijaitsevaan ravintola Käskynkkään on murtauduttu kahdesti saman viikon aikana. Varkaat veivät joulun alla ja jouluyönä yhteensä toistakymmentä pulloa alkoholia. Poliisi sai tekijät kiinni toisen murron jälkeen läheisestä metsästä. Murtojen aiheuttamat tuhannkojen eurojen aineelliset vahingot tulevat ravintolalle kalliiksi.",
+      "more": ""
+    },
+    {
+      "title": "Jopa 30 metrin myrskytuuli uhkaa Tour de Skin historiallista avausta Ranskan Les Roussesissa",
+      "description": "Joukkueiden johtajat, tuomaristo ja televisioyhtiöt on kutsuttu kriisipalaveriin Les Roussesin sääolosuhteiden takia.",
+      "url": "https://yle.fi/a/74-20264658",
       "category": "Urheilu",
-      "published": "2026-12-27T10:29:31+00:00",
+      "published": "2026-12-31T11:45:59+00:00",
       "source_type": "full_article",
-      "script": "Suomi aloitti jääkiekon alle 20-vuotiaiden MM-kisat loistavasti kaatamalla hallitsevan maailmanmestarin Ruotsin maalein 5–2. Suomen ykkösketju oli ottelussa hurjassa vireessä ja teki joukkueensa kaikki maalit. Kapteeni Oliver Suvanto teki hattutempun ja keräsi tehot 3+1.",
-      "more": "Suomi pelaa alkusarjan toisen ottelunsa maanantaiaamuna Saksaa vastaan."
+      "script": "Ranskan Les Roussesissa alkava maastohiihdon Tour de Ski on vaarassa rajun talvimyrskyn vuoksi. Alueelle odotetaan jopa 30 metrin sekuntivauhdilla puhaltavia tuulia ja sankkaa lumisadetta. Joukkueiden johtajat ja tuomaristo on kutsuttu kriisipalaveriin arvioimaan, voidaanko kilpailuja järjestää turvallisesti aikataulun mukaisesti.",
+      "more": ""
     },
     {
-      "title": "Big Brother palaa aikana, jolloin aitoutta haetaan true crimesta ja rappiostriimauksesta",
-      "description": "Tosi-tv-klassikko Big Brother tekee paluun sunnuntaina. Mediatutkija kertoo, miksi nostalgia vetää katsojia puoleensa.",
-      "url": "https://yle.fi/a/74-20263417",
-      "category": "Pääuutiset",
-      "published": "2026-12-27T09:02:48+00:00",
-      "source_type": "full_article",
-      "script": "Tosi-tv-klassikko Big Brother palaa Suomen televisioon neljän vuoden tauon jälkeen sunnuntaina. Uudella kaudella palataan lähemmäs alkuperäisiä juuria, sillä asukkaille tarjoillaan vain mietoja alkoholijuomia ja juonittelu on kielletty. Mediatutkijoiden mukaan ohjelman paluuseen vaikuttaa yleisön kaipuu aitoihin sisältöihin.",
-      "more": "Taloon astuu sunnuntaina 14 uutta asukasta, ja ohjelma nähdään MTV3-kanavalla ja Katsomossa."
-    },
-    {
-      "title": "Naisia kuoli väentungoksessa ennen konsertin alkua Kamerunissa",
+      "title": "Sveitsissä muistetaan vuoden takaisen tuhoisan ravintolapalon uhreja",
       "description": "",
-      "url": "https://yle.fi/a/74-20264088",
-      "category": "Ulkomaat",
-      "published": "2026-12-27T08:51:21+00:00",
-      "source_type": "full_article",
-      "script": "Kamerunissa ainakin yhdeksän nuorta naista on kuollut väentungoksessa ennen ranskalaisen räppärin Tiakolan stadionkonsertin alkua Yaoundessa. Silminnäkijöiden mukaan sisäänkäynnillä syntyi paniikki, kun paikalle saapunut ihmismassa alkoi työntää ja töniä toisiaan.",
-      "more": "Konserttiin odotettiin 15 000 katsojaa, mutta paikalla oli ilmeisesti enemmän väkeä."
-    },
-    {
-      "title": "Malediivit pyörsi päätöksensä – joulun ja uudenvuoden juhlinta saa näkyä",
-      "description": "Yhdysvalloista oli arvosteltu uutta kieltoa ja arveltu sen vaikuttavan matkailuun, joka on Malediivien tärkein elinkeino.",
-      "url": "https://yle.fi/a/74-20264083",
-      "category": "Ulkomaat",
-      "published": "2026-12-27T08:15:37+00:00",
-      "source_type": "full_article",
-      "script": "Malediivit on pyörtänyt aiemman päätöksensä kiertää ei-islamilaisten uskonnollisten symbolien ja juhlien pitäminen julkisesti esillä. Turismiministeriön mukaan matkailukeskukset saavat sittenkin viettää joulua ja uuttavuotta tavalliseen tapaan. Aiempi kielto herätti laajaa kansainvälistä arvostelua.",
-      "more": "Malediivien islamilaisten asioiden ministeriö kertoi, että alkuperäinen määräys oli annettu ilman muiden ministeriöiden kuulemista."
-    },
-    {
-      "title": "Miten köyhä Pohjois-Korea on saanut tehokkaan hakkeriarmeijan, joka pystyy varastamaan miljardeja? Tutkija vastaa",
-      "description": "Pohjois-Korea etsii lahjakkaita lapsia kasvattakseen heistä it-osaajia.",
-      "url": "https://yle.fi/a/74-20262756",
-      "category": "Pääuutiset",
-      "published": "2026-12-27T07:59:05+00:00",
-      "source_type": "full_article",
-      "script": "Yhdysvaltalaisen tiedusteluyrityksen mukaan Pohjois-Korea on vastuussa yli 80 prosentista tämän vuoden ennätyksellisistä, lähes yhdeksän miljardin dollarin kryptovaluuttavarkauksista. Asiantuntijoiden mukaan maa kouluttaa nuorista lahjakkuuksista huippuluokan it-osaajia ja hakkereita hankkiakseen maalle ulkomaanvaluuttaa pakotteiden keskellä.",
-      "more": "Pohjois-Korea on kiistänyt osuutensa muun muassa historialliseen Binance-pörssin hakkerointiin."
-    },
-    {
-      "title": "Ranska pimenee – ja Suomi voisi ottaa mallia, sanoo asiantuntija",
-      "description": "Monissa Euroopan kaupungeissa avaruuteen näkyvän keinovalon määrä on vähentynyt selvästi. Isoin muutos on tapahtunut Ranskassa.",
-      "url": "https://yle.fi/a/74-20261882",
-      "category": "Pääuutiset",
-      "published": "2026-12-27T06:59:40+00:00",
-      "source_type": "full_article",
-      "script": "Euroopassa ulkovalaistuksen määrä on vähentynyt viimeisen kymmenen vuoden aikana keskimäärin neljä prosenttia, mutta Ranskassa pudotus on ollut yli kolmanneksi. Asiantuntijoiden mukaan Suomikin voisi ottaa Ranskasta mallia valosaasteen vähentämisessä esimerkiksi katuvaloja sammuttamalla ja valaistusta himmentämällä.",
-      "more": "Ranskassa kehitystä selittävät muun muassa edistyksellinen lainsäädäntö sekä nopea siirtymä LED-valaisimiin."
-    },
-    {
-      "title": "Serbiassa äänestetään presidentistä – äänestyspaikat avattu",
-      "description": "",
-      "url": "https://yle.fi/a/74-20264079",
-      "category": "Ulkomaat",
-      "published": "2026-12-27T06:42:58+00:00",
-      "source_type": "full_article",
-      "script": "Serbiassa on aloitettu presidentinvaalit, ja äänestyspaikat avattiin aamuseitsemältä paikallista aikaa. Vaalien ennakkosuosikkina pidetään opiskelijaliikkeen ehdokasta, 65-vuotiasta kemian professoria Radomir Saicicia.",
-      "more": "Jos kukaan ehdokkaista ei saa yli puolta äänistä, järjestetään vaaleissa toinen kierros."
-    },
-    {
-      "title": "Näin kyltin kanssa töitä hakeneella opiskelijalla menee nyt – näyttää kuvaa kivestä",
-      "description": "Ukrainalaisopiskelija oli hakenut harjoittelupaikkaa alaltaan puolitoista vuotta. Monet työnantajat ottivat häneen yhteyttä Ylen uutisen jälkeen.",
-      "url": "https://yle.fi/a/74-20262276",
-      "category": "Pääuutiset",
-      "published": "2026-12-27T06:02:57+00:00",
-      "source_type": "full_article",
-      "script": "Ukrainalaisopiskelija Serhii Denichenko, joka haki syksyllä harjoittelupaikkaa kyltin kanssa Helsingin keskustassa työllistymisvaikeuksien vuoksi, on aloittanut harjoittelun suomalaisessa Serenossa. Hänen mukaansa Ylen uutisen jälkeen useat työnantajat ottivat häneen yhteyttä.",
-      "more": "Denichenko työskentelee yrityksessä taloushallinnon ja sihteerin tehtävissä helmikuun puoleenväliin asti."
-    },
-    {
-      "title": "Tulvavaroitus voimassa monissa osissa maata",
-      "description": "Varoitus on annettu Varsinais-Suomeen, Satakuntaan, Etelä-Pohjanmaalle ja Pohjanmaalle.",
-      "url": "https://yle.fi/a/74-20264078",
-      "category": "Pääuutiset",
-      "published": "2026-12-27T05:53:53+00:00",
-      "source_type": "full_article",
-      "script": "Tulvakeskus on antanut tulvavaroituksen Varsinais-Suomeen, Satakuntaan, Etelä-Pohjanmaalle ja Pohjanmaalle. Varoitus on voimassa sunnuntaihin asti, ja sateiden odotetaan aiheuttavan jokien ja purojen tulvimista paikallisteille ja pelloille.",
-      "more": "Sää on muuttumassa lauhaksi ja sateet voimistuvat maan länsiosissa."
-    },
-    {
-      "title": "Carolina murskasi Pittsburghin – Floridan ja Tampan ottelussa tunteet kuohuivat",
-      "description": "NHL-kierroksen ainoasta suomalaismaalista vastasi Montrealin Oliver Kapanen.",
-      "url": "https://yle.fi/a/74-20264077",
-      "category": "Urheilu",
-      "published": "2026-12-27T05:50:36+00:00",
-      "source_type": "full_article",
-      "script": "Jääkiekon NHL-kierroksella Carolina Hurricanes murskasi Pittsburgh Penguinsin lukemin 8–2. Sebastian Aho saalisti yhden syöttöpisteen ja jatkaa pistepörssin seitsemännellä sijalla. Myös Florida Panthers voitti ottelunsa Aleksander Barkovin saalistaessa syöttöpisteen.",
-      "more": "Montreal Canadiens voitti Toronto Maple Leafsin jatkoajalla Oliver Kapasen tehdessä ottelun avausmaalin."
-    },
-    {
-      "title": "Analyysi: Suomi ei tiedä, oliko Venäjän ohjus vahinko – mutta valtiojohto valitsi rauhoittavan viestin",
-      "description": "Ennakkovaroitus ei riitä todistamaan, että Venäjän ohjus oli pelkkä vahinko, kirjoittaa Ylen Nato-erikoistoimittaja Maria Stenroos.",
-      "url": "https://yle.fi/a/74-20264062",
-      "category": "Pääuutiset",
-      "published": "2026-12-27T05:00:38+00:00",
-      "source_type": "full_article",
-      "script": "Suomen valtiojohto on valinnut linjan, jonka mukaan Venäjän Suomeen ampuma risteilyohjus oli todennäköisesti vahinko. Analyytikkojen mukaan varovaisella ja rauhoittelevalla viestinnällä pyritään välttämään tilanteen turha eskaloituminen, sillä varmoja todisteita tahattomuudesta ei ole.",
-      "more": "Puolustusministeri Antti Häkkänen on muistuttanut, että ennakkovaroitus saattaa toimittaa myös hämäyksen virkaa."
-    },
-    {
-      "title": "Timo R. Stewartin kolumni: Vuosi 2026 oli painajainen, josta voi vielä herätä",
-      "description": "Ohjusselkkaus sähköisti joulun, ja vuoden vaihtuessa olemme taas tuttujen, musertavien haasteiden edessä. Mutta peli ei ole menetetty, Stewart kirjoittaa.",
-      "url": "https://yle.fi/a/74-20263362",
+      "url": "https://yle.fi/a/74-20264662",
       "category": "Tuoreimmat",
-      "published": "2026-12-27T05:00:35+00:00",
+      "published": "2026-12-31T11:42:13+00:00",
       "source_type": "full_article",
-      "script": "Historiantutkija Timo R. Stewartin kolumnissa ruoditaan vuotta 2026, jota ovat leimanneet ilmastonmuutoksen ohella muun muassa tekoälyriskeistä käydyt keskustelut, pitkittyneet sotilaalliset konfliktit sekä kansainvälisten järjestelmien haasteet. Toisaalta kirjoittaja muistuttaa vaalien ja kansainvälisen yhteistyön tuomasta toivosta.",
-      "more": "Kolumnissa korostetaan vapaan median ja demokratian merkitystä rauhanomaisen muutoksen välineinä."
+      "script": "Sveitsissä vietetään muistoseremonioita vuoden takaisen tuhoisan ravintolapalon uhreille. Crans-Montanan kylässä järjestettävään tilaisuuteen odotetaan satoja osallistujia, ja paikalla on myös Sveitsin uusi presidentti Ignazio Cassis. Uudenvuodenpäivänä syttynyt palo vaati 41 ihmishenkeä ja jätti yli sata loukkaunutta. Tapahtuneesta on meneillään laaja rikostutkinta, jonka keskiössä on baarin omistava pariskunta.",
+      "more": ""
     },
     {
-      "title": "Lauri Markkanen Utahin tehomiehenä kotitappiossa Indianalle",
-      "description": "Lauri Markkasen Utah joutui taipumaan Indianalle koripallon NBA:ssa.",
-      "url": "https://yle.fi/a/74-20264076",
+      "title": "Kiinan Xi viittasi uudenvuodenpuheessaan chinamaxxing-ilmiöön ja puhui Taiwanista hillitysti",
+      "description": "Kiinan presidentti Xi sanoi, että taiwanilaisten pitäisi edistää rauhanomaista kehitystä Taiwaninsalmella.",
+      "url": "https://yle.fi/a/74-20264611",
+      "category": "Ulkomaat",
+      "published": "2026-12-31T11:41:17+00:00",
+      "source_type": "full_article",
+      "script": "Kiinan presidentti Xi Jinping on pitänyt uudenvuodenpuheensa, jossa hän käsitteli varovasti myös Taiwanin tilannetta. Xi ilmaisi toivovansa taiwanilaisten edistävän Taiwaninsalmen rauhanomaista kehitystä ja kansallista yhdistymistä. Sanavalinnat olivat edellisvuotta hillitympiä. Puheessaan Xi nosti esiin myös Kiinan suosion kasvun kansainvälisessä populaarikulttuurissa.",
+      "more": ""
+    },
+    {
+      "title": "Asiantuntija ihmettelee, miksi Putinin tekoja pidetään Suomessa usein nerokkaana suunnitelmana: ”Ei ole kaikkivoipa”",
+      "description": "Turvallisuuspoliittinen asiantuntija Pasi Eronen Watt arvioi, että uhkien paisuttelu voi turruttaa. Pelon lietsonnasta hyötyvät eniten ulkomaiset somejätit, mutta myös Venäjä.",
+      "url": "https://yle.fi/a/74-20264610",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T11:08:49+00:00",
+      "source_type": "full_article",
+      "script": "Turvallisuuspolitiikan asiantuntija Pasi Eronen Watt arvioi, että Venäjän toimien tulkitseminen poikkeuksetta nerokkaiksi strategioiksi vääristää kuvaa maan todellisesta tilanteesta. Eronen Wattin mukaan tiedotusvälineiden ja sosiaalisen median harjoittama uhkien paisuttelu voi ensin lisätä varautumista mutta johtaa lopulta kansalaisten turvautumiseen. Hän muistuttaa, että kansalaisille riittää perusvarautuminen ilman jatkuvaa kriisitunnelmaa.",
+      "more": ""
+    },
+    {
+      "title": "Naisten Garmisch-Partenkirchenin mäkikarsinta käynnistyi uusintastartilla – katso suorana",
+      "description": "Naisten suurmäen karsinta keskeytettiin ensin vartiksi tuuliolosuhteiden vuoksi, minkä jälkeen vesisade tuotti ongelmia.",
+      "url": "https://yle.fi/a/74-20264608",
       "category": "Urheilu",
-      "published": "2026-12-27T04:48:35+00:00",
+      "published": "2026-12-31T11:00:07+00:00",
       "source_type": "full_article",
-      "script": "Lauri Markkasen edustama Utah Jazz hävisi kotiottelunsa Indiana Pacersille koripallon NBA:ssa pistein 118–114. Pohjevaivoista kärsinyt Markkanen oli joukkueensa tehomies ja pussitti ottelussa 19 pistettä.",
-      "more": "Utah on voittanut kymmenestä viime ottelustaan kolme ja majailee länsilohkon sijalla 12."
+      "script": "Naisten mäkiviikon osakilpailun karsinta Garmisch-Partenkirchenissä on jouduttu aloittamaan uudestaan sääolosuhteiden vuoksi. Karsinta keskeytyi aluksi voimakkaan sivutuulen takia, ja tauon jälkeen vesisade sulatti mäkeä niin, että hyppääjien vauhti jäi liian alhaiseksi. Järjestäjät päättivät aloittaa karsinnan alusta uuden aikataulun mukaisesti.",
+      "more": ""
     },
     {
-      "title": "Lauha, pilvinen ja harmaa sää jatkuu",
-      "description": "Maan länsiosissa sade voimistuu iltapäivällä, idässä sataa ajoittain tihkua.",
-      "url": "https://yle.fi/a/74-20264075",
-      "category": "Kotimaa",
-      "published": "2026-12-27T04:20:06+00:00",
-      "source_type": "full_article",
-      "script": "Lauha ja pilvinen sää jatkuu eri puolilla maata. Lounaistuuli voimistuu ja etelärannikolla voidaan mitata puuskissa yli 20 metrin tuulia sekunnissa. Lapissa sateet alkavat lumena mutta muuttuvat päivän aikana osin vedeksi.",
-      "more": "Sadealue liikkuu Suomen yli kohti koillista ja väistyy yöhön mennessä itään."
-    },
-    {
-      "title": "Ylen kysely: Eläkeläiset torjuvat leikkaukset omiin eläkkeisiinsä – tulevista voisi heidän mukaansa leikata",
-      "description": "Ylen kyselyn mukaan eläkeläiset eivät halua tinkiä nykyisistä eläkkeistään julkisen talouden kuntoon laittamiseksi.",
-      "url": "https://yle.fi/a/74-20263026",
-      "category": "Pääuutiset",
-      "published": "2026-12-27T03:30:35+00:00",
-      "source_type": "full_article",
-      "script": "Ylen kyselyn mukaan kolme neljäsosaa suomalaisista eläkeläisistä vastustaa jo maksussa olevien eläkkeiden leikkauksia. Sen sijaan lähes puolet vastaajista olisi valmis rajaamaan mahdolliset leikkaukset koskemaan tulevia eläkkeitä.",
-      "more": "Kyselystä selviää myös, että suuria yli kolmen tuhaston euron eläkkeitä nauttivilta leikkaamiseen suhtaudutaan myönteisemmin."
-    },
-    {
-      "title": "USA:n kongressissa kavahdetaan Trumpin vihjailemaa hyökkäystä Kuubaan",
-      "description": "Molemmista puolueista korostetaan, ettei Kuuba muodosta välitöntä uhkaa Yhdysvalloille.",
-      "url": "https://yle.fi/a/74-20264074",
-      "category": "Pääuutiset",
-      "published": "2026-12-27T02:17:54+00:00",
-      "source_type": "full_article",
-      "script": "Yhdysvaltain kongressissa vastustetaan presidentti Donald Trumpin vihjailuja mahdollisesta sotilaallisesta iskusta Kuubaan. Useat republikaanit ja demokraatit muistuttavat, ettei Kuuba muodosta välitöntä uhkaa, ja sota vaatisi kongressin hyväksynnän.",
-      "more": "Kuuban presidentti Miguel Díaz-Canel on vakuuttanut, ettei maa aio antaustua tai antaa yllättää itseään."
-    },
-    {
-      "title": "Ilotulitteiden myynti alkaa tänään",
-      "description": "",
-      "url": "https://yle.fi/a/74-20264073",
-      "category": "Kotimaa",
-      "published": "2026-12-27T00:15:02+00:00",
-      "source_type": "full_article",
-      "script": "Ilotulitteiden myynti ja luovutus kuluttajille on alkanut tänään. Pelastusviranomaiset muistuttavat, että ilotulitteita saavat ostaa ja ampua vain täysi-ikäiset, ja suojalasit ovat käyttäjälle pakolliset.",
-      "more": "Ilotulitteiden ampuminen on sallittua vasta uudenvuodenaattona kello 18 alkaen."
-    },
-    {
-      "title": "Etyj pääsi sopuun tulevista puheenjohtajamaista",
-      "description": "Sopimuksen mukaan Etyjin seuraavat puheenjohtajamaat ovat ensi vuodesta lähtien Norja, Azerbaidzhan, Itävalta ja Armenia.",
-      "url": "https://yle.fi/a/74-20264071",
-      "category": "Ulkomaat",
-      "published": "2026-12-26T23:41:36+00:00",
-      "source_type": "full_article",
-      "script": "Euroopan turvallisuus- ja yhteistyöjärjestö Etyj on päässyt sopuun tulevista puheenjohtajamaistaan. Järjestön puheenjohtajamaina toimivat tulevina vuosina Norja, Azerbaidzhan, Itävalta ja Armenia.",
-      "more": "Georgia ilmoitti tukevansa nelivuotista pakettia ratkaistuaan oman ehdokkuutensa tilanteen."
-    },
-    {
-      "title": "Israelissa oikeistolaiset mellakoitsijat ottivat yhteen poliisin kanssa",
-      "description": "Useita poliiseja loukkaantui hallituksen vastaisessa mielenosoituksessa Tel Avivissa. Mellakoitsijat olivat pääosin poikia ja nuoria miehiä.",
-      "url": "https://yle.fi/a/74-20264070",
-      "category": "Pääuutiset",
-      "published": "2026-12-26T21:16:41+00:00",
-      "source_type": "full_article",
-      "script": "Israelin Tel Avivissa hallituksen vastainen mielenosoitus on äitynyt väkivaltaiseksi, ja ainakin 30 poliisia on loukkaantunut yhteenotoissa. Oikeistomielenosoittajat sulkivat pääväyliä ja huusivat arabivastaisia iskulauseita.",
-      "more": "Mielenosoitukseen videoyhteydellä osallistunut entinen pääministeri Benjamin Netanjahu kritisoi nykyhallintoa voimakkaasti."
-    },
-    {
-      "title": "Puola kertoo venäläisen droonin pudonneen maaperälleen",
-      "description": "",
-      "url": "https://yle.fi/a/74-20264069",
-      "category": "Ulkomaat",
-      "published": "2026-12-26T19:25:37+00:00",
-      "source_type": "full_article",
-      "script": "Puolan armeijan mukaan venäläinen miehittämätön drooni on pudonnut Puolan maaperälle lähelle Ukrainan rajaa. Alustavien tietojen mukaan alus päätyi Puolaan Ukrainan suorittaman elektronisen häirinnän seurauksena.",
-      "more": "Paikale on lähetetty etsintäryhmä tutkimaan hieman yli kymmenen kilometrin päähän Hrubieszowin kaupungista pudonnutta droonia."
-    },
-    {
-      "title": "Mikko Rantanen kävi leikkauksessa – on seuraavat viikot sivussa",
-      "description": "Rantanen loukkasi kätensä viikko sitten ottelussa Winnipeg Jetsiä vastaan. Hänellä on sormen murtuma, ja se on operoitu.",
-      "url": "https://yle.fi/a/74-20264066",
+      "title": "Dartsin MM-kisoissa yllätyksiä ja konkarien kimallusta",
+      "description": "Sunnuntaina huipentuvissa dartsin MM-kisoissa on nähty tukku yllätyksiä.",
+      "url": "https://yle.fi/a/74-20264641",
       "category": "Urheilu",
-      "published": "2026-12-26T18:21:50+00:00",
+      "published": "2026-12-31T10:53:59+00:00",
       "source_type": "full_article",
-      "script": "Dallas Starsin suomalaistähti Mikko Rantanen on sivussa NHL-kaukaloista useamman viikon ajan kätensä leikkauksen vuoksi. Rantanen loukkasi sormensa viikko sitten ottelussa Winnipeg Jetsiä vastaan.",
-      "more": "Pahimmassa tapauksessa Rantanen voi olla sivussa helmikuun alussa järjestettävään tähdistötapahtumaan saakka."
+      "script": "Dartsin MM-kisoissa on nähty suuria yllätyksiä, kun suuri osa maailmanlistan kärkinimistä on pudonnut jatkosta. PDC-rankingin 20 parhaasta pelaajasta mukana on enää neljä. Kokemus ja nuoruus kohtaavat puolivälierissä, joissa mukana ovat muun muassa 19-vuotias Luke Littler sekä konkaripelaajat Gary Anderson ja Alan Gilding.",
+      "more": ""
     },
     {
-      "title": "Paraguay evakuoi pikkukaupungin tulvan tieltä",
-      "description": "Kaupunki on käytännössä täysin veden ympäröimä.",
-      "url": "https://yle.fi/a/74-20264065",
-      "category": "Ulkomaat",
-      "published": "2026-12-26T18:02:56+00:00",
-      "source_type": "full_article",
-      "script": "Paraguayn hallitus on ilmoittanut aloittavansa vapaaehtoiset evakuoinnit Alberdin pikkukaupungissa Paraguayjoen voimakkaan tulvimisen vuoksi. Vesi uhkaa katkaista kaupungin ainoan maantieyhteyden.",
-      "more": "Maan hallitus julisti hiljattain ilmastokatastrofin El Niño -sääilmiön aiheuttamien tulvien vuoksi."
-    },
-    {
-      "title": "Kohusuunnitelma sai kyytiä SM-liigan katsomoissa – Kiekko-Espoon pelaajat vaitonaisina suunnitelmasta perustaa uusi sarja",
-      "description": "Kuopiossa nähtiin kantaaottavia lakanoita. HIFK voitti KalPan 5–1. Pelicans voitti Kiekko-Espoon 4–2.",
-      "url": "https://yle.fi/a/74-20263671",
-      "category": "Urheilu",
-      "published": "2026-12-26T17:59:48+00:00",
-      "source_type": "full_article",
-      "script": "Jääkiekon SM-liigakierroksella nähtiin kantaaottavia lakanoita katsomoissa, joissa vastustettiin voimakkaasti kuuden liigaseuran suunnitelmia uuden sarjan perustamisesta. Kiekko-Espoon pelaajat olivat ottelun jälkeen vaitonaisia kohuun liittyen.",
-      "more": "HIFK voitti KalPan maalein 5–1 ja Pelicans kaatoi Kiekko-Espoon 4–2."
-    },
-    {
-      "title": "Pohjois-Korea avasi hiihtokeskuksen jouluaattona: Kim Jong-unin tytär laski rinnettä, tuhannet seisoivat rivissä",
-      "description": "Pohjois-Korean yksinvaltiaan Kim Jong-unin seuraajaksi oletettu tytär esiintyy yhä useammin julkisuudessa.",
-      "url": "https://yle.fi/a/74-20264055",
-      "category": "Ulkomaat",
-      "published": "2026-12-26T17:25:11+00:00",
-      "source_type": "full_article",
-      "script": "Pohjois-Korean johtaja Kim Jong-unin tytär Kim Ju-ae on esiintynyt valtionmedian julkaisemissa kuvissa uuden laskettelukeskuksen avajaisissa Samjiyonissa. Hänen on arveltu olevan isänsä tuleva seuraaja.",
-      "more": "Avajaisiin osallistui valtionmedian mukaan tuhansia ihmisiä."
-    },
-    {
-      "title": "TPK: Trump vastasi Stubbin yhteydenottoon Pyhäjärvellä alas ammutusta venäläisohjuksesta",
-      "description": "",
-      "url": "https://yle.fi/a/74-20264063",
-      "category": "Kotimaa",
-      "published": "2026-12-26T17:06:41+00:00",
-      "source_type": "full_article",
-      "script": "Tasavallan presidentin kanslia on vahvistanut, että Yhdysvaltain presidentti Donald Trump on vastannut presidentti Alexander Stubbin yhteydenottoon, joka koski Pyhäjärvellä alas ammuttua venäläisohjusta.",
-      "more": "Kanslia ei toistaiseksi kertonut viestien tarkempaa sisältöä julkisuuteen."
-    },
-    {
-      "title": "Levin kausityöntekijät juhlivat joulua purkukuntoisessa talossa, jossa asuminen ”vaatii inkkarimieltä”",
-      "description": "Lapin matkailun kiireisin sesonki pitää kausityöntekijät töissä läpi pyhien. Tapaninpäivänä eräässä kimppakämpässä on silti päätetty virittäytyä tunnelmaan.",
-      "url": "https://yle.fi/a/74-20259037",
+      "title": "Seuraa vuoden vaihtumista maailmalla – Australian Sydney vuorossa kello 15",
+      "description": "Vuosi 2027 on jo käynnistynyt Kiribatin saarivaltioon kuuluvalla Kiritimatin saarella Tyynellä valtamerellä.",
+      "url": "https://yle.fi/a/74-20264617",
       "category": "Pääuutiset",
-      "published": "2026-12-26T17:01:56+00:00",
+      "published": "2026-12-31T10:45:35+00:00",
       "source_type": "full_article",
-      "script": "Lapin matkailun vilkas sesonki pitää Levin kausityöntekijät kiireisinä läpi pyhien. Useat työntekijät viettävät joulua ja uuttavuotta perheiden sijasta kimppakämpissä ystäviensä kesken.",
-      "more": "Alueen sesonki hiljenee tyypillisesti vasta vuodenvaihteen jälkeen."
+      "script": "Uusi vuosi 2027 on jo otettu vastaan Tyynenmeren saarilla ja Uudessa-Seelannissa. Aucklandissa vuotta juhlittiin näyttävällä Sky Towerin ilotulituksella ja satamasillan valoshow'lla. Seuraavaksi katseet siirtyvät Australiaan ja Sydneyn oopperatalon ilotulituksiin. Vuodenvaihde etenee eri aikavyöhykkeiden mukaisesti ympäri maailman.",
+      "more": ""
     },
     {
-      "title": "Lindberg: Tutkavalvontalentokoneet olisivat Naton konkreettisin tuki Suomelle",
-      "description": "Entinen puolustusvoimain komentaja Jarmo Lindberg nosti Ylen erikoislähetyksessä esiin, millaista sotilaallista tukea Nato voisi antaa Suomelle.",
-      "url": "https://yle.fi/a/74-20264060",
+      "title": "Ilmatieteen laitos: Maalis-joulukuu oli Suomessa ennätyslämmin",
+      "description": "",
+      "url": "https://yle.fi/a/74-20264642",
       "category": "Kotimaa",
-      "published": "2026-12-26T16:50:56+00:00",
+      "published": "2026-12-31T10:36:13+00:00",
       "source_type": "full_article",
-      "script": "Entinen puolustusvoimain komentaja Jarmo Lindberg totesi Ylen erikoislähetyksessä, että tutkavalvontalentokoneet olisivat Naton konkreettisin ja merkittävin tuki Suomelle vastaavissa ilmatilanteen häiriötilanteissa.",
-      "more": "Lindberg painotti paremman ennakkovaroituksen ja valvonnan merkitystä turvallisuudelle."
+      "script": "Ilmatieteen laitoksen tilastojen mukaan maalis-joulukuun välinen jakso oli Suomessa ennätyslämmin. Koko vuoden keskilämpötila oli alustavien tietojen mukaan noin 3,8 astetta, mikä ylittää tavanomaisen lukeman noin 0,8 asteella. Erityisesti maaliskuu oli poikkeuksellisen lauha, kun taas alkuvuosi oli tammi-helmikuun osalta kylmin 16 vuoteen.",
+      "more": ""
     },
     {
-      "title": "Kymmeniä tallautui kuoliaaksi Nigeriassa ruoanjakelupisteillä",
-      "description": "Yhteensä noin 40 ihmistä kuoli.",
-      "url": "https://yle.fi/a/74-20264061",
+      "title": "Poliisi julkaisi uusia kuvia venäläisohjuksen putoamispaikalta",
+      "description": "",
+      "url": "https://yle.fi/a/74-20264636",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T10:21:11+00:00",
+      "source_type": "full_article",
+      "script": "Poliisi on julkaissut uusia kuvia Pyhäjärvellä maahan pudonneen venäläisen risteilyohjuksen putoamispaikalta. Keskusrikospoliisi ja Rajavartiolaitos jatkavat esitutkintaa, jossa keskitytään romuttuneiden osien tekniseen analyysiin sekä ohjuksen lentorataan ja räjähdysaineisiin liittyviin yksityiskohtiin.",
+      "more": ""
+    },
+    {
+      "title": "Auraamatta jättäminen ei ole hyväksyttävä tapa välttää tien jäätymistä – viranomainen vaatii selvitystä urakoitsijalta",
+      "description": "Kittilässä lumen valtaamalla Tepasto–Lompolo-tiellä elettiin kauhun hetkiä viime sunnuntaina. Elinvoimakeskus selvittää syytä Destian kanssa.",
+      "url": "https://yle.fi/a/74-20264474",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T09:52:54+00:00",
+      "source_type": "full_article",
+      "script": "Lapin elinvoimakeskus vaatii selvitystä Destialta Kittilän Tepasto–Lompolo- ja Tepasto–Raattama-tieosuuksien puutteellisesta talvikunnossapidosta. Joulun pyhien sankkojen lumisateiden aikana teitä ei aurattu asianmukaisesti, minkä vuoksi matkailijat ja paikalliset joutuivat vaikeisiin tilanteisiin. Destia myöntää lumimäärän ylittäneen hetkellisesti maksimirajat ja kertoo korjaavien toimien aloittaneen välittömästi.",
+      "more": ""
+    },
+    {
+      "title": "Kristersson: Suomen tuhoama risteilyohjus oli matkalla kohti Ruotsia",
+      "description": "Ruotsin pääministeri muistutti, että aatonaaton tapahtumat olivat jälleen osoitus siitä, miten lähelle sota Ukrainassa on tullut.",
+      "url": "https://yle.fi/a/74-20264629",
+      "category": "Tuoreimmat",
+      "published": "2026-12-31T09:52:38+00:00",
+      "source_type": "full_article",
+      "script": "Ruotsin pääministeri Ulf Kristersson kertoo TV4:n haastattelussa, että Suomen ilmatilassa aatonaattona alas ammuttu venäläinen risteilyohjus oli matkalla kohti Ruotsia. Kristerssonin mukaan ruotsalaiset olisivat ampuneet ohjuksen alas, jos Suomi ei olisi sitä tehnyt. Hän pitää tapahtunutta vakavana erehdyksenä.",
+      "more": ""
+    },
+    {
+      "title": "Jukolan viestissä laaja tietovuoto – sähköpostiosoitteita ja maksutietoja päätynyt ulkopuolisille",
+      "description": "Suunnistustapahtumasta on päätynyt henkilötietoja tuntemattomille tahoille. Tietoja ehti vuotaa lähes kahden vuoden ajan.",
+      "url": "https://yle.fi/a/74-20264616",
+      "category": "Kotimaa",
+      "published": "2026-12-31T09:41:05+00:00",
+      "source_type": "full_article",
+      "script": "Suunnistustapahtuma Jukolan viesti on joutunut laajasti henkilötietoja paljastaneen tietovuodon kohteeksi. Tulospalvelun teknisen virheen vuoksi yli 11 000 ihmisen sähköpostiosoitteita ja ilmoittautumistietoja on päätynyt ulkopuolisten haltuun lähes kahden vuoden ajan. Jukolan viesti on sulkenut vuotokohdan, mitätöinyt vanhoja salasanoja ja ilmoittanut asiasta tietosuojavaltuutetulle.",
+      "more": ""
+    },
+    {
+      "title": "Rovaniemen kaupunki haluaa jatkaa vanhojen sijoitussotkujen selvittelyä oikeudessa",
+      "description": "Kaupungin mukaan sovittelu ei ole tuottanut tulosta ja asia etenee uudelleen oikeuteen. Kaupunginhallitus päätti asiasta joulukuussa, mutta salasi päätöksen.",
+      "url": "https://yle.fi/a/74-20264597",
+      "category": "Kotimaa",
+      "published": "2026-12-31T09:33:38+00:00",
+      "source_type": "full_article",
+      "script": "Rovaniemen kaupunki jatkaa vanhojen miljoonasijoitusten sotkujen käsittelyä käräjäoikeudessa, koska osapuolten välinen sovittelu ei tuottanut tulosta. Kaupunginhallitus päätti asiasta joulukuussa salaisessa kokouksessa. Taustalla on korkeimman oikeuden ennakkopäätös, joka kumosi aiemmat vahingonkorvaustuomiot virka-aseman väärinkäyttämiseen liittyen, mutta jätti muut korvausperusteet avoimiksi.",
+      "more": ""
+    },
+    {
+      "title": "Talvimyrsky Eric kurittaa Ranskaa vuodenvaihteessa",
+      "description": "",
+      "url": "https://yle.fi/a/74-20264625",
+      "category": "Tuoreimmat",
+      "published": "2026-12-31T09:32:03+00:00",
+      "source_type": "full_article",
+      "script": "Talvimyrsky Ericin ennustetaan saapuvan Ranskan länsirannikolle uudenvuodenpäivänä. Odotettavissa olevat rankkasateet ja kovat tuulet johtavat muun muassa junaliikenteen keskeyttämiseen Bretagnen ja Normandian välillä. Sisäministeriö kehottaa kansalaisia välttämään tarpeetonta liikkumista läntisillä alueilla.",
+      "more": ""
+    },
+    {
+      "title": "”Suurin haaste, jonka lajimme on kohdannut” – Microsoftin tekoälyjohtaja teki 15 ennustetta vuodelle 2027",
+      "description": "Mustafa Suleyman varoittaa, että ihmiskunta voi menettää superälyn hallinnan. Hän vaatii tekoälyn kehityksen hidastamista.",
+      "url": "https://yle.fi/a/74-20264580",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T09:26:25+00:00",
+      "source_type": "full_article",
+      "script": "Microsoftin tekoälyjohtaja Mustafa Suleyman varoittaa tekoälyn kehittyvän ihmistä älykkäämmäksi ja kehottaa kansainväliseen yhteistyöhön teknologian hallinnan säilyttämiseksi. Hän vaatii tekoälykehityksen tilapäistä hidastamista ja tiukkaa sääntelyä. Ennusteissaan hän varoittaa kriittiseen infrastruktuuriin kohdistuvista kyberhyökkäyksistä, mutta uskoo tekoälyn tuovan merkittäviä läpimurtoja terveydenhuoltoon.",
+      "more": ""
+    },
+    {
+      "title": "Moni kieltäisi raketit, mutta kauppa käy silti – niitä ostetaan vaikka salaa, jotta lasten riemu säilyy",
+      "description": "Ilotulitteet kuuluvat vahvasti suomalaisten uudenvuodenjuhliin. Kasvaneesta vastustuksesta huolimatta ostajia riittää.",
+      "url": "https://yle.fi/a/74-20264244",
+      "category": "Kotimaa",
+      "published": "2026-12-31T09:13:09+00:00",
+      "source_type": "full_article",
+      "script": "Tuoreet kyselytutkimukset osoittavat suuren osan suomalaisista kannattavan ilotulitteiden kieltämistä yksityishenkilöiltä. Esimerkiksi Lähi-Tapiolan kyselyssä jopa 65 prosenttia vastaajista rajoittaisi raketteja turvallisuus- ja ympäristöhaittojen takia. Siitä huolimatta ilotulitteiden myynti käy vilkkaasti, ja monet hankivaduttuaan tuotteista perinteiden säilyttämiseksi.",
+      "more": ""
+    },
+    {
+      "title": "Taksinkuljettajien välille syntyi riita Tampereen Keskustorilla – toista epäillään tapon yrityksestä",
+      "description": "Poliisi kertoo, että taksinkuljettaja puukotti toista kuljettajaa Keskustorin taksitolpalla.",
+      "url": "https://yle.fi/a/74-20264613",
+      "category": "Kotimaa",
+      "published": "2026-12-31T08:54:55+00:00",
+      "source_type": "full_article",
+      "script": "Poliisi tutkii Tampereen Keskustorilla tapahtunutta väkivallantekoa tapon yrityksenä. Kahden taksinkuljettajan välille syntyi riita taksitolpalla, minkä seurauksena toinen osapuoli käytti teräasetta. Uhri sai sairaalahoitoa vaativia vammoja. Poliisi otti epäillyn nopeasti kiinni, ja asiaa tutkitaan muun muassa silminnäkijähavaintojen ja kameratallenteiden avulla.",
+      "more": ""
+    },
+    {
+      "title": "Sähkö loppui suurhankkeilta Pohjois-Ruotsissa, ja sama on mahdollista myös Suomessa",
+      "description": "Isoja investointeja on viivästynyt tai peruttu Pohjois-Ruotsissa, koska sähkön saatavuudesta ei ole varmuutta. Fingridin mukaan näin voi käydä myös Suomessa.",
+      "url": "https://yle.fi/a/74-20263398",
+      "category": "Kotimaa",
+      "published": "2026-12-31T08:45:02+00:00",
+      "source_type": "full_article",
+      "script": "Pohjois-Ruotsissa sähkön saatavuusongelmat ovat johtaneet uusien teollisten suurhankkeiden viivästymisiin ja luparajoituksiin. Fingridin verkkopalvelujohtaja Jussi Jyrinsalo arvioi, että vastaava tilanne on mahdollinen myös Suomessa, mikäli sähkön kulutuksen kasvu ohittaa kantaverkon vahvistamistahti. Suomessa tilanne on toistaiseksi vakaampi, mutta kasvavat investoinnit ediskävät tarvetta verkon kehittämiselle.",
+      "more": ""
+    },
+    {
+      "title": "Kokeile Ylen tinapelillä, mitä vuosi 2027 sinulle lupaa – entisaikaan tinat kertoivat naimaonnesta ja riidoista",
+      "description": "Tinan valaminen tuli leikkimielisenä tapana Suomeen Saksasta. Tinojen varjokuvien on tulkittu merkitsevän niin ihailijoita, sato-onnea, matkoja kuin riitoja.",
+      "url": "https://yle.fi/a/74-20264349",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T08:30:35+00:00",
+      "source_type": "full_article",
+      "script": "Perinteinen uuden vuoden ennustaminen tinan valamisen avulla elää digiaikaan siirtyneenä virtuaalipeleissä. Kansanperinteen asiantuntijat muistuttavat tinanvalannan olleen historian saatossa ennen kaikkea leppoisaa hupia. Viranomaiset sen sijaan muistuttavat, että vanhoja lyijypitoisia tinoja ei turvallisuus- ja ympäristöhaittojen vuoksi tulisi enää käyttää.",
+      "more": ""
+    },
+    {
+      "title": "Kommentti: SM-liigariita paisuu – kapinaporukan kysymyslistaa kutsuttiin ”sillisalaatiksi”",
+      "description": "Sopua osakassopimus- ja sarjajärjestelmäriitaan on turha odotella lähipäivinä, kirjoittaa Yle Urheilun jääkiekkotoimittaja Tommi Seppälä.",
+      "url": "https://yle.fi/a/74-20264564",
+      "category": "Urheilu",
+      "published": "2026-12-31T08:22:10+00:00",
+      "source_type": "full_article",
+      "script": "SM-liigan ja sarjasta irtaantuneiden niin sanottujen kapinaseurojen väliset neuvottelut jatkuvat vaikeina. Osapuolet ovat erimielisiä tulevaisuuden sarjajärjestelmästä, ja kapinalliset ovat esittäneet liigalle yksityiskohtaisen 25 kysymyksen listan. Seurojen hallitusten puheenjohtajat kokoontuvat sunnuntaina käsittelemään kriisiä, eikä ratkaisua osapuolten välille ole odotettavissa hetkeen.",
+      "more": ""
+    },
+    {
+      "title": "Selvitys: Yli 130 saanut ilotulitteista silmävamman kymmenen viime vuoden aikana",
+      "description": "Vain pieni osa vammoja saaneista tulittajista oli käyttänyt suojalaseja.",
+      "url": "https://yle.fi/a/74-20264606",
+      "category": "Kotimaa",
+      "published": "2026-12-31T08:12:43+00:00",
+      "source_type": "full_article",
+      "script": "Suomen Silmälääkäriyhdistyksen tuoreiden tietojen mukaan yli 130 ihmistä on saanut ilotulitteista silmävamman kymmenen viime vuoden aikana. Vammoista viidennes oli vakavia leikkaushoitoa vaatineita tapauksia. Vammautuneet olivat useimmiten itse ilotulitteita käsitelleitä miehiä, ja vain harvalla oli asianmukaiset suojalasit päällään.",
+      "more": ""
+    },
+    {
+      "title": "Kashmirin vuoristossa valtava lumimäärä – jopa 60 ihmistä jäänyt lumivyöryyn",
+      "description": "",
+      "url": "https://yle.fi/a/74-20264601",
       "category": "Ulkomaat",
-      "published": "2026-12-26T16:26:25+00:00",
+      "published": "2026-12-31T08:01:46+00:00",
       "source_type": "full_article",
-      "script": "Nigeriassa ainakin noin 40 ihmistä on kuollut joulunpyhinä ihmismassojen jalkoihin kahdessa eri ruoanjakelutapahtumassa. Maata vaivaa vakava talouskriisi, ja suuri osa väestöstä elää köyhyydessä.",
-      "more": "Onnettomuudet sattuivat Bauchin ja Cross Riverin osavaltioissa perjantaina ja lauantaina järjestetyissä tilaisuuksissa."
+      "script": "Intian hallinnoimalla Kashmirin alueella sattunut massiivinen lumivyöry on vaatinut useita kuolonuhreja. Viranomaisten mukaan ainakin 28 ihmistä on saanut surmansa ja noin 60 on kateissa. Alueella on satanut viime päivinä poikkeuksellisen runsaasti lunta, mikä on katkaissut tieyhteyksiä ja aiheuttanut vaikeita pelastusolosuhteita.",
+      "more": ""
     },
     {
-      "title": "Urho Kekkosen suosiman Orilammen majan tulevaisuus turvattiin kaupoilla, jotka kirpaisivat vanhaa isäntää",
-      "description": "Repoveden kansallispuiston vieressä sijaitsevan vanhan majapaikan tarina jatkuu uusien omistajien alaisuudessa.",
-      "url": "https://yle.fi/a/74-20262665",
+      "title": "Empatiataulu nostatti äläkän, työttömyys syveni – nämä asiat leimasivat Tampereen poliittista vuotta",
+      "description": "Nyt päättyvä vuosi muistetaan Tampereella kaupunginvaltuuston kiristyneestä ilmapiiristä, empatiataulusta ja syvenevästä talousahdingoista.",
+      "url": "https://yle.fi/a/74-20264149",
       "category": "Kotimaa",
-      "published": "2026-12-26T16:06:16+00:00",
+      "published": "2026-12-31T07:58:12+00:00",
       "source_type": "full_article",
-      "script": "Kouvolassa sijaitseva perinteikäs Orilammen maja on myyty Woikoski-konsernille. Uusien omistajien tavoitteena on jatkaa matkailuliiketoimintaa ja avata osa majoitustiloista ensi kesänä.",
-      "more": "Entinen isäntä Heikki Vesalainen luotsasi perheyritystä vuosikymmenten ajan."
+      "script": "Tampereen poliittinen vuosi on leimautunut kiristyneestä valtuustoiltapiiristä, empatiataulun ympärillä käydystä kohusta sekä syvenevästä talousahdingosta. Kaupungin työttömyysaste on pysynyt suurten kaupunkien korkeimpana, mikä on rasittanut kunnan taloutta. Poliitikot ovat käyneet tiukkaa vääntöä säästöistä ja veronkorotuksista, vaikka loppuvuodesta budjetista päästiinkin sopuun aiempaa sopuisammin.",
+      "more": ""
     },
     {
-      "title": "Puolustusministeri Häkkänen: Meillä on merkkejä siitä, että Venäjä on sählännyt",
-      "description": "Häkkänen pitää Venäjän toimintaa eskalaationa eli kriisin laajentamisena.",
-      "url": "https://yle.fi/a/74-20264058",
+      "title": "Susanna Tapani rakensi Bostonin tasoituksen, epäonnistui rangaistuslaukauksessa",
+      "description": "Susanna Tapanin Boston Fleet onnistui tasoittamaan ottelun San Jose Sea Lionsia vastaan vain 44 sekuntia ennen varsinaisen peliajan päättymistä.",
+      "url": "https://yle.fi/a/74-20264593",
+      "category": "Urheilu",
+      "published": "2026-12-31T07:51:36+00:00",
+      "source_type": "full_article",
+      "script": "Jääkiekon PWHL-liigassa pelannut Susanna Tapani syötti Boston Fleetin tasoitusmaalin vain sekunteja ennen varsinaisen peliajan päättymistä ottelussa San Jose Sea Lionsia vastaan. Boston joutui kuitenkin taipumaan rangaistuslaukauskilpailun jälkeen maalein 3–2. Tapani epäonnistui omassa rangaistuslaukauksessaan, ja ottelun sankariksi nousi San Josen maalivahti Tia Chan.",
+      "more": ""
+    },
+    {
+      "title": "Matkailubuumi toi Lappiin mökkejä, joista kaikki eivät edes kestä Suomen säitä",
+      "description": "Kova kysyntä on tuonut alalle uusia toimijoita. Pelkona on, että kiireellä tehdyt rakennukset eivät välttämättä sovellu pohjoisen vaihteleviin olosuhteisiin.",
+      "url": "https://yle.fi/a/74-20261905",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T07:32:31+00:00",
+      "source_type": "full_article",
+      "script": "Matkailubuumi on tuonut Lappiin suuren määrän uusia luksustasoisia majoitusmökkejä ja resort-alueita, joiden rakentamisessa näkyy alan nopea kasvu. Asiantuntijat ja yrittäjät ovat kuitenkin huolissaan siitä, että kiireellä tehdyt ja ulkomailta tuodut rakennukset eivät välttämättä kestä pohjoisen vaativia ja vaihtelevia sääolosuhteita.",
+      "more": ""
+    },
+    {
+      "title": "Bussi putosi rotkoon Turkissa, yli 20 kuoli",
+      "description": "Bussi oli syöksynyt kymmeniä metrejä.",
+      "url": "https://yle.fi/a/74-20264588",
+      "category": "Ulkomaat",
+      "published": "2026-12-31T06:27:56+00:00",
+      "source_type": "full_article",
+      "script": "Turkin itäosassa on sattunut vakava bussionnettomuus, kun uudenvuoden viettoon matkustajia kuljettanut linja-auto syöksyi kymmeniä metrejä rotkoon. Turkkilaismedia ja sisäministeriö kertovat onnettomuudessa kuolleen ainakin 23 ihmistä ja loukkaantuneen 25. Kuljettajan epäillään menettaneen ajoneuvon hallinnan tien pinnan jäätymisen vuoksi.",
+      "more": ""
+    },
+    {
+      "title": "Entinen vanki Lauri Helminen: Vankiloissa palataan takaisin kivikaudelle",
+      "description": "Suomessa on kolme älyvankilaa, joissa vangeilla oli selleissä tietokoneet. Ne on otettu pois.",
+      "url": "https://yle.fi/a/74-20262211",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T06:27:14+00:00",
+      "source_type": "full_article",
+      "script": "Rikosseuraamuslaitoksen päätös siirtää älyvankiloiden henkilökohtaiset sellipäätteet vartijoiden haltuun yhteiskäyttöön on herättänyt voimakasta arvostelua. Muutosta perustellaan kustannuksilla ja vankien yhdenvertaisuudella. Entiset vangit ja järjestöjen edustajat sen sijaan kritisoivat uudistusta paluuna kivikaudelle, sillä sellipäätteet ovat auttaneet vankeja ylläpitämään yhteiskunnassa tarvittavia digitaitoja.",
+      "more": ""
+    },
+    {
+      "title": "Polttoaineiden hinnan lasku jatkui joulukuussa",
+      "description": "Polttoaineet olivat vuonna 2026 kalliita.",
+      "url": "https://yle.fi/a/74-20264584",
+      "category": "Kotimaa",
+      "published": "2026-12-31T06:17:12+00:00",
+      "source_type": "full_article",
+      "script": "Tilastokeskuksen mukaan bensiinin ja dieselin hintojen lasku jatkui joulukuussa syksyn hintapiikin jälkeen. Bensiini 95:n keskihinta oli tasan kaksi euroa litralta, ja dieselin hinta laski marraskuusta kuusi prosenttia. Siitä huolimatta kulunut vuosi oli polttoaineiden osalta keskimäärin kallis, ja dieselin keskihinta ylitti vuoden 2022 huippulukemat.",
+      "more": ""
+    },
+    {
+      "title": "Päätoimittajalta: Miksi Yle ei näytä hiihdon Tour de Skitä suorina lähetyksinä?",
+      "description": "Syyt löytyvät hiihtoliittojen päätöksistä, rahasta ja Ylen tehtävistä. Yle tekee myös entistä useammin yhteistyötä kaupallisen median kanssa urheiluoikeuksissa. Silloin ei voi välttää kompromisseja, kirjoittaa Yle Urheilun päätoimittaja Joose Palonen.",
+      "url": "https://yle.fi/a/74-20264451",
+      "category": "Urheilu",
+      "published": "2026-12-31T06:00:35+00:00",
+      "source_type": "full_article",
+      "script": "Yle Urheilun päätoimittaja Joose Palonen avaa kirjoituksessaan urheiluoikeuksien monimutkaisia sopimuskuvioita ja syitä siihen, miksi maastohiihdon Tour de Ski ei näy Ylen kanavilla. Kansainvälisten hiihtoliittojen tekemät kaupalliset ratkaisut ja mediaoikeuksien myyminen ulkomaisille yhtiöille rajoittavat yleisradioyhtiöiden mahdollisuuksia näyttää kaikkia tapahtumia suorina lähetyksinä vapailla kanavilla.",
+      "more": ""
+    },
+    {
+      "title": "Yhdysvallat kielsi rahasiirrot Somaliaan",
+      "description": "Rahansiirrot ulkomailta ovat elintärkeitä Somalialle.",
+      "url": "https://yle.fi/a/74-20264583",
+      "category": "Ulkomaat",
+      "published": "2026-12-31T05:53:28+00:00",
+      "source_type": "full_article",
+      "script": "Yhdysvaltain presidentti Donald Trump on allekirjoittanut määräyksen, joka kieltää rahansiirrot Yhdysvalloista Somaliaan. Valkoisen talon mukaan toimilla pyritään estämään al-Shabaab-äärijärjestön rahoitus. Humanitaariset järjestöt ovat arvostelleet päätöstä jyrkästi, sillä ulkomailta tulevat varat ovat elintärkeitä miljoonille somalialaisille ja muodostavat merkittävän osan maan taloudesta.",
+      "more": ""
+    },
+    {
+      "title": "Lauri Markkanen oli Utahin paras pistemies, mutta se ei auttanut joukkuetta voittoon",
+      "description": "Hallitseva NBA-mestari New York Knicks ei taipunut toista kertaa Utah Jazzille. Lauri Markkasen 24 pisteestä vain kolme syntyi päätösneljänneksellä.",
+      "url": "https://yle.fi/a/74-20264578",
+      "category": "Urheilu",
+      "published": "2026-12-31T05:35:25+00:00",
+      "source_type": "full_article",
+      "script": "Lauri Markkanen teki koripallon NBA-liigassa 24 pistettä, mutta Utah Jazz hävisi kotiottelunsa hallitsevalle mestarille New York Knicksille lukemin 111–115. Markkanen oli joukkueensa paras pistemies, mutta ratkaisuhetkillä Utah kärsi ratkaisevista pallonmenetyksistä päätösneljänneksellä. Tappio vaikeuttaa entisestään Utahin pudotuspelihaaveita läntisessä konferenssissa.",
+      "more": ""
+    },
+    {
+      "title": "Yhdysvallat kieltää kiinalaisten autojen myynnin 15 vuodeksi",
+      "description": "Yhdysvallat haluaa protektionismilla tukea omaa autoteollisuuttaan.",
+      "url": "https://yle.fi/a/74-20264579",
+      "category": "Ulkomaat",
+      "published": "2026-12-31T05:33:38+00:00",
+      "source_type": "full_article",
+      "script": "Yhdysvallat on hyväksynyt lain, joka kieltää kiinalaisten autojen ja niiden ohjelmistojen maahantuonnin, valmistamisen ja myynnin 15 vuodeksi. Päätöksellä suojellaan maan omaa autoteollisuutta ja torjutaan mahdollisia tietoturvariskejä. Rajoitus koskee myös venäläisiä, iranilaisia ja pohjoiskorealaisia ajoneuvoja.",
+      "more": ""
+    },
+    {
+      "title": "Tämä nainen on viemässä Afrikasta Kuuhun laitteita, jotka etsivät avaruusolentojen viestejä",
+      "description": "Tapasimme Etelä-Afrikassa kaksi naista, joilla on keskeinen rooli mantereen erikoisimmassa avaruushankkeessa.",
+      "url": "https://yle.fi/a/74-20261174",
+      "category": "Ulkomaat",
+      "published": "2026-12-31T05:01:42+00:00",
+      "source_type": "full_article",
+      "script": "Etelä-Afrikassa valmistaudutaan maan ensimmäiseen Kuun tutkimushankkeeseen nimeltä Africa2Moon. Vapaaehtoisvoimin ja pienellä budjetilla toteutettavassa projektissa on tarkoitus viedä Kiinan avaruusohjelman avulla radioastronomialaitteita Kuuhun etelänavalle ja etäpuolelle. Laitteiden avulla on tarkoitus kerätä avaruudesta dataa ja tutkia mahdollisia merkkejä vieraasta teknologiasta.",
+      "more": ""
+    },
+    {
+      "title": "Joel Armia huudatti kotiyleisöä voittomaalillaan, Aleksander Barkov ennätystahdissa",
+      "description": "Joel Armia oli Los Angeles Kingsin sankari voittomaalillaan. Florida Panthersin Aleksander Barkov sivusi uransa pisintä pisteputkea.",
+      "url": "https://yle.fi/a/74-20264575",
+      "category": "Urheilu",
+      "published": "2026-12-31T04:41:34+00:00",
+      "source_type": "full_article",
+      "script": "Joel Armia nousi Los Angeles Kingsin sankariverkoksi laukomalla ratkaisevan 3–2-voittomaalin Toronto Maple Leafsia vastaan NHL:ssä. Florida Panthers kaatoi Buffalo Sabresin voittolaukauksilla; Aleksander Barkov jatkoi vakuuttavaa pisteputkeaan syöttöpisteellä, ja Buffalo-vahti Ukko-Pekka Luukkonen torjui ottelussa 34 kertaa.",
+      "more": ""
+    },
+    {
+      "title": "Suomi ja maailma hyvästelivät vuonna 2026 monta tunnettua nimeä – katso lista",
+      "description": "Uutisankkuri, Karjalan kaipuun kuvaaja, Hollywoodin machotähti ja kantrin kuningatar. Vuosi 2026 vei mennessään useita tuttuja kasvoja.",
+      "url": "https://yle.fi/a/74-20264281",
+      "category": "Ulkomaat",
+      "published": "2026-12-31T04:15:35+00:00",
+      "source_type": "full_article",
+      "script": "Vuosi 2026 vei mukanaan useita tunnetun suomalaisen ja kansainvälisen kulttuurielämän ja yhteiskunnan vaikuttajia. Muisteltavien joukossa olivat pitkäaikainen uutisankkuri Arvi Lind, näyttelijä Seela Sella, yrittäjä Lenita Airisto, laulaja Anneli Saaristo sekä kansainväliset tähdet kuten Clint Eastwood ja kuningas Harald V.",
+      "more": ""
+    },
+    {
+      "title": "Yhdeksän vuotta vanha kuva isän kanssa sai Suomen NHL-lupauksen hymyilemään – ruoka Kanadassa vaati totuttelua",
+      "description": "Jääkiekkokopeissa kasvanut Luca Santala pelaa nyt huippukautta Kanadassa. Isänsä neuvoin hän tähtää NHL:ään pilke silmäkulmassa.",
+      "url": "https://yle.fi/a/74-20264262",
+      "category": "Urheilu",
+      "published": "2026-12-31T04:01:35+00:00",
+      "source_type": "full_article",
+      "script": "Jääkiekon nuorten MM-kisoissa Kanadassa pelaava 17-vuotias Luca Santala kertoo nauttivansa pohjoisamerikkalaisesta juniorikiekkoilusta Kitchener Rangersin riveissä. Sveitsissä kiekko-perheessä kasvanut lupaus on tehnyt OHL-liigassa kovaa tulosta, ja häntä odotetaan tulevana kesänä korkealle NHL-varauslistoilla.",
+      "more": ""
+    },
+    {
+      "title": "Onko sähkö Suomessa halpaa? Tukkuhinta on, mutta kuluttajan kukkarosta viedään enemmän",
+      "description": "Selvitimme, onko sähkö Suomessa halpaa verrattuna muihin Euroopan maihin. Vastaus on kyllä ja ei.",
+      "url": "https://yle.fi/a/74-20262503",
+      "category": "Pääuutiset",
+      "published": "2026-12-31T03:30:35+00:00",
+      "source_type": "full_article",
+      "script": "Energiateollisuuden mukaan Suomessa sähkön tukkuhinta oli vuonna 2026 edelleen Euroopan halvimpia, vaikka keskihinta nousikin hieman edellisvuodesta. Kotitalouksien lopulliseen sähkölaskuun vaikuttavat kuitenkin keskeisesti myös siirtomaksut ja verot, joiden vuoksi kokonaishinta ei ole aivan mantereen edullisin. Sähkönkulutuksen ennustetaan kasvavan tulevina vuosina merkittävästi uusien teollisten hankkeiden myötä.",
+      "more": ""
+    },
+    {
+      "title": "Kaliforniassa annettiin tulvavaroituksia myrskyn takia",
+      "description": "Pohjois-Kaliforniassa myös hiihtokeskuksia on suljettu myrskyn tuotua voimakkaita lumisateita Sierra Nevadan vuoristoon.",
+      "url": "https://yle.fi/a/74-20264571",
+      "category": "Ulkomaat",
+      "published": "2026-12-31T03:00:01+00:00",
+      "source_type": "full_article",
+      "script": "Voimakas ja El Niñon voimistama myrsky on aiheuttanut laajoja tuhoja Kaliforniassa. Los Angelesissa jouduttiin perumaan perinteiset uudenvuodenaaton pääjuhlat ja Rose Parade -kulkue. Rankkasateet ovat tuoneet mukanaan tulvavaroituksia, ja Sierra Nevadan vuoristossa hiihtokeskuksia on suljettu vaarallisten sääolosuhteiden takia.",
+      "more": ""
+    },
+    {
+      "title": "NYT: Trump harkitsee iskujen jatkamista Irania vastaan",
+      "description": "Yhdysvaltain presidentti Trump on toistuvasti punninnut iskujen jatkamista Iraniin, mutta perääntynyt aikeistaan.",
+      "url": "https://yle.fi/a/74-20264570",
+      "category": "Ulkomaat",
+      "published": "2026-12-31T00:32:07+00:00",
+      "source_type": "full_article",
+      "script": "The New York Timesin mukaan Yhdysvaltain presidentti Donald Trump harkitsee vakavissaan laajoja iskuja Irania vastaan vastauksena Hormuzinsalmen alueen levottomuuksille ja diplomaattisen ratkaisun puutteelle. Lopullista päätöstä ei ole tehty, ja hallinnon sisällä on erimielisyyksiä iskujen todellisista hyödyistä ja mahdollisista vastaiskujen riskeistä.",
+      "more": ""
+    },
+    {
+      "title": "YK:n pakolaisjärjestö julkaisi lukuja tänä vuonna merillä kadonneista tai kuolleista",
+      "description": "Vuoden 2026 aikana lähes 90 ihmistä viikossa kuoli tai katosi vaarallisilla merimatkoilla, kertoo UNHCR.",
+      "url": "https://yle.fi/a/74-20264568",
+      "category": "Ulkomaat",
+      "published": "2026-12-30T22:45:21+00:00",
+      "source_type": "full_article",
+      "script": "YK:n pakolaisjärjestö UNHCR kertoo vuoden 2026 aikana ainakin 4 400 ihmisen kuolleen tai kadonneen vaarallisilla merireiteillä. Erityisesti Välimeren ylitykset ovat olleet ennätyksellisen vaarallisia, ja kuolleiden määrä on kasvanut edellisvuoteen verrattuna. Järjestö vetoaa puutteelliseen meripelastuskapasiteettiin ja tiukentuneisiin rajatoimiin.",
+      "more": ""
+    },
+    {
+      "title": "Manchester United teki lisää eroa putoamisviivaan, Arsenal kasvatti sarjajohtoaan",
+      "description": "Manchester United on onnistunut kääntämään kurssiaan Valioliigassa. Liverpool osui vajaamiehistä Aston Villaa vastaan viidesti.",
+      "url": "https://yle.fi/a/74-20264569",
+      "category": "Urheilu",
+      "published": "2026-12-30T22:27:28+00:00",
+      "source_type": "full_article",
+      "script": "Englannin Valioliigassa Arsenal kasvatti sarjajohtoaan kuuteen pisteeseen voittamalla Fulhamin 2–1. Manchester United otti tärkeän voiton Sunderlandista Marcus Rashfordin ja Bruno Fernandesin maaleilla, nousten sarjassa 15. sijalle. Liverpool puolestaan haki näyttävän 5–2-vierasvoiton Aston Villasta.",
+      "more": ""
+    },
+    {
+      "title": "Tampa Bay Lightning hyllytti Nikita Kutšerovin ilman palkkaa",
+      "description": "Seuran mukaan Kutšerovin käytös ei ole vastannut odotuksia.",
+      "url": "https://yle.fi/a/74-20264567",
+      "category": "Urheilu",
+      "published": "2026-12-30T21:41:09+00:00",
+      "source_type": "full_article",
+      "script": "Tampa Bay Lightning on hyllyttänyt venäläishyökkääjä Nikita Kutšerovin joukkueen toiminnasta. Seuran mukaan pelaajan käytös ei vastaa organisaation asettamia vaatimuksia, ja osapuolet pyrkivät järjestämään siirron toiseen seuraan. Taustalla kerrotaan olevan välikohtaus valmennuksen kanssa.",
+      "more": ""
+    },
+    {
+      "title": "Marttinen: Kuntien oikeus kieltää ilotulitus selvitetään ministeriössä",
+      "description": "Ministeri kertoi ensin Iltalehdelle ja sitten STT:lle selvityksen käynnistämisestä.",
+      "url": "https://yle.fi/a/74-20264566",
       "category": "Politiikka",
-      "published": "2026-12-26T15:48:10+00:00",
+      "published": "2026-12-30T20:25:38+00:00",
       "source_type": "full_article",
-      "script": "Puolustusministeri Antti Häkkänen vaatii Venäjältä selityksiä risteilyohjuksen päätymisestä Suomen ilmatilaan. Häkkänen pitää tapahtumia selvänä eskalaationa ja korostaa, että tilanne otetaan Suomessa ja liittokunnassa erittäin vakavasti.",
-      "more": "Ministerin mukaan Suomella on viitteitä siitä, että Venäjän puolella on tapahtunut sähläystä tai reititysvirheitä."
+      "script": "Työministeri Matias Marttinen kertoo käynnistävänsä virkaselvityksen siitä, tulisiko kunnille antaa oikeus kieltää ilotulitteiden käyttö alueellaan. Taustalla ovat viime päivinä havaitut holtittomat ilotulitukset, jotka ovat työllistäneet viranomaisia ja herättäneet pahennusta. Lakimuutosehdotus on noussut esille Helsingin pormestarin aloitteesta.",
+      "more": ""
     },
     {
-      "title": "Aston Villa voitti Leedsin tapaninpäivän Valioliigakierroksella – Liverpool ja Hull tasapeliin",
-      "description": "Tapaninpäivänä pelattiin seitsemän ottelua Valioliigassa.",
-      "url": "https://yle.fi/a/74-20264056",
+      "title": "Antti Niemelle tunteikas ja kunnioittava muistohetki Vantaalla – NHL-legendat yhä hämillään suomalaisen työmäärästä",
+      "description": "Kiekko-Vantaa järjesti kunnioittavan seremonian maalivahtilegendansa Antti Niemen muistolle.",
+      "url": "https://yle.fi/a/74-20264544",
       "category": "Urheilu",
-      "published": "2026-12-26T14:54:21+00:00",
+      "published": "2026-12-30T19:41:38+00:00",
       "source_type": "full_article",
-      "script": "Englannin Valioliigassa pelattiin perinteinen tapaninpäivän kierros, jolla Aston Villa voitti Leedsin maalein 2–0. Liverpool puolestaan pelasi tasapelin Hullin vieraana lukemin 1–1.",
-      "more": "Aston Villalle voitto oli kolmas peräkkäinen sarjassa."
+      "script": "Kiekko-Vantaa järjesti Tikkurilan areenalla koskettavan muistoseremonian hiljattain traagisesti menehtyneelle maalivahtilegendalleen Antti Niemelle. Ensimmäisenä suomalaisena Stanley Cupin voittanut Niemi toimi myöhemmin seuran pääomistajana. Tilaisuudessa ex-pelikaverit ja NHL-legendat muistelivat Niemen poikkeuksellista työmoraalia ja sydämellisyyttä.",
+      "more": ""
     },
     {
-      "title": "Suomen ja Venäjän rajaviranomaiset tapaavat alkuviikosta – Suomi haluaa tietää, miksi ohjus tuli yli rajan",
-      "description": "Viranomaislähde kertoo suunnitellusta tapaamisesta Ylelle. Ylen tietojen mukaan myös ulkopolitiikan johto harkitsee yhteydenottoa Venäjään.",
-      "url": "https://yle.fi/a/74-20264051",
+      "title": "Koleraepidemia tappanut yhdeksän Pohjois-Mosambikissa",
+      "description": "Viranomaisten mukaan epidemia jatkuu Monapon ja Mossurilin alueilla sekä maakunnan pääkaupungissa Nampulassa.",
+      "url": "https://yle.fi/a/74-20264565",
       "category": "Ulkomaat",
-      "published": "2026-12-26T14:21:41+00:00",
+      "published": "2026-12-30T19:41:22+00:00",
       "source_type": "full_article",
-      "script": "Suomen ja Venäjän rajaviranomaisten on määrä tavata kasvotusten alkuviikosta keskustellakseen siitä, miksi venäläinen H-101 risteilyohjus lensi Suomen ilmatilaan. Suomi kerää tapauksesta tietoa omien ja läntisten tiedustelulähteiden avulla.",
-      "more": "Viranomaislähteiden mukaan Venäjältä on saattanut kareta hallinnasta useampi ohjus samanaikaisesti."
+      "script": "Pohjois-Mosambikin Nampulan maakunnassa riehuva koleraepidemia on vaatinut yhdeksän ihmishenkeä ja sairastuttanut yli 700 ihmistä. Tauti leviää saastuneen veden ja puutteellisen hygienian vuoksi, ja terveysviranomaiset kamppailevat epidemian taltuttamiseksi alueen pääkaupungissa sekä ympäröivillä maaseutualueilla.",
+      "more": ""
     },
     {
-      "title": "Pohjoisen paluuliikenteessä tarkkana, sillä tiet muuttuvat liukkaiksi",
+      "title": "Lukko kukisti SaiPan SM-liigan huippuottelussa – Jokerit vaikeuksien kautta voittoon Kouvolassa",
+      "description": "SM-liigan illan viidestä ottelusta vain kaksi ratkesi varsinaisella peliajalla.",
+      "url": "https://yle.fi/a/74-20264563",
+      "category": "Urheilu",
+      "published": "2026-12-30T19:13:58+00:00",
+      "source_type": "full_article",
+      "script": "SM-liigan kärkijoukkue Lukko kukisti SaiPan voittomaalikilpailun jälkeen maalein 3–2. JYP nousi sarjassa toiseksi kukistamalla Sportin, ja Jokerit otti tärkeän voiton Kouvolassa KooKoosta. Kierros oli tasainen, sillä viidestä ottelusta peräti kolme ratkesi vasta varsinaisen peliajan jälkeen.",
+      "more": ""
+    },
+    {
+      "title": "Suvi Minkkinen ja Tero Seppälä kolmansia kutsukilpailussa – suomalaisilta huikea näytös ampumapaikalla",
+      "description": "Suvi Minkkinen ja Tero Seppälä nousivat Gelsenkirchenin kutsukisassa palkintopallille täysin puhtaalla ammunnalla.",
+      "url": "https://yle.fi/a/74-20264560",
+      "category": "Urheilu",
+      "published": "2026-12-30T18:54:05+00:00",
+      "source_type": "full_article",
+      "script": "Suvi Minkkinen ja Tero Seppälä sijoittuivat upeasti kolmansiksi ampumahiihdon perinteisessä World Team Challenge -kutsukilpailussa Saksassa. Suomalaispari esitti häikäisevää ampumavirettä ja ampui takaa-ajokilpailussa kaikki kahdeksan paikkaa täysin puhtaasti. Kisan voiton vei Norjan joukkue.",
+      "more": ""
+    },
+    {
+      "title": "Yhdysvalloissa Snapchatin emoyhtiö sopi 350 miljoonan maksuista osavaltioille",
+      "description": "Snapchat lupasi rajoittaa alle 18-vuotiaiden käyttöajan 90 minuuttiin päivässä.",
+      "url": "https://yle.fi/a/74-20264561",
+      "category": "Ulkomaat",
+      "published": "2026-12-30T17:50:54+00:00",
+      "source_type": "full_article",
+      "script": "Yhdysvalloissa Snapchatin emoyhtiö Snap on sopinut 350 miljoonan dollarin korvauksista osavaltioiden kanssa. Sopimuksen osana palvelu sitoutumaan rajoittamaan alle 18-vuotiaiden käyttöajan enintään 90 minuuttiin päivässä nuorten sosiaalisen median riippuvuuden ehkäisemiseksi.",
+      "more": ""
+    },
+    {
+      "title": "Saksassa kahdeksan murhasyytettä pääepäillylle kerrostalon romahduksesta",
       "description": "",
-      "url": "https://yle.fi/a/74-20264054",
-      "category": "Kotimaa",
-      "published": "2026-12-26T14:21:13+00:00",
+      "url": "https://yle.fi/a/74-20264559",
+      "category": "Ulkomaat",
+      "published": "2026-12-30T17:24:09+00:00",
       "source_type": "full_article",
-      "script": "Ilmatieteen laitos varoittaa pohjoisen paluuliikenteen muuttuvan vaarallisen liukkaaksi viikonloppuna. Lauha sää tuo Suomeen vesi- ja lumisateita, ja lämpötila voi nousta Rovaniemellä jopa yli neljään asteeseen.",
-      "more": "Sateet siirtyvät maan etelä- ja keskiosasta kohti Lappia lauantai-illan ja sunnuntain aikana."
+      "script": "Saksassa Leverkusenissa sattuneen kerrostalon räjähdyksen ja romahduksen tutkinta etenee. Paikallisviranomaiset ovat nostaneet kahdeksan murhasyytettä 50-vuotiaalle miehelle, jonka epäillään aiheuttaneen turman. Onnettomuudessa menehtyi kahdeksan ihmistä, ja epäilty itse on hoidettavana sairaalassa.",
+      "more": ""
     },
     {
-      "title": "Lauri Markkaselta saattaa jäädä tapaninpäivän peli väliin – Utah tiedotti, että Markkanen kärsii pohjevammasta",
-      "description": "Markkanen oli kuukauden ajan sivussa peleistä käsivamman takia marras-joulukuussa, mutta on pelannut Jazzin seitsemän viimeisintä ottelua.",
-      "url": "https://yle.fi/a/74-20264052",
+      "title": "Ilves nollattiin Spengler-välierässä",
+      "description": "Frölunda pelaa uudenvuodenaattona historiansa ensimmäisen finaalin perinteikkäässä sveitsiläisturnauksessa.",
+      "url": "https://yle.fi/a/74-20264558",
       "category": "Urheilu",
-      "published": "2026-12-26T13:39:34+00:00",
+      "published": "2026-12-30T17:14:58+00:00",
       "source_type": "full_article",
-      "script": "Lauri Markkasen edustaman Utah Jazzin pääsy tapaninpäivän otteluun oli epävarmaa pohjevamman vuoksi, mutta suomalaistähti nähtiin lopulta parketilla. Markkanen on pelannut Jazzin seitsemässä viimeisimmässä ottelussa.",
-      "more": "Markkanen oli aiemmin talvella sivussa peleistä käsivamman vuoksi."
+      "script": "Tampereen Ilveksen tie tyssäsi Spengler Cupin välierässä Sveitsissä, kun ruotsalainen Frölunda oli vahvempi maalein 4–0. Ilvekselle ottelu oli jo neljäs neljään päivään, mikä näkyi joukkueen jaksamisessa ratkaisevalla päätöskolmanneksella. Frölunda eteni turnauksen finaaliin.",
+      "more": ""
     },
     {
-      "title": "Asiantuntijat: Venäjä testaa Suomea tarkoituksella",
-      "description": "Tapauksia tulee todennäköisesti lisää, Venäjä-asiantuntijat arvioivat.",
-      "url": "https://yle.fi/a/74-20264036",
-      "category": "Kotimaa",
-      "published": "2026-12-26T13:24:10+00:00",
+      "title": "Sähkön tukkuhinta nousi Suomessa selvästi tänä vuonna – pysyi yhä EU:n edullisimpana",
+      "description": "Sota Persianlahdella nosti sähkön hintaa Euroopassa.",
+      "url": "https://yle.fi/a/74-20264553",
+      "category": "Talous",
+      "published": "2026-12-30T17:10:06+00:00",
       "source_type": "full_article",
-      "script": "Venäjä-asiantuntijoiden mukaan Suomen ilmatilaan tullut risteilyohjus ja ilmatilaloukkaus ovat tarkoituksellista Venäjän harjoittamaa testausta ja provosointia. Asiantuntijat arvioivat Venäjän pyrkivän testaamaan Naton ja Suomen puolustusvalmiutta.",
-      "more": "Asiantuntijat kuitenkin muistuttavat, että suoraa sotilaallista hyökkäystä Suomeen ei tarvitse pelätä."
+      "script": "Energiateollisuuden mukaan tukkusähkön keskihinta nousi Suomessa kuluneena vuonna selvästi ja asettui reiluun kuuteen senttiin kilowattitunnilta. Siitä huolimatta Suomen hintataso pysyi edelleen Euroopan edullisimpana runsaan tuuli- ja ydinvoimatuotannon ansiosta. Fossiilisten polttoaineiden hinnat ja talven pakkaset nostivat hintoja erityisesti alkuvuodesta.",
+      "more": ""
     },
     {
-      "title": "Puolustaja Alex Lintuniemi sivussa Jukurien toiminnasta",
-      "description": "Jukurit kertoo tiedotteessaan, että Lintuniemen poissaolo liittyy henkilökohtaisiin syihin.",
-      "url": "https://yle.fi/a/74-20264050",
+      "title": "Siperialainen kaupunki on kärvistellyt päiväkausia pakkasessa vailla lämmitystä – Putin jyrähti",
+      "description": "Kunnallistekniikan korjauksesta vastanneella urakoitsijalla on yhteys Putinin väitettyyn appiukkoon.",
+      "url": "https://yle.fi/a/74-20264546",
+      "category": "Ulkomaat",
+      "published": "2026-12-30T17:01:54+00:00",
+      "source_type": "full_article",
+      "script": "Siperialaisessa Dudinkan kaupungissa yli 19 000 ihmistä kärsi päiväkausia ilman lämmitystä ja vettä kovien pakkasten keskellä sähkökatkoksen vuoksi. Tilanne herätti laajaa suuttumusta Venäjällä, ja presidentti Putin arvosteli jyrkästi kunnallistekniikasta vastannutta urakoitsijaa. Mediatietojen mukaan korjausyhtiöllä on yhteyksiä presidentin lähipiiriin.",
+      "more": ""
+    },
+    {
+      "title": "Trump ja Putin keskustelivat Kuubasta",
+      "description": "",
+      "url": "https://yle.fi/a/74-20264556",
+      "category": "Ulkomaat",
+      "published": "2026-12-30T16:57:14+00:00",
+      "source_type": "full_article",
+      "script": "Venäjän presidentti Vladimir Putin on keskustellut puhelimitse Yhdysvaltain presidentin Donald Trumpin kanssa. Keskustelun ytimessä oli Kuuban tilanne ja Yhdysvaltain Havannan satamaan suuntaamat ilmaiskut, joita Putin arvosteli kansainvälisen oikeuden vastaisina.",
+      "more": ""
+    },
+    {
+      "title": "SM-liigan ”kapinaseuroilta” avoin kirje – ensisijainen tavoite löytää ratkaisu yhdessä liigan kanssa",
+      "description": "Uutta jääkiekkosarjaa väläyttänyt ryhmittymä julkaisi avoimen kirjeen nykyisestä tilanteesta.",
+      "url": "https://yle.fi/a/74-20264442",
       "category": "Urheilu",
-      "published": "2026-12-26T12:22:42+00:00",
+      "published": "2026-12-30T15:48:21+00:00",
       "source_type": "full_article",
-      "script": "Jääkiekon SM-liigassa pelaava Jukureiden puolustaja ja varakapteeni Alex Lintuniemi on toistaiseksi sivussa joukkueen toiminnasta. Seuran tiedotteen mukaan poissaolo johtuu henkilökohtaisista syistä.",
-      "more": "Seura on ilmoittanut kunnioittavansa pelaajan yksityisyyttä eikä kommentoi asiaa enempää."
+      "script": "Uutta SM-liigaa suunnittelevat kapinaseurat ovat julkistaneet avoimen kirjeen, jossa ne toistavat tavoitteensa taloudellisesti kestävämmästä 10+10-sarjamallista. Seurat painottavat ensisijaiseksi tavoitteekseen yhteisen ratkaisun löytämisen liigan sisällä, mutta varautuvat edelleen viemään uudistusta eteenpäin nykyisen sarjan ulkopuolella, mikäli sopua ei synny.",
+      "more": ""
     },
     {
-      "title": "Yksi ihminen kuoli liikenneonnettomuudessa Nakkilassa",
-      "description": "Ajoneuvoyhdistelmän ja henkilöauton törmäyksessä kuoli henkilöauton kuljettaja.",
-      "url": "https://yle.fi/a/74-20264048",
-      "category": "Kotimaa",
-      "published": "2026-12-26T12:09:51+00:00",
+      "title": "Ruotsalaismedioilta uutta tietoa Tukholman kaksoismurhasta – ”Todella hieno ja tavallinen perhe”",
+      "description": "Ruotsin poliisilla on vahva käsitys siitä, kuka oli murhan tarkoitettu kohde.",
+      "url": "https://yle.fi/a/74-20264517",
+      "category": "Ulkomaat",
+      "published": "2026-12-30T15:23:10+00:00",
       "source_type": "full_article",
-      "script": "Nakkilassa kakkostiellä on tapahtunut vakava liikenneonnettomuus, jossa henkilöauto ja lannoitteita kuljettanut ajoneuvoyhdistelmä törmäsivät yhteen. Onnettomuudessa menehtyi henkilöauton kuljettaja.",
-      "more": "Pelastuslaitoksen ja poliisin operaation vuoksi tie oli suljettuna liikenteeltä illalla kello yhdeksään saakka."
+      "script": "Ruotsalaislehtien mukaan Etelä-Tukholman sunnuntaisen kaksoismurhan kohteena oli todennäköisesti perheen 18-vuotias poika, jolla oli taustallaan huumausainerikollisuutta ja kytköksiä rikollisverkostoihin. Murhasta epäillään kahta teini-ikäistä poikaa, joiden uskotaan toimineen järjestäytyneen rikollisuuden tilauksesta. Tapaus on herättänyt laajaa huolta Ruotsin jengiväkivallasta.",
+      "more": ""
     },
     {
-      "title": "Tuhannet hakevat sesonkitöihin lentokentälle, eikä ihme: ei koulutusta, muhkeat tienestit",
-      "description": "Lapin lentoasemien sesonkityöt kiinnostavat monia. Täksi talveksi hakemuksia tuli yli 2 000.",
-      "url": "https://yle.fi/a/74-20263144",
-      "category": "Kotimaa",
-      "published": "2026-12-26T11:52:53+00:00",
+      "title": "Metan tekoälyjohtaja pyytää anteeksi puheitaan: ”Se oli täysin typerää ja väärin”",
+      "description": "Yhdysvaltalaislehden mukaan tekoälyjohtaja käytti halventavaa ilmausta väheksyessään ihmisten älykkyyttä.",
+      "url": "https://yle.fi/a/74-20264545",
+      "category": "Ulkomaat",
+      "published": "2026-12-30T15:08:44+00:00",
       "source_type": "full_article",
-      "script": "Lapin lentoasemien sesonkityöt vetävät hakijoita ennätysmäisesti, sillä pestiin hakeville on tullut tänä talvena yli 2 000 hakemusta. Tehtävät eivät vaadi aiempaa koulutusta, ja hyvillä lisillä ahkerimmat työntekijät voivat tienata merkittäviä summia.",
-      "more": "Avoimia työpaikkoja Rovaniemen, Ivalon, Kittilän ja Kuusamon lentoasemilla oli tarjolla yhteensä 350."
+      "script": "Metan tekoälyjohtaja Alexandr Wang on pyytänyt julkisesti anteeksi yksityistilaisuudessa esittämiään halventavia kommentteja ihmisten älykkyydestä. Äänitallenteelta julki tulleet lausunnot herättivät laajaa paheksuntaa teknologia-alalla, ja Wang myönsi lausuntojensa olleen täysin sopimattomia keskellä kasvavaa huolta tekoälyn etiikasta.",
+      "more": ""
+    },
+    {
+      "title": "SM-liigan pomo kapinaseurojen vaatimuksista: ”Olisi kiva kuulla, mitä ne ovat”",
+      "description": "SM-liigan puheenjohtaja Jyrki Seppä puhuu liigasta irtaantuvista seuroista enää viisikkona, ei kuusikkona.",
+      "url": "https://yle.fi/a/74-20264522",
+      "category": "Urheilu",
+      "published": "2026-12-30T14:34:03+00:00",
+      "source_type": "full_article",
+      "script": "SM-liigan hallituksen puheenjohtaja Jyrki Seppä torjuu liigasta irtaantuneiden seurojen vaatimukset kesken kauden tehtävistä sarjamuutoksista. Sepän mukaan nykyistä 14+10-mallia ja putoamissääntöjä tullaan noudattamaan, ja uusista tavoitteista voidaan keskustella vasta sen jälkeen, kun nykyisen sarjan kilpailullinen uskottavuus on turvattu.",
+      "more": ""
+    },
+    {
+      "title": "Neymarin joukkuetoveri kuoli veneonnettomuudessa",
+      "description": "Santosin 25-vuotias maalivahti Diogenes Vinicius da Silva on kuollut.",
+      "url": "https://yle.fi/a/74-20264539",
+      "category": "Urheilu",
+      "published": "2026-12-30T14:12:50+00:00",
+      "source_type": "full_article",
+      "script": "Brasilian jalkapalloliigassa pelaavan Santosin nuori maalivahti Diogenes Vinicius da Silva on kuollut pikaveneonnettomuudessa Rio de Janeiron edustustalla. Turmassa menehtyi yhteensä neljä ihmistä, mukaan lukien pelaajan äiti ja pieni poika. Viranomaiset tutkivat onnettomuuden syitä ja veneen turvavarustusta.",
+      "more": ""
+    },
+    {
+      "title": "Selkäydinvammainen MM-mitalisti Timo Natunen kertoo, miksi kieltäytyi 24 000 eurosta – pelkäsi eläkkeensä kohtaloa",
+      "description": "Parapöytätenniksen MM-mitalisti ei uskalla riskeerata eläke-etuuksiaan. Uudessa laissa on sudenkuoppa työkyvyttömyyseläkettä saaville parahuippu-urheilijoille.",
+      "url": "https://yle.fi/a/74-20264471",
+      "category": "Urheilu",
+      "published": "2026-12-30T13:44:04+00:00",
+      "source_type": "full_article",
+      "script": "Parapöytätenniksen MM-mitalisti Timo Natunen on kieltäytynyt opetus- ja kulttuuriministeriön myöntämästä 24 000 euron urheilija-apurahasta. Kieltäytymisen taustalla on vuodenvaihteessa voimaan astuva lakimuutos, jonka myötä apurahaa aletaan käsitellä työtulona. Työkyvyttömyyseläkettä saava Natunen pelkäsi apurahan vaarantavan hänen eläketurvansa ja sosiaalioikeutensa.",
+      "more": ""
     }
   ]
 }
