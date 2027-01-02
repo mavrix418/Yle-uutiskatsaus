@@ -1,235 +1,205 @@
 {
-  "generated": "2027-01-01T13:20:07.819389+00:00",
+  "generated": "2027-01-02T11:52:22.116498+00:00",
   "stories": [
     {
-      "title": "Suomi liittyi Naton ohjuspuolustukseen – jos Venäjän ohjus tulisi Suomeen nyt, olisi Nato tiiviimmin mukana torjumisessa",
+      "title": "Tämän tiedämme nyt Yhdysvaltojen ja Israelin iskuista Iraniin",
+      "description": "Iskut tehtiin lauantain vastaisena yönä Suomen aikaa. Kokosimme tähän artikkeliin tärkeimmät tiedot.",
+      "url": "https://yle.fi/a/74-20264807",
+      "category": "Ulkomaat",
+      "published": "2027-01-02T05:23:19+00:00",
+      "source_type": "full_article",
+      "script": "Yhdysvallat ja Israel ovat tehneet laajoja iskuja Iraniin ohjuksilla, ilmaiskuilla ja drooneilla. Iskut kohdistuvat muun muassa sotilaskohteisiin, ydinaseohjelmaan ja maan infrastruktuuriin. Yhdysvaltain asevoimat on käyttänyt iskuissa myös raskaaksi tunnettua GBU-43-pommia eli niin sanottua kaikkien pommien äitiä iranilaisella saarella. Iranin Punaisen Puolikuun mukaan iskuja on kohdistunut kymmeniin maakuntiin, ja tilanne on herättänyt vakavaa kansainvälistä huolta sodan laajenemisesta.",
+      "more": "Yhdysvaltain presidentti Donald Trump on varoittanut Irania vastaiskuista energiainfrastruktuuriin, ja maiden välisen tilanteen kärjistyminen on nostattanut jännitteitä myös Yhdysvaltain sisäpolitiikassa demokraattien vastustaessa sotatoimia."
+    },
+    {
+      "title": "Öljyn hinta nousee taas – loppuvuoden rauhallisempi jakso jäi lyhyeksi",
+      "description": "OP:n johtava ekonomisti Tomi Kortela sanoo, että Suomen talouden keskeinen riski toteutui heti. Lopullinen vaikutus riippuu kriisin pituudesta.",
+      "url": "https://yle.fi/a/74-20264814",
+      "category": "Talous",
+      "published": "2027-01-02T06:29:14+00:00",
+      "source_type": "full_article",
+      "script": "Öljyn hinta on lähtenyt jälleen nousuun Lähi-idän kiristyneen tilanteen seurauksena. Euroopan viitelaatu Brent ja Yhdysvaltain WTI-raakaöljy olivat voimakkaassa nousussa viikonvaihteessa, ja ekonomistit arvioivat Brentin hinnan ylittävän sadan dollarin rajan alkuviikolla. Vaikka varsinaiset pörssit ovat viikonlopun vuoksi kiinni, epävirallisilla alustoilla ja johdannaiskaupassa on nähty huomattavia hinnanhypähdyksiä.",
+      "more": "Asiantuntijoiden mukaan öljyn hinnan nousu uhkaa hidastaa talouskasvua ja kiihdyttää inflaatiota, jos konflikti ja toimitusrajoitukset pitkittyvät."
+    },
+    {
+      "title": "Suomi liittyy tänään Naton ilma- ja ohjuspuolustukseen – puolustusministeri kertoo, mikä muuttuu",
       "description": "Puolaan ja Suomeen tulleet ohjukset osoittavat, että Naton tehokkaalle ilmapuolustukselle on tarvetta myös rauhan aikana, sanoo Antti Häkkänen.",
       "url": "https://yle.fi/a/74-20264557",
-      "category": "Pääuutiset",
+      "category": "Politiikka",
       "published": "2027-01-01T12:10:07+00:00",
       "source_type": "full_article",
-      "script": "Suomi on liittynyt virallisesti Naton integroituun ilma- ja ohjuspuolustuksen aluevalvontaan. Puolustusministeri Antti Häkkäsen mukaan Suomi pääsee nyt osaksi Naton jäsenvaltioiden jatkuvasti keräämää ilmatilannekuvaa ja tutkatietoa. Jatkossa Naton suorituskykyjä ja esimerkiksi tutkavalvontakoneita voidaan hyödyntää myös Suomen hyväksi. Häkkänen painottaa, että vaikka kansallinen puolustuskyky ja päätöksenteko säilyvät ennallaan, Nato on tiiviimmin mukana vakavammissa tilanteissa ja rauhanajan pelotteen ylläpitämisessä.",
-      "more": "Yhteistyö tiivistää Suomen ja Naton välistä päätöksentekoa ilmapuolustusasioissa ilman, että maahan sijoitetaan muiden maiden joukkoja pysyvästi."
+      "script": "Suomi on liittynyt virallisesti Naton integroituun ilma- ja ohjuspuolustuksen aluevalvontaan eli IAMD-yhteistyöhön. Jatkossa Suomi saa käyttöönsä ja jakaa muiden jäsenmaiden kanssa reaaliaikaista tutka- ja valvontatietoa ilmatilasta. Puolustusministeri Antti Häkkäsen mukaan yhteistyö tehostaa Suomen ilmapuolustusta ja mahdollistaa liittolaisten suorituskykyjen hyödyntämisen entistä paremmin myös rauhan aikana.",
+      "more": "Kansallinen päätöksenteko Suomen ilmatilan valvonnassa ja voimankäytössä säilyy edelleen Suomella."
     },
     {
-      "title": "Presidentti Stubb: Venäjä on Suomen suurin turvallisuusuhka, mutta suomalaisten ei pidä alistua pelolle",
-      "description": "Tasavallan presidentti Alexander Stubb kuvasi uudenvuodenpuheessaan Suomen turvallisuusympäristöä myrskyisäksi – nuorille hän haluaa luoda toivoa.",
-      "url": "https://yle.fi/a/74-20264685",
-      "category": "Pääuutiset",
-      "published": "2027-01-01T09:30:35+00:00",
-      "source_type": "full_article",
-      "script": "Tasavallan presidentti Alexander Stubb arvioi uudenvuodenpuheessaan Suomen turvallisuusympäristön myrskyisäksi ja totes Venäjän olevan maamme suurin turvallisuusuhka. Stubb korosti, että Venäjän kylvämään pelkoon ei tule alistua ja että Suomen puolustuskyky on maailmanluokkaa. Hän myös muistutti, että diplomatiassa on tärkeää puhua pehmeästi ja pitää kovat piipussa. Tekoälyn osalta presidentti nosti esiin tarpeen turvata yhteiskunnan sosiaalinen kestävyys ja ihmisyys.",
-      "more": "Stubb vetosi nuoriin ja kehotti opiskelemaan laajasti eri tieteenaloja luovien oivallusten saavuttamiseksi."
-    },
-    {
-      "title": "Oulussa synnytettyjen lappilaisvauvojen määrä kasvoi – Lapille iso lasku äitien valinnanvapaudesta",
-      "description": "Meri-Lapin viiden kunnan äideistä yli puolet suuntasi synnyttämään Ouluun Lapin keskussairaalan sijaan. Lapissa syntyi vauvoja viimevuotista enemmän.",
-      "url": "https://yle.fi/a/74-20264308",
-      "category": "Pääuutiset",
-      "published": "2027-01-01T11:29:40+00:00",
-      "source_type": "full_article",
-      "script": "Synnytyssairaalan sulkeminen Länsi-Pohjassa aiheuttaa Lapin hyvinvointialueelle merkittäviä lisäkustannuksia, kun yhä useampi merilappilainen äiti suuntaa synnyttämään Oulun yliopistolliseen sairaalaan. Vuonna 2026 jo yli puolet alueen vauvoista syntyi Oulussa, ja lasku hyvinvointialueelle voi nousta lähes miljoonaan euroon. Lapin keskussairaala pyrkii houkuttelemaan synnyttäjiä Rovaniemelle muun muassa tarjoamalla synnytyksen maksutta.",
-      "more": ""
-    },
-    {
-      "title": "Ilotulitteita ammuttiin levottomasti, mutta Helsingissä ei sattunut ainuttakaan silmävammaa",
-      "description": "Yle kysyi HUSista sekä hyvinvointialueilta eri puolilta Suomea, miten uusi vuosi on näkynyt silmävammojen osalta: niitä sattui ainakin 12.",
-      "url": "https://yle.fi/a/74-20264758",
-      "category": "Pääuutiset",
-      "published": "2027-01-01T09:43:09+00:00",
-      "source_type": "full_article",
-      "script": "Uudenvuodenyön ilotulitevammojen määrä nousi poikkeuksellisen korkeaksi. Pelkästään Helsingin ja Uudenmaan sairaanhoitopiirissä HUSissa hoidettiin kymmentä ilotulitteen aiheuttamaa silmävammaa, kun viime vuosien keskiarvo on neljä tai viisi. Koko maassa vammoja on tullut ilmi ainakin tusinan verran. Vammoista kaksi luokitellaan vaikeiksi ja neljä keskivaikeiksi, ja kukaan loukkaantuneista ei käyttänyt suojalaseja.",
-      "more": ""
-    },
-    {
-      "title": "Poliisi takavarikoi alaikäisiltä ilotulitteita Helsingissä – kellarista löytyi yli 300 raketin kätkö Herttoniemessä",
-      "description": "Nuoret ovat ampuneet raketteja ihmisiä, autoja ja rakennuksia päin ympäri Suomea. Lounais-Suomen poliisin mukaan ilmiö on sen alueella uusi ja huolestuttava.",
-      "url": "https://yle.fi/a/74-20264741",
-      "category": "Kotimaa",
-      "published": "2027-01-01T05:04:05+00:00",
-      "source_type": "full_article",
-      "script": "Poliisi on takavarikoinut nuorilta suuria määriä laittomia ilotulitteita eri puolilla Suomea. Helsingissä Herttoniemessä poliisi tyhjensi puistoalueita ja teki merkittäviä takavarikoita, mukaan lukien yli 300 raketin kätkön kerrostalon kellarista. Eri puolilla maata nuorten kerrotaan ampuneen raketteja vaarallisesti ihmisiä, autoja ja rakennuksia kohti, ja esimerkiksi Lounais-Suomessa ilmiötä luonnehditutaan poikkeuksellisen huolestuttavaksi.",
-      "more": ""
-    },
-    {
-      "title": "Viiniä ja väkeviä voi pian tilata kotiin ulkomaisesta nettikaupasta, mutta kuluissa muhii yllätys",
-      "description": "Nettikaupasta tilattu ostos voi osoittautua kalliimmaksi kuin miltä aluksi vaikuttaa.",
-      "url": "https://yle.fi/a/74-20264466",
-      "category": "Pääuutiset",
-      "published": "2027-01-01T06:50:35+00:00",
-      "source_type": "full_article",
-      "script": "Alkoholijuomien kotiinkuljetus ja rajat ylittävä verkkokauppa ovat laajentuneet. Jatkossa ulkomaisista verkkokaupoista voi tilata kotiin enintään 80-prosenttisia ja kotimaisista ruokakaupoista enintään 8-prosenttisia alkoholijuomia. Verohallinto muistuttaa, että ulkomailta tilatuista tuotteista on vastattava itse verojen maksamisesta ja mahdollisten vakuuksien hoitamisesta, ellei ulkomainen myyjä ole hoitanut verovelvollisuutta puolesta.",
-      "more": ""
-    },
-    {
-      "title": "Vantaan ratikka myllää seuraavaksi Jumbon ympäristön – lopullinen hintalappu ei vieläkään selvillä",
-      "description": "Ratikkatyöt valtaavat seuraavaksi Jumbon kauppakeskuksen ympäristön. Alkava vuosi on myös siltojen rakentamisen vuosi.",
-      "url": "https://yle.fi/a/74-20264277",
-      "category": "Pääuutiset",
-      "published": "2027-01-01T10:32:08+00:00",
-      "source_type": "full_article",
-      "script": "Vantaan ratikan rakennustyöt etenevät ja siirtyvät seuraavaksi vilkkaalle kauppakeskus Jumbon alueelle, missä liikennejärjestelyt muuttuvat tammikuun alussa. Hankkeen budjetti tälle vuodelle on 255 miljoonaa euroa, ja töitä on tehty ennakoitua nopeammin. Koko hankkeen lopullinen hintalappu on kuitenkin vielä avoinna monien tekijöiden vuoksi.",
-      "more": ""
-    },
-    {
-      "title": "Uimarengas auttoi sotilaskarkurin jokien yli – Aleksandr Korotetski patikoi Venäjän metsien läpi Suomeen",
-      "description": "Suomeen tuli idän maastorajan kautta viime vuonna 13 ihmistä. Yle haastatteli loikkaria, jota venäläinen kansalaisjärjestö auttoi itärajan ylitse.",
-      "url": "https://yle.fi/a/74-20263608",
-      "category": "Pääuutiset",
-      "published": "2027-01-01T04:00:03+00:00",
-      "source_type": "full_article",
-      "script": "Kaksi venäläistä sotilaskarkuria pakeni viime kesänä Venäjältä Suomeen venäläisen kansalaisjärjestön avustamina. Miehet patikoivat Karjalan metsien läpi noin 150 kilometriä ja ylittivät itärajan kohdassa, jossa ei ollut uutta esteaitaa. Suomeen saavuttuaan he hakeutuivat poliisin hoiviin ja pyysivät poliittista turvapaikkaa.",
-      "more": ""
-    },
-    {
-      "title": "Kerrostaloasunto tuhoutui Oulussa – pelastuslaitos: ”Rappukäytävässä ei olisi selvinnyt hengissä”",
-      "description": "Ensihoito tarkasti tilannepaikalla 11 asukasta, mutta ketään ei tarvinnut kuljettaa jatkotutkimuksiin. Rapussa oli yhteensä 14 asuntoa.",
-      "url": "https://yle.fi/a/74-20264750",
-      "category": "Kotimaa",
-      "published": "2027-01-01T07:26:18+00:00",
-      "source_type": "full_article",
-      "script": "Oulun Nahkatehtaankadulla kerrostalon kolmannen kerroksen asunnossa syttyi raju tulipalo uudenvuodenyönä. Pelastuslaitoksen mukaan kohdeasunto tuhoutui pahasti asumiskelvottomaksi, ja savua levisi voimakkaasti rappukäytävään. Asukkaat pysyivät hienosti sisätiloissa ja pelastuivat parvekkeiden kautta, eikä vakavilta henkilövahingoilta vältytty, vaikka 11 asukasta tarkastettiin paikan päällä.",
-      "more": ""
-    },
-    {
-      "title": "Anastettu auto putosi Valtatie 3:lle Tampereella, kuljettajaa ei löydetty: ”Oli otettu jalat alle”",
-      "description": "Auto putosi Lempääläntieltä alla kulkevalle valtatielle. Onnettomuuden syy on toistaiseksi tuntematon.",
-      "url": "https://yle.fi/a/74-20264747",
-      "category": "Kotimaa",
-      "published": "2027-01-01T06:19:50+00:00",
-      "source_type": "full_article",
-      "script": "Tampereella Lempääläntieltä alapuolella kulkevalle Valtatie 3:lle pudonnut henkilöauto osoittautui anastetuksi. Pelastuslaitos saapui paikalle iltakymmenen aikaan, mutta kuljettaja oli jo ehtinyt poistua paikalta. Onnettomuus aiheutti hetkellistä haittaa liikenteelle, mutta sivulliset eivät loukkaantuneet.",
-      "more": ""
-    },
-    {
-      "title": "50 vuotta sitten Suomessa tapahtui kuntaliitos, jonka takia autoista katkottiin antennit ja viattomia vedettiin turpaan",
-      "description": "Kotka, Karhula ja Kymi yhdistettiin yhdeksi kaupungiksi vuonna 1977.",
-      "url": "https://yle.fi/a/74-20264206",
-      "category": "Kotimaa",
-      "published": "2027-01-01T13:01:03+00:00",
-      "source_type": "full_article",
-      "script": "Kotkassa, Karhulassa ja Kymissä tulee kuluneeksi tasan 50 vuotta vuoden 1977 kuntaliitoksesta, joka herättää alueella edelleen voimakkaita tunteita. Valtioneuvoston pakkoliitos aiheutti aikanaan vastustusta, ja nuorten välillä nähtiin jopa fyysisiä yhteenottoja kuntarajojen yli. Museo-viranomaisten mukaan liitos on kuitenkin vahvistanut paikallisten kotiseuturakkautta.",
-      "more": ""
-    },
-    {
-      "title": "Vuosi alkaa kurjassa kelissä – varoituskartta keltaisena lähes koko maassa",
-      "description": "Lappiin ja itäiseen Suomeen on tulossa lumi- ja räntäsateita. Etelässä tihkusade jatkuu.",
-      "url": "https://yle.fi/a/74-20264738",
-      "category": "Kotimaa",
-      "published": "2027-01-01T04:25:01+00:00",
-      "source_type": "full_article",
-      "script": "Vuosi vaihtuu sateisessa ja lauhassa säässä, ja ajokeli on huono lähes koko maassa. Ilmatieteen laitos on antanut varoituksia laajasti maan etelä- ja keskiosiin lumisateiden, räntäsateiden ja tihkusateiden vuoksi. Lisäksi muutamilla alueilla on voimassa tulvavaroitus.",
-      "more": ""
-    },
-    {
-      "title": "Passin saa nyt viime vuotta halvemmalla",
-      "description": "Nykyisellään passi on voimassa enintään viisi vuotta. Voimassaoloa ollaan pidentämässä kymmeneen vuoteen.",
-      "url": "https://yle.fi/a/74-20264736",
-      "category": "Kotimaa",
-      "published": "2027-01-01T03:00:31+00:00",
-      "source_type": "full_article",
-      "script": "Passin hinta on laskenut seitsemällä eurolla vuoden alusta lukien. Sähköisesti haettu passi maksaa nyt 35 euroa ja poliisin lupapalvelussa haettu 41 euroa. Samalla henkilökortin hinta laski kahdella eurolla. Passin voimassaoloaikaa ollaan niin ikään pidentämässä kymmeneen vuoteen.",
-      "more": ""
-    },
-    {
-      "title": "Sadattuhannet osoittivat Turkissa tukeaan palestiinalaisille",
+      "title": "Presidentin kanslia salaa Stubbin ja Putinin puhelun tekstimuistion",
       "description": "",
-      "url": "https://yle.fi/a/74-20264779",
+      "url": "https://yle.fi/a/74-20264809",
+      "category": "Pääuutiset",
+      "published": "2027-01-02T04:39:42+00:00",
+      "source_type": "full_article",
+      "script": "Tasavallan presidentin kanslia on päättänyt salata presidentti Alexander Stubbin ja Venäjän presidentti Vladimir Putinin välisen puhelun tekstimuistion julkisuuslain nojalla. Puhelun sisällöstä on saatu tietoa vain presidenttien omien lausuntojen kautta. Stubb kertoi aiemmin Putinin pyytäneen anteeksi venäläisohjuksen päätymistä Suomen puolelle Pyhäjärvelle.",
+      "more": "Muistion salassapidon vuoksi virallista kirjallista vahvistusta keskustelun yksityiskohdista ei luovuteta julkisuuteen."
+    },
+    {
+      "title": "Lääkäriksi opiskelevat hoitivat potilaita yksin, kunnes rikosilmoitus paljasti hyvinvointialueen laittoman toiminnan",
+      "description": "Valvontaviranomaiset löysivät vakavia puutteita lääkäriopiskelijoiden ohjauksesta Joensuun ja Kuopion päivystyksissä.",
+      "url": "https://yle.fi/a/74-20264161",
+      "category": "Pääuutiset",
+      "published": "2027-01-02T07:09:13+00:00",
+      "source_type": "full_article",
+      "script": "Lupa- ja valvontavirasto on paljastanut vakavia puutteita lääkäriopiskelijoiden ohjauksessa Pohjois-Karjalan keskussairaalassa Joensuussa sekä Kuopion yliopistollisessa sairaalassa. Tarkastuksissa ilmeni, että opiskelijat ovat hoitaneet päivystyspotilaita itsenäisesti ilman lain edellyttämää laillistetun lääkärin välitöntä fyysistä valvontaa. Kuopion tapauksessa asiasta tehtiin aiemmin myös rikosilmoitus, jonka pohjalta poliisi totesi, ettei kyseessä ollut virkarikos.",
+      "more": "Hyvinvointialueet ovat ilmoittaneet korjanneensa havaitut epäkohdat ja parantaneensa opiskelijoiden ohjauskäytäntöjä."
+    },
+    {
+      "title": "Eric-myrsky piinannut Ranskaa ja Britanniaa: sähköt poikki sadoilta tuhansilta",
+      "description": "Lumisade ja tuulet ovat tukkineet teitä sekä häirinneet juna- ja lentoliikennettä.",
+      "url": "https://yle.fi/a/74-20264792",
       "category": "Ulkomaat",
-      "published": "2027-01-01T12:51:40+00:00",
+      "published": "2027-01-01T17:52:45+00:00",
       "source_type": "full_article",
-      "script": "Turkin Istanbulissa satojatuhansia ihmisiä kokoontui osoittamaan tukeaan palestiinalaisille. Mielenosoituksessa vaadittiin Gazan sotatoimien loputtua ja Palestiinan vapauttamista, ja tapahtumaan osallistui myös Turkin hallituksen ministereitä.",
-      "more": ""
+      "script": "Voimakas Eric-myrsky on aiheuttanut laajoja sähkökatkoja ja liikennettä häirinneitä lumisateita Ranskassa ja Britanniassa. Ranskassa myrsky katkaisi sähköt noin 400 000 kotitaloudelta ja pysäytti junaliikennettä maan pohjoisosassa. Alpeilla on annettu lumivyöryvaroituksia, ja myrskyn odotetaan siirtyvän vähitellen kohti Keski-Eurooppaa.",
+      "more": "Suomen meteorologien mukaan myrskyn heikentyneet jäänteet tuovat sunnuntaina sateita myös Suomeen."
     },
     {
-      "title": "Gazan viranomaiset: Israelin iskuissa kuoli 15",
-      "description": "",
-      "url": "https://yle.fi/a/74-20264772",
+      "title": "Kashmirin lumivyöryn uhriluku kasvaa",
+      "description": "Lumivyöry hautasi alleen kokonaisen kylän viime sunnuntaina.",
+      "url": "https://yle.fi/a/74-20264787",
       "category": "Ulkomaat",
-      "published": "2027-01-01T11:15:32+00:00",
+      "published": "2027-01-01T14:44:35+00:00",
       "source_type": "full_article",
-      "script": "Gazan pelastusviranomaisten mukaan Israelin perjantaiaamuisissa iskuissa ja tulituksessa on kuollut 15 ihmistä, joiden joukossa oli kaksi lasta. YK pitää alueen terveysministeriön lukuja luotettavina, ja sodan alkamisen jälkeen Gazassa on kuollut jo yli 75 000 palestiinalaista.",
-      "more": ""
+      "script": "Intian hallinnoimassa Kashmirissa sattuneen rajun lumivyöryn uhriluku on noussut 72:een. Viime sunnuntaina tapahtunut lumivyöry hautasi alleen kokonaisen kylän Himalajalla, jossa on satanut viime aikoina poikkeuksellisen paljon lunta. Pelastus- ja etsintätyöt alueella jatkuvat edelleen vaikeissa oloissa.",
+      "more": "Katastrofialueen heikkojen tietoliikenneyhteyksien vuoksi tietoja tapahtuneesta on saatu tihkua hitaasti."
     },
     {
-      "title": "Crans-Montanan ravintolapalosta vuosi",
-      "description": "",
-      "url": "https://yle.fi/a/74-20264768",
+      "title": "Britannia otti ensimmäisenä Euroopassa käyttöön sukupolvittaisen tupakan myyntikiellon – näin se toimii",
+      "description": "Britannian tupakkarajoitus etenee sukupolvi kerrallaan. Ostoikä nousee joka vuosi.",
+      "url": "https://yle.fi/a/74-20264774",
       "category": "Ulkomaat",
-      "published": "2027-01-01T10:15:08+00:00",
+      "published": "2027-01-01T13:43:21+00:00",
       "source_type": "full_article",
-      "script": "Sveitsissä on vietetty vuoden takaisen tuhoisan Crans-Montanan ravintolapalon muistoseremoniaa. Uudenvuodenpäivänä 2026 syttynyt palo vaati 41 ihmisen hengen ja loukkasi 115 ihmistä. Maassa on meneillään laaja rikostutkinta, jossa epäillään 17:ää ihmistä huolimattomuudesta aiheutetusta kuolemantuottamuksesta.",
-      "more": ""
+      "script": "Britanniassa on astunut voimaan uusi laki, joka kieltää tupakkatuotteiden myynnin vuonna 2009 tai sen jälkeen syntyneille henkilöille. Laki nostaa tupakan ostoikää vuodella joka vuosi, mikä luo pysyvän sukupolvikohtaisen myyntikiellon. Hallituksen tavoitteena on kitkeä nuorten tupakkariippuvuutta ja keventää terveydenhuollon kuormitusta.",
+      "more": "Vastaavanlainen sukupolvittainen rajoitus on käytössä vain Malediiveilla, ja tupakkayhtiöt ovat varoittaneet sen mahdollisesti lisäävän laitonta kauppaa."
     },
     {
-      "title": "Yksi kuoli ilotuliteonnettomuudessa Alankomaissa",
-      "description": "",
-      "url": "https://yle.fi/a/74-20264743",
-      "category": "Ulkomaat",
-      "published": "2027-01-01T05:27:41+00:00",
+      "title": "SPR:n partiot Helsingissä: nuoret ampuivat raketteja aiempaa enemmän sivullisia ja toisiaan kohti uutena vuotena",
+      "description": "Nuoret ampuivat uudenvuoden raketteja aiempaa holtittomammin, mikä yllätti SPR:n päivystäjät Helsingissä. Päivystysautoissa hoidettiin myös pieniä palovammoja tavallista enemmän.",
+      "url": "https://yle.fi/a/74-20264791",
+      "category": "Kotimaa",
+      "published": "2027-01-01T17:47:47+00:00",
       "source_type": "full_article",
-      "script": "Alankomaissa yksi ihminen on kuollut ilotuliteonnettomuudessa maan laajasta uudesta ilotulitekiellosta huolimatta. Vaikka laittomia räjähteitä takavarikoitiin useilta paikkakunnilta, raketteja ammuttiin yleisesti vähemmän kuin aiempina vuosina.",
-      "more": ""
+      "script": "Suomen Punaisen Ristin partiot Helsingissä raportoivat nuorten ampuneen uudenvuodenyönä ilotulitusraketteja aiempaa holtittomammin toisiaan ja sivullisia kohti. Narinkkatorin ja Herttoniemen alueilla partioineet työntekijät totesivat tilanteiden oluneet paikoitellen vaarallisia. Hoidettina oli muun muassa pieniä palovammoja ja säikähdyksiä.",
+      "more": "Vakavilta loukkaantumisilta ja suuremmilta lastensuojelutapauksilta kuitenkin vältyttiin juhlinnan aikana."
     },
     {
-      "title": "Nuorilta sukupolvilta tupakan ostamisen kieltävä laki voimaan Britanniassa",
-      "description": "Britanniasta tuli ensimmäinen Euroopan maa, jossa elinikäinen ostokielto astuu voimaan.",
-      "url": "https://yle.fi/a/74-20264733",
-      "category": "Ulkomaat",
-      "published": "2027-01-01T02:03:07+00:00",
+      "title": "Sää jatkuu pilvisenä ja epävakaisena: huonosta ajokelistä varoituksia pohjoiseen",
+      "description": "Pohjoisessa on alimmillaan seitsemän astetta pakkasta.",
+      "url": "https://yle.fi/a/74-20264808",
+      "category": "Pääuutiset",
+      "published": "2027-01-02T04:15:29+00:00",
       "source_type": "full_article",
-      "script": "Britanniassa on astunut voimaan historiallinen laki, joka kieltää vuonna 2009 tai sen jälkeen syntyneiltä savukkeiden ja tupakanoston elinikäisesti. Maasta tuli ensimmäinen Euroopan maa, joka ottaa käyttöön vastaavan nuoria sukupolvia koskevan ostokiellon.",
-      "more": ""
+      "script": "Sää jatkuu lauantaina pilvisenä ja epävakaisena eri puolilla maata. Ilmatieteen laitos on antanut varoituksia huonosta ajokelistä Pohjois-Suomeen, jossa lumisadealue liikkuu pohjoiseen. Länsi- ja Keski-Suomessa on puolestaan luvassa vesi-, räntä- ja lumikuuroja.",
+      "more": "Lämpötilat vaihtelevat etelän plusasteista Pohjois-Suomen pakkaslukemiin."
     },
     {
-      "title": "EU:n puheenjohtajuus siirtyy Liettualle",
-      "description": "EU-maat toimivat vuoron perään unionin jäsenmaiden neuvoston puheenjohtajamaana kuuden kuukauden ajan.",
-      "url": "https://yle.fi/a/74-20264732",
-      "category": "Ulkomaat",
-      "published": "2027-01-01T01:29:11+00:00",
-      "source_type": "full_article",
-      "script": "Liettua on aloittanut kauden EU:n jäsenmaiden neuvoston puheenjohtajamaana Irlannin jälkeen. Liettua johtaa unionin ministerikokouksia ja muotoilee kompromisseja ensi kesäkuun loppuun saakka.",
-      "more": ""
-    },
-    {
-      "title": "Wall Street päätti vuoden hienoisessa laskussa",
-      "description": "",
-      "url": "https://yle.fi/a/74-20264729",
-      "category": "Talous",
-      "published": "2026-12-31T23:31:07+00:00",
-      "source_type": "full_article",
-      "script": "Yhdysvalloissa New Yorkin pörssit päättivät vuoden viimeisen kaup päivän hienoisessa laskussa. Pääindeksit olivat noin prosentin verran pakkasella, mitä vauhditti raakaöljyn hinnan äkillinen nousu Yhdysvaltojen mahdollisten uusien Iranin-iskujen myötä.",
-      "more": ""
-    },
-    {
-      "title": "Tour de Skin avausmatka tarjosi ”šokkia kropalle” – kolmelle suomalaiselle tärkeä etu seuraavalle etapille",
-      "description": "Jasmi Joensuu, Johanna Matintalo ja Ville Ahonen avasivat Tour de Ski -kiertueen mallikkailla esityksillä.",
-      "url": "https://yle.fi/a/74-20264769",
+      "title": "Johanna Matintalolla erikoinen vaate-episodi pettymyskisan jälkeen: ”Kukaan ei tuonut”",
+      "description": "Suomalaiset pettyivät naisten perinteisen yhteislähtökisassa. Jasmi Joensuu ja Vilma Ryytty kokivat päinvastaisella tavalla, miksi Tour de Ski ei sovi heille.",
+      "url": "https://yle.fi/a/74-20264825",
       "category": "Urheilu",
-      "published": "2027-01-01T11:22:40+00:00",
+      "published": "2027-01-02T11:14:14+00:00",
       "source_type": "full_article",
-      "script": "Tour de Ski -kiertue alkoi poikkeuksellisissa olosuhteissa Ranskan Les Roussesissa, kun voimakas talvimyrsky pakotti aikaistamaan kilpailuja. Suomalaisista Jasmi Joensuu ja Johanna Matintalo taistelivat hienosti naisten sprintin välieriin sijoittuen kymmenenneksi ja yhdenneksitoista. Miesten puolella Ville Ahonen oli parhaana suomalaisena kolmastoista.",
-      "more": ""
+      "script": "Tour de Skin toinen etappi hiihdettiin Ranskan Les Rousses'ssa vaativissa lumisadeolosuhteissa. Naisten 20 kilometrin perinteisen yhteislähtökisan voitti Ruotsin Linn Svahn ennen Frida Karlssonia. Paras suomalainen oli Johanna Matintalo, joka sijoittui viidenneksi toistakymmentä sekuntia kärjelle jääneenä.",
+      "more": "Matintalo herätti kilpailun jälkeen huomiota etsimällä itse vaatteitaan maalialueella, sillä hänen mukaansa kukaan ei ollut tuonut niitä huollosta."
     },
     {
-      "title": "Suomi saa vastaansa Sveitsin – tässä ovat nuorten MM-kisojen puolivälieräparit",
-      "description": "Yhdysvallat nousi lohkovoittajaksi Suomen edelle. Toisen lohkon voittaja oli odotetusti Kanada.",
-      "url": "https://yle.fi/a/74-20264734",
+      "title": "Rafael Benitez on Valioliigaseura Ipswichin uusi päävalmentaja",
+      "description": "Kokeneen päävalmentajan sopimus kestää kesään 2029. Ipswich kohtaa lauantaina Arsenalin.",
+      "url": "https://yle.fi/a/74-20264831",
       "category": "Urheilu",
-      "published": "2027-01-01T04:17:29+00:00",
+      "published": "2027-01-02T11:47:38+00:00",
       "source_type": "full_article",
-      "script": "Nuorten Leijonien alkulohko jääkiekon MM-kisoissa päättyi Slovakian 6–2-voittoon. Suomi sijoittui lohkossaan toiseksi ja saa puolivälierissä vastaansa Sveitsin.",
-      "more": ""
+      "script": "Espanjalainen jalkapallovalmentaja Rafael Benitez, 66, on nimetty Englannin Valioliigassa viimeisenä majailevan Ipswichin uudeksi päävalmentajaksi. Sopimus kestää kesään 2029 saakka. Benitez korvaa tehtävässä ennen joulua potkut saaneen Gary O'Neilin.",
+      "more": "Ipswich pelaa ensimmäisen ottelunsa Benitezin alaisuudessa lauantaina sarjakärki Arsenalia vastaan."
     },
     {
-      "title": "Jääkiekkoliiton puheenjohtajalta tiukkaa kritiikkiä kapinaseurojen väitteille: ”Kaikki on hyvin epäselvää”",
-      "description": "Heikki Hietasen mukaan kuuden seuran aloittama operaatio horjuttaa koko suomalaista jääkiekkojärjestelmää.",
-      "url": "https://yle.fi/a/74-20264763",
+      "title": "Utah Jazz taipui kotonaan Bostonille – Lauri Markkanen tehtaili 12 pistettä ensimmäisellä neljänneksellä",
+      "description": "Tappio oli Utahille toinen peräkkäinen. Bostonin voittoputki sen sijaan jatkuu.",
+      "url": "https://yle.fi/a/74-20264813",
       "category": "Urheilu",
-      "published": "2027-01-01T09:54:14+00:00",
+      "published": "2027-01-02T05:57:06+00:00",
       "source_type": "full_article",
-      "script": "Suomen Jääkiekkoliiton puheenjohtaja Heikki Hietanen on kritisoinut ankarasti SM-liigan kapinaseurojen esitystä uudesta kilpailevasta sarjamallista. Hietasen mukaan seurojen ulostulot heiluttavat koko suomalaista jääkiekkojärjestelmää vailla kunnollisia perusteluja.",
-      "more": ""
+      "script": "Utah Jazz kärsi tappion koripallon NBA:ssa hävittämällä kotiottelunsa Boston Celticsille lukemin 107–121. Utahin suomalaistähti Lauri Markkanen viimeisteli ottelussa 12 pistettä, kaksi levypalloa ja kaksi syöttöä, jotka kaikki syntyivät avauserässä.",
+      "more": "Tappio oli Utahille toinen peräkkäinen, kun taas vahvassa vireessä oleva Boston jatkaa itäisen konferenssin kärkipäässä."
+    },
+    {
+      "title": "Aleksander Barkovilta hävytön taidonnäyte, mutta lopuksi juhlikin Justus Annunen",
+      "description": "Nashville Predators päihitti Florida Panthersin voittomaalikisassa. Varsinaisella peliajalla suomalaisista maalasi Anton Lundell.",
+      "url": "https://yle.fi/a/74-20264803",
+      "category": "Urheilu",
+      "published": "2027-01-01T22:29:21+00:00",
+      "source_type": "full_article",
+      "script": "Nashville Predators voitti Florida Panthersin jääkiekon NHL-kierrouksella voittomaalikilpailun jälkeen maalein 4–3. Ottelussa nähtiin vahvaa suomalaispanosta, kun Floridan Anton Lundell maalasi varsinaisella peliajalla ja kapteeni Aleksander Barkov teki näyttävän osuman rankkarikisassa. Nashvillen maalilla pelannut Justus Annunen torjui ottelussa 35 kertaa ja pokkasi ottelun ykköstähden tunnustuksen.",
+      "more": "Voiton myötä Nashville nousi läntisessä konferenssissa kolmannelle sijalle."
+    },
+    {
+      "title": "Otto Virtanen avasi tennisvuotensa mallikkaasti Brisbanen ATP-karsinnoissa",
+      "description": "Virtanen nujersi lauantaina karsintojen ensimmäisellä kierroksella Kroatian Borna Gojon. Virtanen kohtaa sunnuntaina Yhdysvaltain Ethan Quinnin.",
+      "url": "https://yle.fi/a/74-20264820",
+      "category": "Urheilu",
+      "published": "2027-01-02T08:38:10+00:00",
+      "source_type": "full_article",
+      "script": "Tenniksen kaksinpelin suomalaispelaaja Otto Virtanen aloitti kisakautensa vahvasti Brisbanen ATP-turnauksen karsinnoissa Australiassa. Virtanen kukisti karsintojen avauskierroksella Kroatian Borna Gojon suoraan kahdessa erässä luvuin 6–4, 6–3 noin tunnissa.",
+      "more": "Maailmanlistalla sijalla 97 oleva Virtanen kohtaa karsintojen ratkaisevalla kierroksella Yhdysvaltain Ethan Quinnin."
+    },
+    {
+      "title": "Saksan valtiosihteeri: Yksitoista maata kuudestatoista ei pelaa Venäjää vastaan MM-jääkiekossa",
+      "description": "Saksan urheilusta vastaava valtiosihteeri Ronald Rauhe sanoo, että MM-turnausta ei voida järjestää, jos Venäjä osallistuu.",
+      "url": "https://yle.fi/a/74-20264798",
+      "category": "Urheilu",
+      "published": "2027-01-01T20:07:55+00:00",
+      "source_type": "full_article",
+      "script": "Saksan urheilusta vastaava valtiosihteeri Ronald Rauhe kertoo, että 16:sta jääkiekon miesten MM-kisoihin selvinneestä maasta jo 11 on ilmoittanut kieltäytyvänsä pelaamasta Venäjää vastaan vuoden 2027 turnauksessa. Rauhen mukaan tilanne tekee kisojen järjestämisestä nykymuodossaan mahdotonta ja voi antaa perusteet sulkea Venäjä pois kansainvälisestä kilpailutoiminnasta.",
+      "more": "Useat maat, mukaan lukien Suomi, ovat aiemmin ilmoittaneet boikotoivansa mahdollisia otteluita Venäjää vastaan."
+    },
+    {
+      "title": "Kaksi nuorta poistui pyörillä Forssan huoltoasemapalon luota – poliisi pyytää havaintoja ja epäilee rikosta",
+      "description": "Poliisin tiedon mukaan paikalta poistui pyörillä kaksi nuorta heti palon sytyttyä.",
+      "url": "https://yle.fi/a/74-20264782",
+      "category": "Kotimaa",
+      "published": "2027-01-01T14:08:50+00:00",
+      "source_type": "full_article",
+      "script": "Poliisi epäilee rikosta Forssassa uuden vuoden aamuyöllä tapahtuneessa entisen huoltoaseman tulipalossa, jossa kiinteistö tuhoutui täysin. Hämeen poliisin mukaan tapahtumapaikalta poistui palon syttyessä kaksi nuorta polkupyörillä, ja viranomaiset pyytävät yleisöltä havaintoja kyseisistä henkilöistä.",
+      "more": "Tulipalon vuoksi alueelle annettiin varhain aamulla vaaratiedote leviävän savun takia, mutta se purettiin pian tapahtuneen jälkeen."
+    },
+    {
+      "title": "Kuhmoisissa valtatie 24:llä palanut kuorma-auto on saatu sammumaan",
+      "description": "Palon syttymissyyksi epäillään teknistä vikaa.",
+      "url": "https://yle.fi/a/74-20264795",
+      "category": "Kotimaa",
+      "published": "2027-01-01T18:26:57+00:00",
+      "source_type": "full_article",
+      "script": "Kuhmoisissa valtatie 24:llä syttynyt kuorma-auton tulipalo on saatu sammutettua. Pirkanmaan pelastuslaitoksen mukaan ajoneuvossa olleet kaksi henkilöä säilyivät loukkaantumisina.",
+      "more": "Palon epäytyvän saaneen alkunsa teknisestä viasta, kun renkaan laakerit olivat ilmeisesti jumittuneet."
+    },
+    {
+      "title": "Bolt aloitti Helsinki-Vantaalla tolppakyydit – Suomessa palvelu toimii ensi kertaa ilman sovellusta",
+      "description": "Bolt tarjoaa kentällä ensi kertaa Suomessa kyytejä ilman sovellustilausta.",
+      "url": "https://yle.fi/a/74-20264283",
+      "category": "Kotimaa",
+      "published": "2027-01-01T17:15:29+00:00",
+      "source_type": "full_article",
+      "script": "Bolt on aloittanut taksipalvelut Helsinki-Vantaan lentoasemalla poikkeavalla konseptilla. Kyseessä on ensimmäinen kerta Suomessa, kun yhtiö tarjoaa taksitolpalta kyytejä ilman, että matkustajan tarvitsee käyttää mobiilisovellusta.",
+      "more": "Uusi järjestely on osa Finavian kilpailuttamaa lentokentän sopimustaksitoimintaa."
+    },
+    {
+      "title": "Analogisuus nousee vuoden 2027 vahvaksi trendiksi, sanoo ennakointiasiantuntija",
+      "description": "Luottamuksen merkitys, palautuminen ja analogisuus. Muun muassa tällaisiin trendeihin voit törmätä useasti tänä vuonna.",
+      "url": "https://yle.fi/a/74-20264785",
+      "category": "Pääuutiset",
+      "published": "2027-01-01T17:02:53+00:00",
+      "source_type": "full_article",
+      "script": "Ennakointiasiantuntija Susanna Björklund listaa alkaneen vuoden keskeisiksi trendeiksi analogisuuden, syvemmän palautumisen ja käsityöperinteen arvostuksen. Hänen mukaansa yhä useammat ihmiset hakevat vastapainoa digitaaliselle ja tekoälyn hallitsemalle arjelle fyysisistä harrastuksista ja yhteisöllisyydestä.",
+      "more": "Myös luottamuksen merkitys yritysten ja sisällöntuotannon taustalla vahvistuu entisestään."
     }
   ]
 }
